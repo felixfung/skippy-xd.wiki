@@ -1,17 +1,3 @@
 Welcome to the skippy-xd wiki!
 
-Please navigate these pages for instructions on:
-
-Usage
-
-Setup
-
-Config
-
-Distro adoptions
-
-Publicity
-
-History
-
-Gallery
+Skippy-xd is a lightweight, customizable, feature rich, window-manager-agnostic composite window selector for windows in the X server. See other wiki pages for details.
