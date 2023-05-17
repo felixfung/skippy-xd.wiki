@@ -1,6 +1,6 @@
 # Images
 
-### Old screenshot on wikipedia article
+### Old screenshot from wikipedia article
 
 ![Skippy-XD_screenshot_under_Xfce_4 10](https://github.com/felixfung/skippy-xd/assets/11221765/543fd1a5-7c8e-4c64-b7cd-9ae8161a31e8)
 
