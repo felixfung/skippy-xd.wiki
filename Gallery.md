@@ -1,5 +1,9 @@
 # Images
 
+### Old screenshot on wikipedia article
+
+![Skippy-XD_screenshot_under_Xfce_4 10](https://github.com/felixfung/skippy-xd/assets/11221765/543fd1a5-7c8e-4c64-b7cd-9ae8161a31e8)
+
 ### Expose on XD layout, with rounded corners
 
 ![223859778-da7aea1f-5d31-49d5-89ac-3ead0de394f1](https://github.com/felixfung/skippy-xd/assets/11221765/b8fe6a0d-acf5-472b-b787-e4bbd8007416)
