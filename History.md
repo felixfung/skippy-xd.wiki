@@ -6,9 +6,12 @@ Brief history of app milestones and notable improvements
 
 # Nick Watts (2011)
 
+- Activation mode vs daemon mode
+- Named pipe interprocess communication
+- Code cleanup
+
 # Richard Grenville (2013)
 
-- Foundational functionalities
 - libpng/libjpeg/giflib support
 - Support for non-EWMH/GNOME compliant WMs
 - Window decoration in thumbnails
