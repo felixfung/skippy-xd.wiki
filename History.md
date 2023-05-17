@@ -6,11 +6,13 @@ Brief history of app milestones and notable improvements
 
 # Nick Watts (2011)
 
-
-
 # Richard Grenville (2013)
 
-
+- Foundational functionalities
+- libpng/libjpeg/giflib support
+- Support for non-EWMH/GNOME compliant WMs
+- Window decoration in thumbnails
+- Window action
 
 # DreamCat4 (2019)
 
