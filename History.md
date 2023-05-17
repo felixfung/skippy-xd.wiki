@@ -1,0 +1,27 @@
+Brief history of app milestones and notable improvements
+
+# Hyriand (2004)
+
+- Creator
+
+# Nick Watts (2011)
+
+
+
+# Richard Grenville (2013)
+
+
+
+# DreamCat4 (2019)
+
+- Fully customizable key binding
+- Alt-Tab behavioural optimization
+- Wrapper script skippy-xd-runner
+- X motion and damage handling optimization
+
+# FelixFung (2023)
+
+- Daemon mode keeps track of window mapping state
+- Thumbnails of unmapped windows
+- Animation
+- Paging
