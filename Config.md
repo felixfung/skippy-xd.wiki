@@ -1,1 +1,154 @@
-Explain config options here...
+# Sample config file
+
+```
+# Copy this to ~/.config/skippy-xd/skippy-xd.rc and edit it to your liking
+#
+# Notes:
+#
+# - File Syntax:
+#   Comments must be on their own seperate lines that start with a #
+#   You cannot append # comment after a settings line or a section header
+#
+# - colors can be anything XAllocNamedColor can handle
+#   (like "black" or "#000000")
+#
+# - distance is a relative number, and is scaled according to the scale
+#   factor applied to windows
+#
+# - fonts are Xft font descriptions
+#
+# - booleans are "true" or anything but "true" (-> false)
+#
+# - opacity is an integer in the range of 0-255
+#
+# - brighness is a floating point number (with 0.0 as neutral)
+#
+# - if the update frequency is a negative value, the mini-windows will only
+#   be updated when they're explicitly rendered (like, when they gain or
+#   lose focus). otherwise updateFreq is how many updates per second (fps)
+#
+# - the 'shadowText' option can be a color or 'none', in which case the
+#   drop-shadow effect is disabled
+#
+# - Picture specification:
+#   [WIDTHxHEIGHT] [orig|scale|scalek|tile] [left|mid|right] [left|mid|right]
+#   [COLOR|#FFFFFFFF] [PATH]
+#
+# - keysUp, keywDown, eysLeft, keysRight:
+#   selects the window in the direction compared to the current selected window,
+#   without wrapping
+#
+# - keysPrev, keysNext:
+#   selects window previous or next to current one, in up->down, left->right
+#   ordering, wrapping per column and per row
+#   
+#   Examples:
+#   background = 500x400 tile right mid #FF0000 /home/richard/screenshots/256.png
+#   background = orig mid mid #FF000080
+#
+# - [bindings] for miwMouse[1,2,3] can bind to "no" (do nothing), "focus"
+#   (focus to window), "iconify", "shade-ewmh" (toggle window shade state),
+#   "close-icccm" (close window with ICCCM method), "close-ewmh" (close
+#   window with EWMH method), or "destroy" (forcefully destroy the window).
+#
+# - [bindings] key* = is a list of valid XWindows KeySym identifiers, case
+#   sensitive and <space> seperated list. Run the program 'xev' to find them.
+#
+# - [bindings] modifierKeyMasks* = is a list of valid XWindows modifier key
+#   bitmask identifiers, as defined in the /usr/include/X11/X.h header file.
+#
+
+[general]
+
+# layout=boxy is favoured by expo usage
+# layout=xd is favoured by alt+tab usage
+layout = boxy
+
+# sort by row or sort by column
+# sorting by column is favoured by boxy layout
+# sorting by row is favoured by xd layout
+sortByColumn = true
+
+distance = 50
+useNetWMFullscreen = true
+ignoreSkipTaskbar = true
+updateFreq = 60.0
+
+# set = 0 to switch off animations
+animationDuration = 200
+
+pipePath = /tmp/skippy-xd-fifo
+
+# Move the mouse cursor to the next highlighted window, straight after launching skippy
+movePointerOnStart = true
+
+# Move the mouse cursor over the currently highlighted window, when using the keyboard to navigate between windows
+movePointerOnSelect = true
+
+# After activating the selected window, the skippy window picker is dissmissed. Then move mouse cursor to the center of the selected window.
+# Otherwise (if false), the mouse cursor will remain in the location where it was at the time when skippy was dismissed.
+movePointerOnRaise = true
+
+switchDesktopOnActivate = false
+includeFrame = true
+allowUpscale = true
+showAllDesktops = true
+
+# Choose wether to show minimized windows
+showShadow = true
+
+cornerRadius = 5
+preferredIconSize = 48
+showIconsOnThumbnails = true
+iconFillSpec = orig mid mid #00FFFF
+fillSpec = orig mid mid #FFFFFF
+background =
+
+[xinerama]
+showAll = true
+
+[normal]
+tint = black
+tintOpacity = 0
+opacity = 200
+
+[highlight]
+tint = #101020
+tintOpacity = 64
+opacity = 255
+
+[shadow]
+tint = #040404
+tintOpacity = 164
+opacity = 200
+
+[tooltip]
+show = true
+followsMouse = true
+offsetX = 20
+offsetY = 20
+align = left
+border = #ffffff
+background = #404040
+opacity = 128
+text = #ffffff
+textShadow = black
+font = fixed-11:weight=bold
+
+[bindings]
+miwMouse1 = focus
+miwMouse2 = close-ewmh
+miwMouse3 = iconify
+keysUp = Up w
+keysDown = Down s
+keysLeft = Left a
+keysRight = Right d
+keysPrev = p b
+keysNext = Tab n f
+keysExitCancelOnPress = Escape BackSpace x q
+keysExitCancelOnRelease =
+keysExitSelectOnPress = Return space
+keysExitSelectOnRelease = Super_L Super_R Alt_L Alt_R ISO_Level3_Shift
+keysReverseDirection = Tab
+modifierKeyMasksReverseDirection = ShiftMask ControlMask
+```
