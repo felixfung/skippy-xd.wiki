@@ -17,12 +17,14 @@ By invoking skippy in daemon mode, we can do something better: when skippy is in
 Then on each activation of skippy, do
 
 `skippy-xd activate-expose`
+
 `skippy-xd activate-paging`
 
 # 
 
 # skippy-xd --help
 
+```
 Usage: skippy-xd [command]
 
 The available commands are:
@@ -41,3 +43,4 @@ The available commands are:
 
   --help              - show this message.
   -S                  - enable debugging logs.
+```
