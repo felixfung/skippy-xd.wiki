@@ -14,13 +14,49 @@ By invoking skippy in daemon mode, we can do something better: when skippy is in
 
 `skippy-xd --start-daemon`
 
-Then on each activation of skippy, do
+Then on each activation of skippy, connect to the daemon by doing
 
 `skippy-xd activate-expose`
 
+# Different modes of skippy
+
+Skippy allows 3 modes/layouts: switcher, expose, paging. 
+
+```
+skippy-xd activate-switcher
+skippy-xd activate-expose
+skippy-xd activate-paging
+```
+
+Switcher is the good-old alt-tab, allowing live-preview of windows, arranged left-to-right, top-to-bottom.
+
+Expose arranges the windows so that they do not overlap, and gives the user a quick visual overview of their windows, which allow quick window selection.
+
+Paging shows all virtual desktops and their windows in an overview mode, and the user selects the virtual desktop with mouse and/or keyboard.
+
+For philosophy/debate, see https://github.com/dreamcat4/skippy-xd/issues/70#issuecomment-1496835260.
+
+Currently the paging mode is incomplete, and the entry points to the modes will be properly written after that. For now, to invoke paging, do
+
 `skippy-xd activate-paging`
 
-# 
+To invoke expose, duplicate the config file, replace layout=boxy, sortByColumn=true, then
+
+```
+cp [config_to_use] ~/.config/skippy/skippy-xd.rc
+skippy-xd --config-reload
+skippy-xd --activate-expose
+```
+
+To invoke switcher, duplicate the config file, replace layout=xd, sortByColumn=false, then
+
+```
+cp [config_to_use] ~/.config/skippy/skippy-xd.rc
+skippy-xd --config-reload
+skippy-xd --activate-expose
+```
+
+Sorry for the inconvenience.
 
 # skippy-xd --help
 
