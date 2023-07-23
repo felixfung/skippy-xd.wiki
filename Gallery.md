@@ -1,4 +1,10 @@
-# Images
+### Gif demos:
+
+![](https://github.com/felixfung/skippy-xd/blob/master/gifs/switch.gif)
+
+![](https://github.com/felixfung/skippy-xd/blob/master/gifs/expose.gif)
+
+![](https://github.com/felixfung/skippy-xd/blob/master/gifs/paging.gif)
 
 ### Old screenshot from wikipedia article
 
@@ -11,8 +17,6 @@
 ### Paging of 4 virtual desktops
 
 ![2bwm-skippy-xd-animations-v0-4pcxyjr1obsa1](https://github.com/felixfung/skippy-xd/assets/11221765/0c17c8fc-5286-43e0-bd16-e8d191470c83)
-
-# Videos
 
 ### Expose uses on XD layout, with additional visual effects from picom
 
