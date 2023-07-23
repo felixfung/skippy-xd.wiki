@@ -4,7 +4,7 @@
 
 Use clientList = _NET_CLIENT_LIST.
 
-# KDE
+## KDE
 
 Disable "Desktop Effects | fading Popups" to see expo animation.
 
