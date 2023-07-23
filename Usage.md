@@ -63,7 +63,7 @@ You can also set up short cuts from your favourite panels to trigger skippy-xd.
 
 `xdotool` is one tool to set up hot corner to trigger skippy-xd.
 
-To set up your own skippy-xd config file, see https://github.com/felixfung/skippy-xd/wiki/Config-file.
+To set up your own skippy-xd config file, see https://github.com/felixfung/skippy-xd/wiki/Config.
 
 # skippy-xd --help
 
