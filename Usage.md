@@ -53,8 +53,6 @@ prev/next ordering | always row-row | always column-column | always row-row
 animation | never animation | user config | user config
 virtual desktop filtering | user config | user config | all desktops
 
-For philosophy/debate, see https://github.com/dreamcat4/skippy-xd/issues/70#issuecomment-1496835260.
-
 # Set up
 
 Now that you have tried the awesome features of skippy-xd, time to set up for real for daily usage! There are 2 places to set up: set up triggers to your liking in your environments to launch skippy-xd, and set up skippy-xd config file to specify skippy-xd behaviour and also mouse/key uses after skippy-xd is launched.
@@ -65,7 +63,7 @@ You can also set up short cuts from your favourite panels to trigger skippy-xd.
 
 `xdotool` is one tool to set up hot corner to trigger skippy-xd.
 
-To set up your own skippy-xd config file, see https://github.com/dreamcat4/skippy-xd/wiki/Config-file.
+To set up your own skippy-xd config file, see https://github.com/felixfung/skippy-xd/wiki/Config-file.
 
 # skippy-xd --help
 
