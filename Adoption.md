@@ -1,0 +1,63 @@
+# Compatible Desktop Environments/Window Managers
+
+## GNOME
+
+Use clientList = _NET_CLIENT_LIST.
+
+# KDE
+
+Disable "Desktop Effects | fading Popups" to see expo animation.
+
+## xfce
+
+Background wallpaper has to be set by fbsetbg or similar.
+
+## 2bwm
+
+Use clientList = _NET_CLIENT_LIST.
+
+## openbox
+
+Perfect!
+
+## fluxbox
+
+Perfect!
+
+## awesome
+
+Perfect!
+
+## xmonad
+
+Requires XMonad.Hooks.EwmhDesktops.
+
+Switch and expose works best when focusFollowsMouse = False.
+
+# Distro adoption
+
+Please see
+
+https://repology.org/project/skippy-xd/versions
+
+https://pkgs.org/search/?q=skippy
+
+## ArchLinux
+
+[AUR] https://aur.archlinux.org/packages/skippy-xd-git
+
+## Ubuntu
+
+No package
+
+## Debian
+
+No package
+
+## Fedora
+
+No package
+
+## Manjaro
+
+https://software.manjaro.org/package/skippy-xd
