@@ -1,8 +1,8 @@
 # Quickstart
 
-After installation, and editing config file, simply run skippy-xd to activate window picker:
+You have installed skippy-xd! Simply run `skippy-xd` to activate window picker:
 
-`skippy-xd`
+```skippy-xd```
 
 You will see that the windows fly out until they do not overlap. This is the "expose" mode. You can then select the window of choice with mouse and/or keyboard.
 
@@ -16,47 +16,56 @@ By invoking skippy in daemon mode, we can do something better: when skippy is in
 
 Then on each activation of skippy, connect to the daemon by doing
 
-`skippy-xd activate-expose`
+`skippy-xd --expose`
 
-# Different modes of skippy
+## Gray boxes in daemon mode
 
-Skippy allows 3 modes/layouts: switcher, expose, paging. 
+Hey, why do some windows still show as gray boxes?
+
+The window needs to be mapped (unminimized or otherwise shown graphically) while skippy is running in daemon mode to be able to show its latest snapshot. Thus, one good strategy is to start skippy as daemon when you start your X session.
+
+But hey, sometimes the windows *still* show as gray boxes!
+
+It is probably some issue with your window manager, xlib or X compositing... when the window is refreshed 1-2 times the snapshot should show properly.
+
+# Different metaphors of skippy
+
+Skippy is kind of a 3 in 1, in that it allows 3 different "metaphors": switch, expose, paging.
 
 ```
-skippy-xd activate-switcher
-skippy-xd activate-expose
-skippy-xd activate-paging
+skippy-xd --switch
+skippy-xd --expose
+skippy-xd --paging
 ```
 
-Switcher is the good-old alt-tab, allowing live-preview of windows, arranged left-to-right, top-to-bottom.
+Switch is the good-old alt-tab, allowing live-preview of windows, arranged based on window last-used ordering.
 
 Expose arranges the windows so that they do not overlap, and gives the user a quick visual overview of their windows, which allow quick window selection.
 
 Paging shows all virtual desktops and their windows in an overview mode, and the user selects the virtual desktop with mouse and/or keyboard.
 
+In addition, the 3 metaphors has these hard-coded behaviour:
+
+behaviour | alt-tab | expose | paging
+-- | -- | -- | --
+layout | always XD | user config | always grid
+prev/next ordering | always row-row | always column-column | always row-row
+animation | never animation | user config | user config
+virtual desktop filtering | user config | user config | all desktops
+
 For philosophy/debate, see https://github.com/dreamcat4/skippy-xd/issues/70#issuecomment-1496835260.
 
-Currently the paging mode is incomplete, and the entry points to the modes will be properly written after that. For now, to invoke paging, do
+# Set up
 
-`skippy-xd activate-paging`
+Now that you have tried the awesome features of skippy-xd, time to set up for real for daily usage! There are 2 places to set up: set up triggers to your liking in your environments to launch skippy-xd, and set up skippy-xd config file to specify skippy-xd behaviour and also mouse/key uses after skippy-xd is launched.
 
-To invoke expose, duplicate the config file, replace layout=boxy, sortByColumn=true, then
+To set up hot keys to link your environment to launch skippy-xd, see for example https://wiki.archlinux.org/title/keyboard_shortcuts#Customization, https://wiki.archlinux.org/title/Xbindkeys.
 
-```
-cp [config_to_use] ~/.config/skippy/skippy-xd.rc
-skippy-xd --config-reload
-skippy-xd --activate-expose
-```
+You can also set up short cuts from your favourite panels to trigger skippy-xd.
 
-To invoke switcher, duplicate the config file, replace layout=xd, sortByColumn=false, then
+`xdotool` is one tool to set up hot corner to trigger skippy-xd.
 
-```
-cp [config_to_use] ~/.config/skippy/skippy-xd.rc
-skippy-xd --config-reload
-skippy-xd --activate-expose
-```
-
-Sorry for the inconvenience.
+To set up your own skippy-xd config file, see https://github.com/dreamcat4/skippy-xd/wiki/Config-file.
 
 # skippy-xd --help
 
@@ -64,19 +73,19 @@ Sorry for the inconvenience.
 Usage: skippy-xd [command]
 
 The available commands are:
-  [no command]        - activate expose once without daemon.
-  --config-reload     - reload configuration file; currently the file path must 
-  --config            - read the specified configuration file.
-  --start-daemon      - starts the daemon running.
-  --stop-daemon       - stops the daemon running.
-  --activate-expose   - connects to daemon and activate expose.
-  --toggle-expose     - connects to daemon and toggle expose.
-  --activate-paging   - connects to daemon and activate paging.
-  --toggle-paging     - connects to daemon and toggle paging.
-  --deactivate        - connects to daemon and deactivate expose or paging.
-  --prev              - focus window to previous.
-  --next              - focus window to next.
 
+  [no command]        - activate expose once without daemon.
   --help              - show this message.
   -S                  - enable debugging logs.
+
+  --config            - read configuration file from path.
+  --config-reload     - reload configuration file from the previous path.
+
+  --start-daemon      - runs as daemon mode.
+  --stop-daemon       - terminates skippy-xd daemon.
+
+  --switch            - connects to daemon and switch to next window.
+  --switch-prev       - connects to daemon and switch to previous window.
+  --expose            - connects to daemon and activate expose.
+  --paging            - connects to daemon and activate paging.
 ```
