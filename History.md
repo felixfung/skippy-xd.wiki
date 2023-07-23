@@ -24,9 +24,11 @@ Brief history of app milestones and notable improvements
 - Wrapper script skippy-xd-runner
 - X motion and damage handling optimization
 
-# FelixFung (2023)
+# Felix Fung (2023)
 
 - Daemon mode keeps track of window mapping state
 - Thumbnails of unmapped windows
 - Animation
 - Paging
+- Proper z-order
+- Multi-monitor bug fixes
