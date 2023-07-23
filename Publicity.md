@@ -8,8 +8,18 @@ https://www.reddit.com/r/unixporn/comments/12dwrul/2bwm_skippyxd_animations/
 
 r/linux
 
-Arch forum
+Arch
 
-Ubuntu forum
+https://bbs.archlinux.org/viewtopic.php?pid=2100278#p2100278
 
-Debian forum
+Ubuntu
+
+https://wiki.ubuntu.com/Skippy
+
+Gentoo
+
+https://forums.gentoo.org/viewtopic-t-1163467.html
+
+XFCE
+
+https://forum.xfce.org/viewtopic.php?pid=71941#p71941
