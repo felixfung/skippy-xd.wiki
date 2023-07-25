@@ -9,9 +9,9 @@ prev/next ordering | always row-row | always column-column | always row-row
 animation | never animation | user config | user config
 virtual desktop filtering | user config | user config | all desktops
 
-## Lazy compositing
+## Pseudo transparency
 
-If you use standalone X compositors such as picom, you can allow them to handle transparency, by turning on `lazyTrans`.
+If you use standalone X compositors such as picom to handle transparency. Otherwise, turn on pseudoTrans option for pseudo transparency. Some compositors, e.g. KDE compositor, are not compatible with skippy-xd transparency and requires using pseudo transparency.
 
 ## Virtual desktop filtering
 
