@@ -8,6 +8,8 @@ Use clientList = _NET_CLIENT_LIST.
 
 Disable "Desktop Effects | fading Popups" to see expo animation.
 
+Disable KDE Compositor and use picom to use skippy-xd transparency. Alternatively turn on pseudoTrans.
+
 ## xfce
 
 Background wallpaper has to be set by fbsetbg or similar.
