@@ -11,7 +11,7 @@ virtual desktop filtering | user config | user config | all desktops
 
 ## Pseudo transparency
 
-If you use standalone X compositors such as picom to handle transparency. Otherwise, turn on pseudoTrans option for pseudo transparency. Some compositors, e.g. KDE compositor, are not compatible with skippy-xd transparency and requires using pseudo transparency.
+If you use standalone X compositors such as picom, skippy-xd can use these compositors to handle transparency. Otherwise, turn on pseudoTrans option for pseudo transparency. Some compositors, e.g. KDE compositor, are not compatible with skippy-xd transparency and requires using pseudo transparency.
 
 ## Virtual desktop filtering
 
