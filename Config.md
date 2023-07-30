@@ -174,6 +174,11 @@ textShadow = black
 font = fixed-11:weight=bold
 ```
 
+
+## Client List
+
+Depending on your window manager, you may want to choose between XQueryTree, _NET_CLIENT_LIST, _WIN_CLIENT_LIST. Please see https://github.com/felixfung/skippy-xd/wiki/Adoption#compatible-desktop-environmentswindow-managers for your environment.
+
 ## Pseudo transparency
 
 If you use standalone X compositors such as picom, skippy-xd can use these compositors to handle transparency. Otherwise, turn on pseudoTrans option for pseudo transparency. Some compositors, e.g. KDE compositor, are not compatible with skippy-xd transparency and requires using pseudo transparency.
