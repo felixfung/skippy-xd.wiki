@@ -89,7 +89,9 @@ The available commands are:
   --stop-daemon       - terminates skippy-xd daemon.
 
   --switch            - connects to daemon and switch to next window.
-  --switch-prev       - connects to daemon and switch to previous window.
   --expose            - connects to daemon and activate expose.
   --paging            - connects to daemon and activate paging.
+
+  --prev              - focus on the previous window.
+  --next              - focus on the next window.
 ```
