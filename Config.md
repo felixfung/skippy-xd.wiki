@@ -199,7 +199,7 @@ Multiple key entries can be set up for each action, separated by space ` `.
 
 See the sample config file on valid key options and modifiers. Alternatively use `xev` program for valid key options and modifiers. This is case sensitive.
 
-## Alt-Tab setup
+# Alt-Tab setup
 
 If you want to set up Alt-Tab to trigger switch (and Shift-Alt-Tab to trigger switch-prev), set up via your environmental hot keys, map `Alt-Tab` to `skippy-xd --switch --next` and `Shift-Alt-Tab` to `skippy-xd --switch --prev`. In the skippy-xd config file, set `keysPivotSwitch` to `Alt_L` (and optionally also `Alt_R`).
 
