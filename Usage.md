@@ -59,6 +59,8 @@ prev/next ordering | always row-row | always column-column | always row-row
 animation | never animation | user config | user config
 virtual desktop filtering | user config | user config | all desktops
 
+It is possible to set up expose and paging with toggling on/off behaviour as well as behaviour similar to Alt-Tab. See next section for set up.
+
 # Set up
 
 Now that you have tried the awesome features of skippy-xd, time to set up for real for daily usage! There are 2 places to set up: set up triggers to your liking in your environments to launch skippy-xd, and set up skippy-xd config file to specify skippy-xd behaviour and also mouse/key uses after skippy-xd is launched.
@@ -88,7 +90,7 @@ The available commands are:
   --start-daemon      - runs as daemon mode.
   --stop-daemon       - terminates skippy-xd daemon.
 
-  --switch            - connects to daemon and switch to next window.
+  --switch            - connects to daemon and activate switch.
   --expose            - connects to daemon and activate expose.
   --paging            - connects to daemon and activate paging.
 
