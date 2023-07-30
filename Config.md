@@ -9,22 +9,6 @@ prev/next ordering | always row-row | always column-column | always row-row
 animation | never animation | user config | user config
 virtual desktop filtering | user config | user config | all desktops
 
-## Pseudo transparency
-
-If you use standalone X compositors such as picom, skippy-xd can use these compositors to handle transparency. Otherwise, turn on pseudoTrans option for pseudo transparency. Some compositors, e.g. KDE compositor, are not compatible with skippy-xd transparency and requires using pseudo transparency.
-
-## Virtual desktop filtering
-
-skippy-xd allows config option on whether to show windows only on current virtual desktop, or on all virtual desktops. For paging, all windows on all virtual desktops are always shown. For switch and expose, `switchShowAllDesktops` and `exposeShowAllDesktops` are config options to enable/disable filtering.
-
-## Layout
-
-For expose, two layouts are available: 
-
-`exposeLayout=xd` uses the same layout as switch, maximizing screen estate.
-
-`exposeLayout=boxy` tends to preserve window positions, thus guiding the eye more.
-
 # Sample config file
 
 ```
@@ -190,14 +174,9 @@ textShadow = black
 font = fixed-11:weight=bold
 ```
 
+## Pseudo transparency
 
-## General
-
-This section deals with generic configurations, which deals with window filtering, layout, display options.
-
-## Xinerama
-
-Skippy-xd supports multimonitor through xinerama.
+If you use standalone X compositors such as picom, skippy-xd can use these compositors to handle transparency. Otherwise, turn on pseudoTrans option for pseudo transparency. Some compositors, e.g. KDE compositor, are not compatible with skippy-xd transparency and requires using pseudo transparency.
 
 ## Normal/Highlight/Shadow
 
@@ -217,4 +196,6 @@ See the sample config file on valid key options and modifiers. Alternatively use
 
 ## Alt-Tab setup
 
-If you want to set up Alt-Tab to trigger switch (and Shift-Alt-Tab to trigger switch-prev), set up via your environmental hot keys, map `Alt-Tab` to `skippy-xd --switch` and `Shift-Alt-Tab` to `skippy-xd --switch-prev`. In the skippy-xd config file, set `keysPivotSwitch` to `Alt_L` (and optionally also `Alt_R`).
+If you want to set up Alt-Tab to trigger switch (and Shift-Alt-Tab to trigger switch-prev), set up via your environmental hot keys, map `Alt-Tab` to `skippy-xd --switch --next` and `Shift-Alt-Tab` to `skippy-xd --switch --prev`. In the skippy-xd config file, set `keysPivotSwitch` to `Alt_L` (and optionally also `Alt_R`).
+
+Expose and paging can be similar set up (e.g. Super-Tab, Control-Tab, Alt-\`, Alt-1) by binding hot keys with `skippy-xd --expose --next` and `skippy-xd --paging --next` and setting `keysPivotExpose` and `keysPivotPaging`. The `--prev` key can also be set. The feeling of this usage is very different from the toggling usage. Try it out!
