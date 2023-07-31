@@ -31,4 +31,7 @@ Brief history of app milestones and notable improvements
 - Animation
 - Paging
 - Proper z-order
-- Multi-monitor bug fixes
+- Multi-monitor bug fixes and feature enhancements
+- Alt-Tab and similar key bindings for different usages
+- True transparency support, bug fixes
+- Command line interface revamped
