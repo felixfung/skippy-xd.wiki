@@ -73,6 +73,8 @@ You can also set up short cuts from your favourite panels to trigger skippy-xd.
 
 To set up your own skippy-xd config file, see https://github.com/felixfung/skippy-xd/wiki/Config.
 
+For Alt-Tab and similar set up, *both* hot key and *also* the config file needs to be set up. See https://github.com/felixfung/skippy-xd/wiki/Config#alt-tab-setup.
+
 # skippy-xd --help
 
 ```
