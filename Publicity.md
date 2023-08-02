@@ -23,3 +23,7 @@ https://forums.gentoo.org/viewtopic-t-1163467.html
 XFCE
 
 https://forum.xfce.org/viewtopic.php?pid=71941#p71941
+
+AntiX
+
+https://www.antixforum.com/forums/topic/skippy-xd-window-switcher-in-antix-23/#post-113406
