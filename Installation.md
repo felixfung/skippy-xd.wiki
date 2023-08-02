@@ -1,7 +1,7 @@
 # Compile from source
 
 ```
-git clone https://github.com/dreamcat4/skippy-xd.git
+git clone https://github.com/felixfung/skippy-xd.git
 cd skippy-xd
 make
 make install
