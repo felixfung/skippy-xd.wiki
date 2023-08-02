@@ -5,6 +5,7 @@ https://en.wikipedia.org/wiki/Skippy_(X)
 ## Youtube
 
 Skippy-xd window selector!: https://youtu.be/R__zua04xe0
+
 Skippy-xd and tiling managers: https://youtu.be/reUDapFGnmQ
 
 ## r/unixporn
