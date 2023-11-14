@@ -104,8 +104,8 @@ showIconsOnThumbnails = true
 preferredIconSize = 48
 
 # Display when live preview is not available
-fillSpec = orig mid mid #333333
-iconFillSpec = orig mid mid #333333
+fillSpec = #333333
+iconFillSpec = mid mid #333333
 
 [normal]
 tint = black
