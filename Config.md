@@ -81,12 +81,9 @@ exposeShowAllDesktops = false
 [display]
 
 # Background picture when skippy-xd is activated
-# Picture specification:
-#   [WIDTHxHEIGHT] [orig|scale|scalek|tile] [left|mid|right] [left|mid|right]
-#   [COLOR|#FFFFFFFF] [PATH]
-# Examples:
-#   background = 500x400 tile right mid #FF0000 /home/richard/screenshots/256.png
-#   background = orig mid mid #FF000080
+# Examples to paint wallpaper, or to tint existing background:
+#   background = /home/richard/screenshots/256.png
+#   background = #00000066
 background =
 
 # Move the mouse cursor when skippy is activated
