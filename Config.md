@@ -164,8 +164,11 @@ miwMouse5 = keysPrev
 
 [tooltip]
 show = true
+showDesktop = false
+showMonitor = false
 offsetX = 0
 offsetY = 5
+width = 0.8
 border = #ffffff
 background = #404040
 opacity = 128
