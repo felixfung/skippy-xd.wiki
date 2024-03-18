@@ -36,6 +36,10 @@ Requires XMonad.Hooks.EwmhDesktops.
 
 Switch and expose works best when focusFollowsMouse = False.
 
+## IceWM
+
+Use clientList = _NET_CLIENT_LIST.
+
 # Distro adoption
 
 Please see
