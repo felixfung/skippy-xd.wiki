@@ -14,6 +14,8 @@ Disable KDE Compositor and use picom to use skippy-xd transparency. Alternativel
 
 Background wallpaper has to be set by fbsetbg or similar.
 
+Use clientList = _NET_CLIENT_LIST.
+
 ## 2bwm
 
 Use clientList = _NET_CLIENT_LIST.
