@@ -199,6 +199,16 @@ If you use standalone X compositors such as picom, skippy-xd can use these compo
 
 Display options for different windows. Highlighted window is the one to he selected. Shadow window are those that are "unmapped": those that are minimized, shaded, or on different virtual desktops, as managed by your window manager.
 
+## Panel
+
+Starting version 0.7.3, skippy-xd can show panels, or docked windows! All windows of type `_NET_WM_WINDOW_TYPE_DOCK` can be shown.
+
+If `showDesktop` is enabled, windows of type `_NET_WM_WINDOW_TYPE_DESKTOP` will also be shown.
+
+You may tint the panels with `backgroundTinting`, to be use in conjunction with the `background` tinting colour.
+
+By default, the paneled windows may be partially hidden behind other displayed windows. Disable `allowOverlap` so panels would not be hidden.
+
 ## Tooltip
 
 Starting version 0.7.3, skippy-xd supports tooltip to show the window name of all displayed window.
