@@ -100,9 +100,12 @@ cornerRadius = 5
 showIconsOnThumbnails = true
 preferredIconSize = 48
 
-# Display when live preview is not available
-fillSpec = #333333
+# Box display when live preview is not available
+# Format: [left|mid|right] [left|mid|right] [COLOR|#FFFFFFFF]
 iconFillSpec = mid mid #333333
+# Box display when live preview is not available, and icon is not available
+# Format: [COLOR|#FFFFFFFF]
+fillSpec = #333333
 
 [normal]
 tint = black
@@ -118,6 +121,26 @@ opacity = 255
 tint = #040404
 tintOpacity = 0
 opacity = 160
+
+[panel]
+show = true
+showDesktop = false
+backgroundTinting = true
+allowOverlap = true
+
+[tooltip]
+show = true
+showDesktop = false
+showMonitor = false
+offsetX = 0
+offsetY = -5
+width = 0.8
+border = #ffffff
+background = #404040
+opacity = 128
+text = #ffffff
+textShadow = black
+font = fixed-11:weight=bold
 
 [bindings]
 
@@ -158,22 +181,7 @@ miwMouse2 = close-ewmh
 miwMouse3 = iconify
 miwMouse4 = keysNext
 miwMouse5 = keysPrev
-
-[tooltip]
-show = true
-showDesktop = false
-showMonitor = false
-offsetX = 0
-offsetY = 5
-width = 0.8
-border = #ffffff
-background = #404040
-opacity = 128
-text = #ffffff
-textShadow = black
-font = fixed-11:weight=bold
 ```
-
 
 ## Client List
 
