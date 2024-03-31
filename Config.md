@@ -215,7 +215,7 @@ You may tint the panels with `backgroundTinting`, to be use in conjunction with 
 
 By default, the paneled windows may be partially hidden behind other displayed windows. Disable `allowOverlap` so panels would not be hidden.
 
-To show `conky` as a panel (non-desktop) window, set in conky config `own_window_type = 'desktop'`, and
+To show `conky` as a panel (non-desktop) window, set in conky config `own_window_type = 'desktop'`, and execute
 ```
 xprop -id $(xdotool search --class conky) -f _NET_WM_WINDOW_TYPE 32a -set _NET_WM_WINDOW_TYPE _NET_WM_WINDOW_TYPE_DOCK &
 ```
