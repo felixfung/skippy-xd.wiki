@@ -185,7 +185,11 @@ miwMouse5 = keysPrev
 
 ## Client List
 
-This option specifies how/what skippy-xd queries xlib or the window manager, regarding the list of windows, in order of z-order. Depending on your window manager, you may want to choose between XQueryTree, _NET_CLIENT_LIST, _WIN_CLIENT_LIST. Please see https://github.com/felixfung/skippy-xd/wiki/Adoption#compatible-desktop-environmentswindow-managers for your environment.
+This option specifies how/what skippy-xd queries xlib or the window manager, regarding the list of windows, in order of z-order.
+
+If you see that skippy-xd is displaying windows that you do not expect to see, or that skippy-xd is missing windows, or the z-order is wrong, please try XQueryTree, _NET_CLIENT_LIST, or _WIN_CLIENT_LIST.
+
+Please see https://github.com/felixfung/skippy-xd/wiki/Adoption#compatible-desktop-environmentswindow-managers for known solutions in your environment.
 
 ## Pseudo transparency
 
