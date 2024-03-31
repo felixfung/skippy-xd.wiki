@@ -197,7 +197,9 @@ Display options for different windows. Highlighted window is the one to he selec
 
 ## Tooltip
 
-Skippy-xd supports tooltip to show the window name of the highlighted window.
+Starting version 0.7.3, skippy-xd supports tooltip to show the window name of all displayed window.
+
+For options `showDesktop` and `showMonitor`, there are potential bugs, probably on X11, leading to crash.
 
 ## Bindings
 
