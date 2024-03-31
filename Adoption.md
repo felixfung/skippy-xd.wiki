@@ -12,9 +12,9 @@ Disable KDE Compositor and use picom to use skippy-xd transparency. Alternativel
 
 ## xfce
 
-Background wallpaper has to be set by fbsetbg or similar.
-
 Use clientList = _NET_CLIENT_LIST.
+
+Set panel/showDesktop = true
 
 ## 2bwm
 
