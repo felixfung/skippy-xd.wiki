@@ -27,6 +27,11 @@ virtual desktop filtering | user config | user config | all desktops
 # opacity is an integer in the range of 0-255
 #
 
+# for system config options, stop and then start new skippy daemon
+# to reload config options
+# all other config options can be reloaded on the fly
+# with skippy-xd --config-reload
+
 [system]
 
 # File path of skippy-xd pipe daemon communication
@@ -89,7 +94,7 @@ exposeShowAllDesktops = false
 # For tinted background:
 #   background = #00000055
 # For transparent background:
-#   background =
+#   background = false
 background = #00000055
 
 # Move the mouse cursor when skippy is activated
