@@ -4,6 +4,8 @@ Skippy-xd window selector!: https://youtu.be/R__zua04xe0
 
 Skippy-xd and tiling managers: https://youtu.be/reUDapFGnmQ
 
+Skippy-xd advanced uses and config options: https://youtu.be/lS33Z2s8xrs
+
 ### Gif demos:
 
 ![](https://github.com/felixfung/skippy-xd/blob/master/gifs/switch.gif)
