@@ -1,3 +1,5 @@
+Youtube video provides a walkthrough of the config file: https://youtu.be/lS33Z2s8xrs
+
 # Basic app usage
 
 This is some hard-coded differences between the 3 app metaphors:
