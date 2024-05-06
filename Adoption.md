@@ -30,7 +30,7 @@ Perfect!
 
 ## awesome
 
-Perfect!
+Perfect! Except with multiple monitors, there is bug.
 
 ## xmonad
 
@@ -41,6 +41,10 @@ Switch and expose works best when focusFollowsMouse = False.
 ## IceWM
 
 Use clientList = _NET_CLIENT_LIST.
+
+## i3
+
+Perfect! Except with multiple monitors, there is bug.
 
 # Distro adoption
 
