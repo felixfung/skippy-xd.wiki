@@ -70,6 +70,10 @@ No package
 
 https://software.manjaro.org/package/skippy-xd
 
+## Mandriva
+
+## openSUSE
+
 ## NixOS
 
 https://github.com/NixOS/nixpkgs/blob/nixos-unstable/pkgs/tools/X11/skippy-xd/default.nix#L41
