@@ -70,6 +70,10 @@ No package
 
 https://software.manjaro.org/package/skippy-xd
 
+## Slackware
+
+https://slackbuilds.org/repository/15.0/desktop/skippy-xd/?search=skippy
+
 ## Mandriva
 
 ## openSUSE
