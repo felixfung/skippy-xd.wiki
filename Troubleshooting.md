@@ -4,7 +4,7 @@ Try different clientList in the config file. See https://github.com/felixfung/sk
 
 # Skippy-xd is not activating!
 
-Check your config file on `keysPivotSwitch`, `keysPivotExpose`, keysPivotPaging`. If they have non-empty entries, then skippy-xd will only activate if one of the keys is held.
+Check your config file on `keysPivotSwitch`, `keysPivotExpose`, `keysPivotPaging`. If they have non-empty entries, then skippy-xd will only activate if one of the keys is held.
 
 # Skippy-xd segfaults after the window manager restarts, or xrandr reconfiguration
 
