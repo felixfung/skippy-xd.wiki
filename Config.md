@@ -90,6 +90,10 @@ exposeShowAllDesktops = false
 
 [display]
 
+# Shows _NET_WM_WINDOW_TYPE_DESKTOP windows
+# which are usually wallpaper/background related
+showDesktop = true
+
 # Background when skippy-xd is activated
 # To display background wallpaper:
 #   background = /home/richard/screenshots/256.png
@@ -141,7 +145,6 @@ opacity = 160
 
 [panel]
 show = true
-showDesktop = false
 backgroundTinting = true
 allowOverlap = true
 
@@ -224,9 +227,7 @@ Display options for different windows. Highlighted window is the one to he selec
 
 ## Panel
 
-Starting version 0.7.3, skippy-xd can show panels, or docked windows! All windows of type `_NET_WM_WINDOW_TYPE_DOCK` can be shown.
-
-If `showDesktop` is enabled, windows of type `_NET_WM_WINDOW_TYPE_DESKTOP` will also be shown.
+Starting version 0.8.0, skippy-xd can show panels, or docked windows! All windows of type `_NET_WM_WINDOW_TYPE_DOCK` can be shown.
 
 You may tint the panels with `backgroundTinting`, to be use in conjunction with the `background` tinting colour.
 
@@ -239,7 +240,7 @@ xprop -id $(xdotool search --class conky) -f _NET_WM_WINDOW_TYPE 32a -set _NET_W
 
 ## Tooltip
 
-Starting version 0.7.3, skippy-xd supports tooltip to show the window name of all displayed window.
+Starting version 0.8.0, skippy-xd supports tooltip to show the window name of all displayed window.
 
 For options `showDesktop` and `showMonitor`, there are potential bugs, probably on X11, leading to crash.
 
@@ -256,3 +257,19 @@ See the sample config file on valid key options and modifiers. Alternatively use
 If you want to set up Alt-Tab to trigger switch (and Shift-Alt-Tab to trigger switch-prev), set up via your environmental hot keys, map `Alt-Tab` to `skippy-xd --switch --next` and `Shift-Alt-Tab` to `skippy-xd --switch --prev`. In the skippy-xd config file, set `keysPivotSwitch` to `Alt_L` (and optionally also `Alt_R`).
 
 Expose and paging can be similar set up (e.g. Super-Tab, Control-Tab, Alt-\`, Alt-1) by binding hot keys with `skippy-xd --expose --next` and `skippy-xd --paging --next` and setting `keysPivotExpose` and `keysPivotPaging`. The `--prev` key can also be set. The feeling of this usage is very different from the toggling usage. Try it out!
+
+# Minimalist shell
+
+You can set up skippy-xd along with your favourite panel(s) to set up your favourite minimalist shell!
+
+To set up, do:
+
+To show `conky` as a panel (non-desktop) window, set in conky config `own_window_type = 'desktop'`, and execute
+```
+xprop -id $(xdotool search --class YOUR_PANEL) -f _NET_WM_WINDOW_TYPE 32a -set _NET_WM_WINDOW_TYPE _NET_WM_WINDOW_TYPE_DOCK &
+```
+to modify YOUR_PANEL window class windows into _NET_WM_WINDOW_TYPE_DOCK types.
+
+Then in the config file, change `panel/allowOverlap` to `false`.
+
+Then, PR #127 (work in progress) allows clicking or hovering/typing into the window panel, allowing your minimalist shell.
