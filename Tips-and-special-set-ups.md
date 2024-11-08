@@ -16,5 +16,8 @@ The feeling of this usage is very different from the toggling usage. Try it out!
 
 # Mouse quick fire set up
 
-Hot corner (e.g. with `xdotool`) is a good way to use skippy-xd with the mouse. There is another way if your mouse has additional buttons. 
+Hot corner (e.g. with `xdotool`) is a good way to use skippy-xd with the mouse. There is another way if your mouse has additional buttons (e.g. buttons 6/7). 
 
+Map your mouse button to an unused keyboard key. Then set that key as the pivot key as well as skippy-xd activation hot key, without the `--next` flag.
+
+Now, you can get a quick expose and paging overview of your desktop with the hold of your mouse button, hover your mouse on the window you want to select, and release the mouse button to select. Alternatively release the mouse button while the mouse is pointed at the desktop to cancel. In the whole operation, your hand does not need to leave the mouse!
