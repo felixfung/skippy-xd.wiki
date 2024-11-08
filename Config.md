@@ -255,13 +255,3 @@ See the sample config file on valid key options and modifiers. Alternatively use
 # Alt-Tab setup
 
 If you want to set up Alt-Tab to trigger switch (and Shift-Alt-Tab to trigger switch-prev), set up via your environmental hot keys, map `Alt-Tab` to `skippy-xd --switch --next` and `Shift-Alt-Tab` to `skippy-xd --switch --prev`. In the skippy-xd config file, set `keysPivotSwitch` to `Alt_L` (and optionally also `Alt_R`).
-
-Expose and paging can be similar set up (e.g. Super-Tab, Control-Tab, Alt-\`, Alt-1) by binding hot keys with `skippy-xd --expose --next` and `skippy-xd --paging --next` and setting `keysPivotExpose` and `keysPivotPaging`. The `--prev` key can also be set. The feeling of this usage is very different from the toggling usage. Try it out!
-
-# Minimalist shell
-
-You can set up skippy-xd along with your favourite panel(s) to set up your favourite minimalist shell!
-
-In the config file, change `panel/allowOverlap` to `false`.
-
-Then, PR https://github.com/felixfung/skippy-xd/pull/127 (work in progress) allows clicking or hovering/typing into the window panel, allowing your minimalist shell.
