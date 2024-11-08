@@ -262,13 +262,6 @@ Expose and paging can be similar set up (e.g. Super-Tab, Control-Tab, Alt-\`, Al
 
 You can set up skippy-xd along with your favourite panel(s) to set up your favourite minimalist shell!
 
-To set up, do:
-
-To show `conky` as a panel (non-desktop) window, set in conky config `own_window_type = 'desktop'`, and modify your panel window class to _NET_WM_WINDOW_TYPE_DOCK by executing
-```
-xprop -id $(xdotool search --class YOUR_PANEL) -f _NET_WM_WINDOW_TYPE 32a -set _NET_WM_WINDOW_TYPE _NET_WM_WINDOW_TYPE_DOCK &
-```
-
-Then in the config file, change `panel/allowOverlap` to `false`.
+In the config file, change `panel/allowOverlap` to `false`.
 
 Then, PR https://github.com/felixfung/skippy-xd/pull/127 (work in progress) allows clicking or hovering/typing into the window panel, allowing your minimalist shell.
