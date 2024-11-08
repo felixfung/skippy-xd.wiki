@@ -2,7 +2,7 @@
 
 You can set up skippy-xd along with your favourite panel(s) to set up your favourite minimalist shell!
 
-In the config file, change `panel/allowOverlap` to `false`.
+In the config file, change `panel/allowOverlap` to `false`, so that the exposed windows will not overlap with the paneled windows.
 
 Then, PR https://github.com/felixfung/skippy-xd/pull/127 (work in progress) allows clicking or hovering/typing into the window panel, allowing your minimalist shell. Please help working on this feature.
 
