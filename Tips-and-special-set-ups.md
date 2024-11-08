@@ -16,3 +16,5 @@ The feeling of this usage is very different from the toggling usage. Try it out!
 
 # Mouse quick fire set up
 
+Hot corner (e.g. with `xdotool`) is a good way to use skippy-xd with the mouse. There is another way if your mouse has additional buttons. 
+
