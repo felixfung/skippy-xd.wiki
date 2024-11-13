@@ -6,6 +6,8 @@ Use clientList = _NET_CLIENT_LIST.
 
 ## KDE
 
+Use clientList = XQueryTree.
+
 Disable "Desktop Effects | fading Popups" to see expo animation.
 
 Disable KDE Compositor and use picom to use skippy-xd transparency. Alternatively turn on pseudoTrans.
@@ -20,7 +22,11 @@ Use clientList = _NET_CLIENT_LIST.
 
 ## openbox
 
+Use clientList = XQueryTree.
+
 Perfect!
+
+Use clientList = XQueryTree.
 
 ## fluxbox
 
@@ -28,9 +34,13 @@ Perfect!
 
 ## awesome
 
+Use clientList = XQueryTree.
+
 Perfect! Except with multiple monitors, there is bug.
 
 ## xmonad
+
+Use clientList = XQueryTree.
 
 Requires XMonad.Hooks.EwmhDesktops.
 
@@ -41,6 +51,8 @@ Switch and expose works best when focusFollowsMouse = False.
 Use clientList = _NET_CLIENT_LIST.
 
 ## i3
+
+Use clientList = XQueryTree.
 
 Perfect! Except with multiple monitors, there is bug.
 
