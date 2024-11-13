@@ -24,19 +24,15 @@ Use clientList = _NET_CLIENT_LIST.
 
 Use clientList = XQueryTree.
 
-Perfect!
-
 ## fluxbox
 
 Use clientList = XQueryTree.
-
-Perfect!
 
 ## awesome
 
 Use clientList = XQueryTree.
 
-Perfect! Except with multiple monitors, there is bug.
+With multiple monitors, there is bug.
 
 ## xmonad
 
@@ -54,7 +50,7 @@ Use clientList = _NET_CLIENT_LIST.
 
 Use clientList = XQueryTree.
 
-Perfect! Except with multiple monitors, there is bug.
+With multiple monitors, there is bug.
 
 # Distro adoption
 
