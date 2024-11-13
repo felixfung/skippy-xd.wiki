@@ -26,9 +26,9 @@ Use clientList = XQueryTree.
 
 Perfect!
 
-Use clientList = XQueryTree.
-
 ## fluxbox
+
+Use clientList = XQueryTree.
 
 Perfect!
 
