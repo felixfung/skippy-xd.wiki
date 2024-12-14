@@ -135,7 +135,7 @@ The feeling of this usage is very different from the toggling usage. Try it out!
 
 You can also invoke expose and paging with a single key, so that pressing and holding the key keeps skippy-xd activated.
 
-For example, for this, you will need this patched version of `xbindkeys` at https://github.com/felixfung/xbindkeys, which has `xbind-skippy` in place of `xbindkey`, and `skippy-runner` in place of `run-command`. Then in `.xbindkeys.scm`, do:
+For this, you will need this patched version of `xbindkeys` at https://github.com/felixfung/xbindkeys, which has `xbind-skippy` in place of `xbindkey`, and `skippy-runner` in place of `run-command`. Then in `.xbindkeys.scm`, do:
 
 ```
 (xbindkey '(Alt Tab) "skippy-xd --switch --pivot --next")
