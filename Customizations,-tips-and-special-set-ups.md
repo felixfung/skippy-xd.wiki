@@ -131,6 +131,30 @@ and in `.xbindkeysrc`:
 
 The feeling of this usage is very different from the toggling usage. Try it out!
 
+## Single key pivot mode
+
+You can also invoke expose and paging with a single key, so that pressing and holding the key keeps skippy-xd activated.
+
+For example, for this, you will need my patched version of `xbindkeys` at https://github.com/felixfung/xbindkeys, which has `xbind-skippy` in place of `xbindkey`, and `skippy-runner` in place of `run-command`. Then in `.xbindkeys.scm`, do:
+
+```
+(xbindkey '(Alt Tab) "skippy-xd --switch --pivot --next")
+(xbindkey '(Shift Alt Tab) "skippy-xd --switch --pivot --prev")
+(xbind-skippy '(Super_L) "skippy-xd --expose --pivot")
+(xbind-skippy '(Super_R) "skippy-xd --paging --pivot")
+```
+
+Alternatively, use this hack to use vanilla `xbindkeys`:
+```
+"skippy-xd --expose --pivot && killall xbindkeys && xbindkeys"
+  Super_L
+
+"skippy-xd --paging --pivot && killall xbindkeys && xbindkeys"
+  Super_R
+```
+
+This set up has quickly become my personal favourite. Try it out!
+
 # Mouse quick fire set up
 
 Hot corner (e.g. with `xdotool`) is a good way to use skippy-xd with the mouse. There is another way if your mouse has additional buttons (e.g. buttons 6/7). 
