@@ -33,22 +33,22 @@ It is probably some issue with your window manager, xlib or X compositing... whe
 Skippy is kind of a 3 in 1, in that it allows 3 different "metaphors": switch, expose, paging.
 
 ```
-skippy-xd --switch
+skippy-xd --switch --pivot --next
 skippy-xd --expose
 skippy-xd --paging
 ```
 
 Switch is the good-old alt-tab, allowing live-preview of windows, arranged based on window last-used ordering.
 
-![](https://github.com/felixfung/skippy-xd/blob/master/gifs/switch.gif)
+![](https://github.com/felixfung/skippy-xd-gifs/blob/main/switch.gif)
 
 Expose arranges the windows so that they do not overlap, and gives the user a quick visual overview of their windows, which allow quick window selection.
 
-![](https://github.com/felixfung/skippy-xd/blob/master/gifs/expose.gif)
+![](https://github.com/felixfung/skippy-xd-gifs/blob/main/expose.gif)
 
 Paging shows all virtual desktops and their windows in an overview mode, and the user selects the virtual desktop with mouse and/or keyboard.
 
-![](https://github.com/felixfung/skippy-xd/blob/master/gifs/paging.gif)
+![](https://github.com/felixfung/skippy-xd-gifs/blob/main/paging.gif)
 
 In addition, the 3 metaphors has these hard-coded behaviour:
 
