@@ -59,8 +59,6 @@ prev/next ordering | always row-row | always column-column | always row-row
 animation | never animation | user config | user config
 virtual desktop filtering | user config | user config | all desktops
 
-It is possible to set up expose and paging with toggling on/off behaviour as well as behaviour similar to Alt-Tab. See next section for set up.
-
 # Set up
 
 Now that you have tried the awesome features of skippy-xd, time to set up for real for daily usage!
