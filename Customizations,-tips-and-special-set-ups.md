@@ -8,13 +8,17 @@ For full details of the skippy-xd config file, see https://github.com/felixfung/
 
 ## Environment set up
 
+Skippy-xd operations always allow both keyboard and mouse. Here are some ideas how to activate skippy-xd with either:
+
+### Keyboard
+
 For simplest set up, simply use your favourite hot key app for these bindings:
 
 ```
-Alt Tab -> skippy-xd --switch --pivot --next
-Shift Alt Tab -> skippy-xd --switch --pivot --prev
-F11 -> skippy-xd --expose
-F12 -> skippy-xd --paging
+Alt Tab => skippy-xd --switch --pivot --next
+Shift Alt Tab => skippy-xd --switch --pivot --prev
+F11 => skippy-xd --expose
+F12 => skippy-xd --paging
 ```
 
 For example, for `xbindkeys`, the `.xbindkeysrc` would be
@@ -32,15 +36,15 @@ For example, for `xbindkeys`, the `.xbindkeysrc` would be
   F12
 ```
 
-For further examples, ee https://wiki.archlinux.org/title/keyboard_shortcuts#Customization, https://wiki.archlinux.org/title/Xbindkeys.
+For further examples, see https://wiki.archlinux.org/title/keyboard_shortcuts#Customization, https://wiki.archlinux.org/title/Xbindkeys.
 
-You can also set up short cuts from your favourite panels to trigger skippy-xd.
+### Mouse
 
-xdotool is one tool to set up hot corner to trigger skippy-xd.
+If you are heavy on mouse operation, you may find efficiency in activating skippy-xd expose and paging modes with mouse:
 
-To set up your own skippy-xd config file, see https://github.com/felixfung/skippy-xd/wiki/Config.
+Set up hot corner to trigger skippy-xd. `xdotool` is one simple tool to achieve this.
 
-For Alt-Tab and similar set up, both hot key and also the config file needs to be set up. See https://github.com/felixfung/skippy-xd/wiki/Config#alt-tab-setup.
+Panel applets is one way to trigger skippy-xd from your favourite panel.
 
 # Minimalist shell set up
 
