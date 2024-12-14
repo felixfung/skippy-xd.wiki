@@ -73,17 +73,7 @@ F11 -> skippy-xd --expose
 F12 -> skippy-xd --paging
 ```
 
-There are 2 places to set up: set up triggers to your liking in your environments to launch skippy-xd, and set up skippy-xd config file to specify skippy-xd behaviour and also mouse/key uses after skippy-xd is launched.
-
-To set up hot keys to link your environment to launch skippy-xd, see for example https://wiki.archlinux.org/title/keyboard_shortcuts#Customization, https://wiki.archlinux.org/title/Xbindkeys.
-
-You can also set up short cuts from your favourite panels to trigger skippy-xd.
-
-`xdotool` is one tool to set up hot corner to trigger skippy-xd.
-
-To set up your own skippy-xd config file, see https://github.com/felixfung/skippy-xd/wiki/Config.
-
-For Alt-Tab and similar set up, *both* hot key and *also* the config file needs to be set up. See https://github.com/felixfung/skippy-xd/wiki/Config#alt-tab-setup.
+For full set up and customization tips and tricks, see https://github.com/felixfung/skippy-xd/wiki/Customizations,-tips-and-special-set-ups.
 
 # skippy-xd --help
 
