@@ -47,7 +47,7 @@ updateFreq = 60.0
 # XQueryTree, _NET_CLIENT_LIST, _WIN_CLIENT_LIST
 # If you see missing windows, or windows that you did not expect,
 # Try a different option
-clientList = XQueryTree
+clientList = _NET_CLIENT_LIST
 
 # when compositors such as picom are not used
 # turn on pseudo-transparency
@@ -81,12 +81,20 @@ showOnlyCurrentMonitor = false
 # windows that are minimized, shaded, or on other virtual desktops
 showShadow = true
 
+# Choose whether to always display sticky windows
+# Switch shows sticky windows regardless of configuration
+showSticky = true
+
 # For switch and expose,
 # Whether to limit window select on current virtual desktop
 # Or allow window selection on all virtual desktops
 # Paging always show all desktops
 switchShowAllDesktops = false
 exposeShowAllDesktops = false
+
+# Whether the filtering of window class
+# Will be persistent across activations
+persistentFiltering = false
 
 [display]
 
@@ -115,7 +123,7 @@ includeFrame = true
 
 # Show window previews with rounded corners,
 # with corner radius in pixels
-cornerRadius = 5
+cornerRadius = 0
 
 # Icon parameters
 showIconsOnThumbnails = true
@@ -146,12 +154,10 @@ opacity = 160
 [panel]
 show = true
 backgroundTinting = true
-allowOverlap = true
+reserveSpace = true
 
 [tooltip]
 show = true
-showDesktop = false
-showMonitor = false
 offsetX = 0
 offsetY = -5
 width = 0.8
@@ -181,16 +187,6 @@ keysIconify = 1
 keysShade = 2
 keysClose = 3
 
-# The "pivot" keys are the Alt in Alt-Tab
-# The key has to be held for skippy-xd to activate
-# And when the key is released, skippy-xd selects the highlighted window.
-# If there are no entries to the pivot key,
-# The behaviour is to toggle skippy-xd activation
-# And no keys need to be held or released
-keysPivotSwitch = Alt_L
-keysPivotExpose = 
-keysPivotPaging = 
-
 # mouse button bindings, options include
 # "no": do nothing
 # "focus": select window
@@ -207,6 +203,13 @@ miwMouse2 = close-ewmh
 miwMouse3 = iconify
 miwMouse4 = keysNext
 miwMouse5 = keysPrev
+
+# The "pivot" keys are the Alt in Alt-Tab
+# During pivot mode, the key has to be held
+# And when the key is released, skippy-xd selects the highlighted window.
+keysPivotSwitch = Alt_L
+keysPivotExpose = 
+keysPivotPaging = 
 ```
 
 ## Client List
