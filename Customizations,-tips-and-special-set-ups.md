@@ -79,6 +79,8 @@ The C regex rules allow shortcuts like this one:
 skippy-xd --expose --window-class XT
 ```
 
+By default, the filtering is reversed after each invocation. To keep the filter persistent, enable the `filter/persistentFiltering` config option.
+
 # Pivot mode
 
 Skippy-xd is activated in one of two modes: toggling or pivot.
