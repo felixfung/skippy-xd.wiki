@@ -246,4 +246,4 @@ Multiple key entries can be set up for each action, separated by space ` `.
 
 See the sample config file on valid key options and modifiers. Alternatively use `xev` program for valid key options and modifiers. This is case sensitive.
 
-The pivot keys are related to pivot mode. See https://github.com/felixfung/skippy-xd/wiki/Tips-and-special-set-ups#pivot-mode for details.
+The pivot keys are related to pivot mode. See https://github.com/felixfung/skippy-xd/wiki/Customizations,-tips-and-special-set-ups#pivot-mode for details.
