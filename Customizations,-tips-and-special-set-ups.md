@@ -1,3 +1,23 @@
+# Full configurations
+
+Skippy-xd set up consists of triggering skippy-xd with your favourite environments and apps, and setting up the skippy-xd config file. The former triggers skippy-xd activation, the latter specifies the behaviour during activation.
+
+## Config file
+
+For full details of the skippy-xd config file, see https://github.com/felixfung/skippy-xd/wiki/Config.
+
+## Environment set up
+
+To set up hot keys to link your environment to launch skippy-xd, see for example https://wiki.archlinux.org/title/keyboard_shortcuts#Customization, https://wiki.archlinux.org/title/Xbindkeys.
+
+You can also set up short cuts from your favourite panels to trigger skippy-xd.
+
+xdotool is one tool to set up hot corner to trigger skippy-xd.
+
+To set up your own skippy-xd config file, see https://github.com/felixfung/skippy-xd/wiki/Config.
+
+For Alt-Tab and similar set up, both hot key and also the config file needs to be set up. See https://github.com/felixfung/skippy-xd/wiki/Config#alt-tab-setup.
+
 # Minimalist shell set up
 
 You can set up skippy-xd along with your favourite panel(s) to set up your favourite minimalist shell!
