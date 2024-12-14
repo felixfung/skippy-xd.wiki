@@ -87,7 +87,8 @@ The available commands are:
   --help              - show this message.
   --debuglog          - enable debugging logs.
 
-  --config            - load/reload configuration file from path.
+  --config            - load/reload configuration file from specifed path.
+  --config-reload     - reload configuration file without changing path.
 
   --start-daemon      - runs as daemon mode.
   --stop-daemon       - terminates skippy-xd daemon.
