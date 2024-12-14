@@ -8,7 +8,31 @@ For full details of the skippy-xd config file, see https://github.com/felixfung/
 
 ## Environment set up
 
-To set up hot keys to link your environment to launch skippy-xd, see for example https://wiki.archlinux.org/title/keyboard_shortcuts#Customization, https://wiki.archlinux.org/title/Xbindkeys.
+For simplest set up, simply use your favourite hot key app for these bindings:
+
+```
+Alt Tab -> skippy-xd --switch --pivot --next
+Shift Alt Tab -> skippy-xd --switch --pivot --prev
+F11 -> skippy-xd --expose
+F12 -> skippy-xd --paging
+```
+
+For example, for `xbindkeys`, the `.xbindkeysrc` would be
+```
+"skippy-xd --switch --pivot --next"
+  Alt + Tab
+
+"skippy-xd --switch --pivot --prev"
+  Alt + Shift + Tab
+
+"skippy-xd --expose"
+  F11
+
+"skippy-xd --paging"
+  F12
+```
+
+For further examples, ee https://wiki.archlinux.org/title/keyboard_shortcuts#Customization, https://wiki.archlinux.org/title/Xbindkeys.
 
 You can also set up short cuts from your favourite panels to trigger skippy-xd.
 
