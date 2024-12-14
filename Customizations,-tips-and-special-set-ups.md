@@ -63,11 +63,21 @@ Use the `--config` command line option to specify the config file path, with the
 - When used with `--start-daemon` option, the daemon reads the config file from the specified path
 - When `skippy-xd --config config_path` is launched, it tells the daemon to reload the config path. All other options are ignored
 
-Simple 
-
 # Window class filtering
 
-Starting version 0.9, skippy-xd allows reloading the config file with a new path!
+Starting version 0.9, skippy-xd allows showing only certain window classes!
+
+Trigger skippy-xd with the `--wm-class` command line option. For example, this would show only XTerm windows, filtering away all other windows:
+
+```
+skippy-xd --expose --window-class XTerm
+```
+
+The C regex rules allow shortcuts like this one:
+
+```
+skippy-xd --expose --window-class XT
+```
 
 # Pivot mode
 
