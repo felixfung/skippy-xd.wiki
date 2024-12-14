@@ -89,7 +89,19 @@ By default, the filtering is reversed after each invocation. To keep the filter 
 
 # Pivot mode
 
-Skippy-xd is activated in one of two modes: toggling or pivot.
+Skippy-xd is activated in one of two modes: toggling or pivot, defaulting to toggle mode.
+
+In toggle mode, skippy-xd is simply activated. A subsequent invocation of skippy-xd leads de-activation without window selection. Hence, invocations toggle skippy-xd on/off.
+
+In pivot mode, a pivot key has to be held for skippy-xd to remain activated. For example, during Alt-Tab, `Alt` is the pivot key, and when it is released, skippy-xd selects the currently highlighted window.
+
+To specify pivot mode, add `--pivot` command line argument. Hence:
+```
+skippy-xd --switch --pivot --next
+skippy-xd --switch --pivot --prev
+```
+
+## Pivot mode for expose and paging
 
 Expose and paging can be similarly set up as Alt-Tab, e.g. with Super-Tab, Control-Tab, Alt-~, Alt-1, so that you hold the pivot key to maintain skippy-xd activation, tap your designated key to highlight the next window, and release the pivot key to select.
 
