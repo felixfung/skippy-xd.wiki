@@ -67,10 +67,10 @@ Now that you have tried the awesome features of skippy-xd, time to set up for re
 
 For simplest set up, simply use your favourite hot key app for these bindings:
 ```
-Alt Tab -> skippy-xd --switch --pivot --next
-Shift Alt Tab -> skippy-xd --switch --pivot --prev
-F11 -> skippy-xd --expose
-F12 -> skippy-xd --paging
+Alt Tab => skippy-xd --switch --pivot --next
+Shift Alt Tab => skippy-xd --switch --pivot --prev
+F11 => skippy-xd --expose
+F12 => skippy-xd --paging
 ```
 
 For full set up and customization tips and tricks, see https://github.com/felixfung/skippy-xd/wiki/Customizations,-tips-and-special-set-ups.
