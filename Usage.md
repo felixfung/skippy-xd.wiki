@@ -63,7 +63,17 @@ It is possible to set up expose and paging with toggling on/off behaviour as wel
 
 # Set up
 
-Now that you have tried the awesome features of skippy-xd, time to set up for real for daily usage! There are 2 places to set up: set up triggers to your liking in your environments to launch skippy-xd, and set up skippy-xd config file to specify skippy-xd behaviour and also mouse/key uses after skippy-xd is launched.
+Now that you have tried the awesome features of skippy-xd, time to set up for real for daily usage!
+
+For simplest set up, simply use your favourite hot key app for these bindings:
+```
+Alt Tab -> skippy-xd --switch --pivot --next
+Shift Alt Tab -> skippy-xd --switch --pivot --prev
+F11 -> skippy-xd --expose
+F12 -> skippy-xd --paging
+```
+
+There are 2 places to set up: set up triggers to your liking in your environments to launch skippy-xd, and set up skippy-xd config file to specify skippy-xd behaviour and also mouse/key uses after skippy-xd is launched.
 
 To set up hot keys to link your environment to launch skippy-xd, see for example https://wiki.archlinux.org/title/keyboard_shortcuts#Customization, https://wiki.archlinux.org/title/Xbindkeys.
 
@@ -75,16 +85,6 @@ To set up your own skippy-xd config file, see https://github.com/felixfung/skipp
 
 For Alt-Tab and similar set up, *both* hot key and *also* the config file needs to be set up. See https://github.com/felixfung/skippy-xd/wiki/Config#alt-tab-setup.
 
-# Troubleshooting
-
-## Some windows are not showing, or showing extra windows, or the window z-order is wrong
-
-Try different clientList in the config file. See https://github.com/felixfung/skippy-xd/wiki/Config#client-list.
-
-## Skippy-xd is not activating!
-
-Check your config file on `keysPivotSwitch`, `keysPivotExpose`, `keysPivotPaging`. If they have non-empty entries, then skippy-xd will only activate if one of the keys is held. This is for the purpose of the `Alt` in `Alt-Tab`.
-
 # skippy-xd --help
 
 ```
@@ -93,11 +93,11 @@ Usage: skippy-xd [command]
 The available commands are:
 
   [no command]        - activate expose once without daemon.
-  --help              - show this message.
-  -S                  - enable debugging logs.
 
-  --config            - read configuration file from path.
-  --config-reload     - reload configuration file from the previous path.
+  --help              - show this message.
+  --debuglog          - enable debugging logs.
+
+  --config            - load/reload configuration file from path.
 
   --start-daemon      - runs as daemon mode.
   --stop-daemon       - terminates skippy-xd daemon.
@@ -105,6 +105,10 @@ The available commands are:
   --switch            - connects to daemon and activate switch.
   --expose            - connects to daemon and activate expose.
   --paging            - connects to daemon and activate paging.
+
+  --wm-class          - displays only windows of specific class.
+
+  --pivot             - activates via pivot mode, as opposed to toggling mode.
 
   --prev              - focus on the previous window.
   --next              - focus on the next window.
