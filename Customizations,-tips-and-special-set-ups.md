@@ -42,9 +42,9 @@ For further examples, see https://wiki.archlinux.org/title/keyboard_shortcuts#Cu
 
 If you are heavy on mouse operation, you may find efficiency in activating skippy-xd expose and paging modes with mouse:
 
-Set up hot corner to trigger skippy-xd. `xdotool` is one simple tool to achieve this.
+- Set up hot corner to trigger skippy-xd. `xdotool` is one simple tool to achieve this.
 
-Panel applets is one way to trigger skippy-xd from your favourite panel.
+- Panel applets is one way to trigger skippy-xd from your favourite panel.
 
 # Minimalist shell set up
 
@@ -77,6 +77,12 @@ The C regex rules allow shortcuts like this one:
 
 ```
 skippy-xd --expose --window-class XT
+```
+
+Use `xdotool` to filter for currently highlighted window class:
+
+```
+skippy-xd --expose --wm-class $(xdotool getwindowclassname $(xdotool getactivewindow))
 ```
 
 By default, the filtering is reversed after each invocation. To keep the filter persistent, enable the `filter/persistentFiltering` config option.
