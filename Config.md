@@ -213,7 +213,7 @@ Please see https://github.com/felixfung/skippy-xd/wiki/Adoption#compatible-deskt
 
 Starting version 0.9, skippy-xd allows showing only certain window classes!
 
-By default, the filtering is reversed after each invocation. To keep the filter persistent, enable the filter/persistentFiltering config option.
+By default, the filtering is reversed after each invocation. To keep the filter persistent, enable the `filter/persistentFiltering` config option.
 
 ## Pseudo transparency
 
