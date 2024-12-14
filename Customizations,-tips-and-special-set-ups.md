@@ -46,6 +46,8 @@ If you are heavy on mouse operation, you may find efficiency in activating skipp
 
 - Panel applets is one way to trigger skippy-xd from your favourite panel.
 
+- Touchpad gestures to invoke skippy-xd, for example https://wiki.archlinux.org/title/Touchegg.
+
 # Minimalist shell set up
 
 You can set up skippy-xd along with your favourite panel(s) to set up your favourite minimalist shell!
