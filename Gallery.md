@@ -8,11 +8,11 @@ Skippy-xd advanced uses and config options: https://youtu.be/lS33Z2s8xrs
 
 ### Gif demos:
 
-![](https://github.com/felixfung/skippy-xd/blob/master/gifs/switch.gif)
+![](https://github.com/felixfung/skippy-xd-gifs/blob/main/switch.gif)
 
-![](https://github.com/felixfung/skippy-xd/blob/master/gifs/expose.gif)
+![](https://github.com/felixfung/skippy-xd-gifs/blob/main/expose.gif)
 
-![](https://github.com/felixfung/skippy-xd/blob/master/gifs/paging.gif)
+![](https://github.com/felixfung/skippy-xd-gifs/blob/main/paging.gif)
 
 ### Old screenshot from wikipedia article
 
