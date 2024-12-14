@@ -101,6 +101,14 @@ skippy-xd --switch --pivot --next
 skippy-xd --switch --pivot --prev
 ```
 
+The pivot key is specified in the skippy-xd config file (See https://github.com/felixfung/skippy-xd/wiki/Config), specifically these:
+
+```
+keysPivotSwitch = Alt_L
+keysPivotExpose = 
+keysPivotPaging = 
+```
+
 ## Pivot mode for expose and paging
 
 Expose and paging can be similarly set up as Alt-Tab, e.g. with Super-Tab, Control-Tab, Alt-~, Alt-1, so that you hold the pivot key to maintain skippy-xd activation, tap your designated key to highlight the next window, and release the pivot key to select.
