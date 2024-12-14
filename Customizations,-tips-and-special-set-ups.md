@@ -54,7 +54,19 @@ In the config file, make sure `panel/reserveSpace` is `true`, so that the expose
 
 Then, PR https://github.com/felixfung/skippy-xd/pull/127 (work in progress) allows clicking or hovering/typing into the window panel, allowing your minimalist shell. Please help working on this feature.
 
+# Config file reloading
+
+Starting version 0.9, skippy-xd allows reloading the config file with a new path!
+
+Simple 
+
+# Window class filtering
+
+Starting version 0.9, skippy-xd allows reloading the config file with a new path!
+
 # Pivot mode
+
+Skippy-xd is activated in one of two modes: toggling or pivot.
 
 Expose and paging can be similarly set up as Alt-Tab, e.g. with Super-Tab, Control-Tab, Alt-~, Alt-1, so that you hold the pivot key to maintain skippy-xd activation, tap your designated key to highlight the next window, and release the pivot key to select.
 
