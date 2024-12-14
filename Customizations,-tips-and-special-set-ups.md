@@ -89,7 +89,7 @@ By default, the filtering is reversed after each invocation. To keep the filter 
 
 # Pivot mode
 
-Skippy-xd is activated in one of two modes: toggling or pivot, defaulting to toggle mode.
+Skippy-xd is activated in one of two modes: toggle or pivot, defaulting to toggle mode.
 
 In toggle mode, skippy-xd is simply activated. A subsequent invocation of skippy-xd leads de-activation without window selection. Hence, invocations toggle skippy-xd on/off.
 
