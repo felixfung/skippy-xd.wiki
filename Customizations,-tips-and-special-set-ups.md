@@ -123,7 +123,7 @@ keysPivotPaging = Control_L
 and in `.xbindkeysrc`:
 ```
 "skippy-xd --expose --pivot --next"
-  Super + Tab
+  Mod4 + Tab
 
 "skippy-xd --paging --pivot --next"
   Control + Tab
