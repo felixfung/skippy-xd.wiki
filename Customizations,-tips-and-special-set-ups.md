@@ -135,7 +135,7 @@ The feeling of this usage is very different from the toggling usage. Try it out!
 
 You can also invoke expose and paging with a single key, so that pressing and holding the key keeps skippy-xd activated.
 
-For example, for this, you will need my patched version of `xbindkeys` at https://github.com/felixfung/xbindkeys, which has `xbind-skippy` in place of `xbindkey`, and `skippy-runner` in place of `run-command`. Then in `.xbindkeys.scm`, do:
+For example, for this, you will need this patched version of `xbindkeys` at https://github.com/felixfung/xbindkeys, which has `xbind-skippy` in place of `xbindkey`, and `skippy-runner` in place of `run-command`. Then in `.xbindkeys.scm`, do:
 
 ```
 (xbindkey '(Alt Tab) "skippy-xd --switch --pivot --next")
@@ -155,10 +155,10 @@ Alternatively, use this hack to use vanilla `xbindkeys`:
 
 This set up has quickly become my personal favourite. Try it out!
 
-# Mouse quick fire set up
+## Mouse pivoting
 
-Hot corner (e.g. with `xdotool`) is a good way to use skippy-xd with the mouse. There is another way if your mouse has additional buttons (e.g. buttons 6/7). 
+Hot corner (e.g. with `xdotool`) is a good way to use skippy-xd with the mouse. There is another way if your mouse has additional buttons (e.g. thumb buttons). 
 
-Map your mouse button to an unused keyboard key. Then set that key as the pivot key as well as skippy-xd activation hot key, without the `--next` flag.
+Map your mouse button to the pivot key and set up as above.
 
-Now, you can get a quick expose and paging overview of your desktop with the hold of your mouse button, hover your mouse on the window you want to select, and release the mouse button to select. Alternatively release the mouse button while the mouse is pointed at the desktop to cancel. In the whole operation, your hand does not need to leave the mouse!
+Now, you can get a quick expose and paging overview of your desktop with the hold of your mouse button, hover your mouse on the window you want to select, and release the mouse button to select. Alternatively release the mouse button while the mouse is pointed at the desktop to cancel. In the whole operation, your hand needs minimal movement!
