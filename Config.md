@@ -1,16 +1,5 @@
 Youtube video provides a walkthrough of the config file: https://youtu.be/lS33Z2s8xrs
 
-# Basic app usage
-
-This is some hard-coded differences between the 3 app metaphors:
-
-behaviour | switch | expose | paging
--- | -- | -- | --
-layout | always XD | user config | always grid
-prev/next ordering | always row-row | always column-column | always row-row
-animation | never animation | user config | user config
-virtual desktop filtering | user config | user config | all desktops
-
 # Sample config file
 
 ```
