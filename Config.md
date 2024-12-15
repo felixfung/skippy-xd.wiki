@@ -209,15 +209,15 @@ If you see that skippy-xd is displaying windows that you do not expect to see, o
 
 Please see https://github.com/felixfung/skippy-xd/wiki/Adoption#compatible-desktop-environmentswindow-managers for known solutions in your environment.
 
+## Pseudo transparency
+
+If you use standalone X compositors such as picom, skippy-xd can use these compositors to handle transparency. Otherwise, turn on pseudoTrans option for pseudo transparency. Some compositors, e.g. KDE compositor, are not compatible with skippy-xd transparency and requires using pseudo transparency.
+
 ## Filtering
 
 Starting version 0.9, skippy-xd allows showing only certain window classes!
 
 By default, the filtering is reversed after each invocation. To keep the filter persistent, enable the `filter/persistentFiltering` config option.
-
-## Pseudo transparency
-
-If you use standalone X compositors such as picom, skippy-xd can use these compositors to handle transparency. Otherwise, turn on pseudoTrans option for pseudo transparency. Some compositors, e.g. KDE compositor, are not compatible with skippy-xd transparency and requires using pseudo transparency.
 
 ## Normal/Highlight/Shadow
 
