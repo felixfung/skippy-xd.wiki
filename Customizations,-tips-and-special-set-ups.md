@@ -158,6 +158,8 @@ Alternatively, use this hack to use vanilla `xbindkeys`:
 
 This set up has quickly become my personal favourite. Try it out!
 
+If your pivot key is not a modifier, then it will fire continuously leading to 100% CPU usage. Use `xset -r keycode` to disable key repetition, the keycode can be found from `xev`.
+
 ## Mouse pivoting
 
 Hot corner (e.g. with `xdotool`) is a good way to use skippy-xd with the mouse. There is another way if your mouse has additional buttons (e.g. thumb buttons). 
