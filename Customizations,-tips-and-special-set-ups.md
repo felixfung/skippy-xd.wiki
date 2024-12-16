@@ -38,6 +38,8 @@ For example, for `xbindkeys`, the `.xbindkeysrc` would be
 
 For further examples, see https://wiki.archlinux.org/title/keyboard_shortcuts#Customization, https://wiki.archlinux.org/title/Xbindkeys.
 
+Of these, `xbindkeys` allows lisp/guile programming, and hence unlimited flexibility in skippy-xd invocation.
+
 ### Mouse
 
 If you are heavy on mouse operation, you may find efficiency in activating skippy-xd expose and paging modes with mouse:
