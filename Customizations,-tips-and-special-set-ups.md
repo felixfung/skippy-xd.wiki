@@ -90,8 +90,8 @@ In toggle mode, skippy-xd is simply activated. A subsequent invocation of skippy
 
 To invoke with toggle mode, use the `--toggle` command line argument. For example:
 ```
-skippy-xd --expose -toggle
-skippy-xd --paging -toggle
+skippy-xd --expose --toggle
+skippy-xd --paging --toggle
 ```
 
 In pivot mode, a pivot key has to be held for skippy-xd to remain activated. For example, during Alt-Tab, `Alt` is the pivot key, and when it is released, skippy-xd selects the currently highlighted window.
@@ -112,7 +112,7 @@ skippy-xd --paging
 
 ## Pivot mode for expose and paging
 
-Expose and paging can be invoked in pivot mode, and thus behave similar to Alt-Tab. For example:
+Expose and paging can be invoked in pivot mode, and thus behave similar to Alt-Tab. For example with `xbindkeys` and `.xbindkeysrc`:
 
 ```
 "skippy-xd --expose --pivot Super_L --next"
@@ -131,22 +131,22 @@ You can also invoke expose and paging with a single key, so that pressing and ho
 For this, you will need this patched version of `xbindkeys` at https://github.com/felixfung/xbindkeys, which has `xbind-skippy` in place of `xbindkey`, and `skippy-runner` in place of `run-command`. Then in `.xbindkeys.scm`, do:
 
 ```
-(xbindkey '(Alt Tab) "skippy-xd --switch --pivot --next")
-(xbindkey '(Shift Alt Tab) "skippy-xd --switch --pivot --prev")
-(xbind-skippy '(Super_L) "skippy-xd --expose --pivot")
-(xbind-skippy '(Super_R) "skippy-xd --paging --pivot")
+(xbindkey '(Alt Tab) "skippy-xd --switch --next")
+(xbindkey '(Shift Alt Tab) "skippy-xd --switch --prev")
+(xbind-skippy '(Super_L) "skippy-xd --expose --pivot Super_L")
+(xbind-skippy '(Super_R) "skippy-xd --paging --pivot Super_R")
 ```
 
 Alternatively, use this hack to use vanilla `xbindkeys`:
 ```
-"skippy-xd --expose --pivot && killall xbindkeys && xbindkeys"
+"skippy-xd --expose --pivot Super_L && killall xbindkeys && xbindkeys"
   Super_L
 
-"skippy-xd --paging --pivot && killall xbindkeys && xbindkeys"
+"skippy-xd --paging --pivot Super_R && killall xbindkeys && xbindkeys"
   Super_R
 ```
 
-If your pivot key is not a modifier, then it will fire continuously leading to 100% CPU usage. Use `xset -r keycode` to disable key repetition, the keycode can be found from `xev`.
+If your pivot key is not a modifier, then it will fire continuously leading to 100% CPU usage. Use `xset -r keycode` to disable key repetition; the keycode can be found from `xev`.
 
 This set up has quickly become my personal favourite. Try it out!
 
