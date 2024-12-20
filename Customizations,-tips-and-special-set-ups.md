@@ -50,13 +50,19 @@ If you are heavy on mouse operation, you may find efficiency in activating skipp
 
 - Touchpad swipe and pinch gestures to invoke skippy-xd, for example https://wiki.archlinux.org/title/Touchegg.
 
-# Minimalist shell set up
+# Panels setup
 
-You can set up skippy-xd along with your favourite panel(s) to set up your favourite minimalist shell!
+Starting version 0.8.0, skippy-xd can show panels, or docked windows! All windows of type _NET_WM_WINDOW_TYPE_DOCK can be shown.
 
-In the config file, make sure `panel/reserveSpace` is `true`, so that the exposed windows will not overlap with the paneled windows.
+To show `conky` in the desktop background while skippy-xd is activated, set in `.conkyrc`
+```
+own_window_type = 'desktop'
+```
 
-Then, PR https://github.com/felixfung/skippy-xd/pull/127 (work in progress) allows clicking or hovering/typing into the window panel, allowing your minimalist shell. Please help working on this feature.
+To show `conky` as a panel while skippy-xd is activated, set `panel/reserveSpace = true` in the skippy-xd config file and set in `.conkyrc`
+```
+own_window_type = 'dock'
+```
 
 # Window class filtering
 
