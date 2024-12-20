@@ -192,13 +192,6 @@ miwMouse2 = close-ewmh
 miwMouse3 = iconify
 miwMouse4 = keysNext
 miwMouse5 = keysPrev
-
-# The "pivot" keys are the Alt in Alt-Tab
-# During pivot mode, the key has to be held
-# And when the key is released, skippy-xd selects the highlighted window.
-keysPivotSwitch = Alt_L
-keysPivotExpose = 
-keysPivotPaging = 
 ```
 
 ## Client List
@@ -245,5 +238,3 @@ Configure keyboard keys to change highlighted windows (e.g. highlight the window
 Multiple key entries can be set up for each action, separated by space ` `.
 
 See the sample config file on valid key options and modifiers. Alternatively use `xev` program for valid key options and modifiers. This is case sensitive.
-
-The pivot keys are related to pivot mode. See https://github.com/felixfung/skippy-xd/wiki/Customizations,-tips-and-special-set-ups#pivot-mode for details.
