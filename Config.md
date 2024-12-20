@@ -8,7 +8,7 @@ Use the `--config` and `--config-reload` command line options to specify the con
 
 - When used with `--start-daemon` option, the daemon reads the config file from the specified path
 - When `skippy-xd --config config_path` is invoked, it tells the daemon to reload the config file at the new path. All other options are ignored
-- When `skippy-xd --config-reload` is invoked,it tells the daemon to reload the config file at the existing path. All other options are ignored
+- When `skippy-xd --config-reload` is invoked, it tells the daemon to reload the config file at the existing path. All other options are ignored
 
 # Sample config file
 
