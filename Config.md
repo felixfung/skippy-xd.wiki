@@ -2,7 +2,7 @@ Youtube video provides a walkthrough of the config file: https://youtu.be/lS33Z2
 
 # Config file reloading
 
-Starting version 0.9, skippy-xd allows reloading the config file with a new path!
+Starting version 0.9.0, skippy-xd allows reloading the config file with a new path!
 
 Use the `--config` and `--config-reload` command line options to specify the config file path, as follows:
 
