@@ -10,7 +10,7 @@ Invoking skippy-xd activation consists simply of launching skippy-xd with differ
 
 Skippy-xd operations always allow both keyboard and mouse. Here are some ideas how to activate skippy-xd with either keyboard or mouse:
 
-### Keyboard invocation
+## Keyboard invocation
 
 For simplest set up, simply use your favourite hot key app for these bindings:
 
@@ -21,7 +21,9 @@ Shift Alt Tab | switch | skippy-xd --switch --prev
 F11 | expose | skippy-xd --expose
 F12 | paging | skippy-xd --paging
 
-For example, for `xbindkeys`, the `.xbindkeysrc` would be
+There are plenty of apps to set up hot keys in Linux. See for example https://wiki.archlinux.org/title/keyboard_shortcuts#Customization.
+
+Of these, `xbindkeys` (https://wiki.archlinux.org/title/Xbindkeys) allows lisp/guile programming, and hence unlimited flexibility in skippy-xd invocation. A simple `.xbindkeysrc` would be
 ```
 "skippy-xd --switch --next"
   Alt + Tab
@@ -35,10 +37,6 @@ For example, for `xbindkeys`, the `.xbindkeysrc` would be
 "skippy-xd --paging"
   F12
 ```
-
-For further examples, see https://wiki.archlinux.org/title/keyboard_shortcuts#Customization, https://wiki.archlinux.org/title/Xbindkeys.
-
-Of these, `xbindkeys` allows lisp/guile programming, and hence unlimited flexibility in skippy-xd invocation.
 
 ### Mouse invocation
 
