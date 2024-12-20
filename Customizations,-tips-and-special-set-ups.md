@@ -1,10 +1,10 @@
 # Full configurations
 
-Skippy-xd set up consists of triggering skippy-xd with your favourite environments and apps, and setting up the skippy-xd config file. The former triggers skippy-xd activation, the latter specifies the behaviour during activation.
+Skippy-xd set up consists of setting up skippy-xd invocation with your favourite environments and apps, and setting up the skippy-xd config file. The former triggers skippy-xd activation, the latter specifies the behaviour during activation.
 
 ## Config file
 
-For full details of the skippy-xd config file, see https://github.com/felixfung/skippy-xd/wiki/Config.
+Most default values in the config file works well. For full details of the skippy-xd config file, see https://github.com/felixfung/skippy-xd/wiki/Config.
 
 ## Environment set up
 
@@ -14,19 +14,19 @@ Skippy-xd operations always allow both keyboard and mouse. Here are some ideas h
 
 For simplest set up, simply use your favourite hot key app for these bindings:
 
-```
-Alt Tab => skippy-xd --switch --pivot --next
-Shift Alt Tab => skippy-xd --switch --pivot --prev
-F11 => skippy-xd --expose
-F12 => skippy-xd --paging
-```
+hot key | metaphor | command
+-- | -- | --
+Alt Tab | switch | skippy-xd --switch --next
+Shift Alt Tab | switch | skippy-xd --switch --prev
+F11 | expose | skippy-xd --expose
+F12 | paging | skippy-xd --paging
 
 For example, for `xbindkeys`, the `.xbindkeysrc` would be
 ```
-"skippy-xd --switch --pivot --next"
+"skippy-xd --switch --next"
   Alt + Tab
 
-"skippy-xd --switch --pivot --prev"
+"skippy-xd --switch --prev"
   Alt + Shift + Tab
 
 "skippy-xd --expose"
@@ -58,16 +58,6 @@ In the config file, make sure `panel/reserveSpace` is `true`, so that the expose
 
 Then, PR https://github.com/felixfung/skippy-xd/pull/127 (work in progress) allows clicking or hovering/typing into the window panel, allowing your minimalist shell. Please help working on this feature.
 
-# Config file reloading
-
-Starting version 0.9, skippy-xd allows reloading the config file with a new path!
-
-Use the `--config` and `--config-reload` command line options to specify the config file path, as follows:
-
-- When used with `--start-daemon` option, the daemon reads the config file from the specified path
-- When `skippy-xd --config config_path` is invoked, it tells the daemon to reload the config file at the new path. All other options are ignored
-- When `skippy-xd --config-reload` is invoked,it tells the daemon to reload the config file at the existing path. All other options are ignored
-
 # Window class filtering
 
 Starting version 0.9, skippy-xd allows showing only certain window classes!
@@ -98,39 +88,37 @@ Skippy-xd is activated in one of two modes: toggle or pivot, defaulting to toggl
 
 In toggle mode, skippy-xd is simply activated. A subsequent invocation of skippy-xd leads de-activation without window selection. Hence, invocations toggle skippy-xd on/off.
 
+To invoke with toggle mode, use the `--toggle` command line argument. For example:
+```
+skippy-xd --expose -toggle
+skippy-xd --paging -toggle
+```
+
 In pivot mode, a pivot key has to be held for skippy-xd to remain activated. For example, during Alt-Tab, `Alt` is the pivot key, and when it is released, skippy-xd selects the currently highlighted window.
 
-To specify pivot mode, add `--pivot` command line argument. Hence:
+To specify pivot mode, add `--pivot` command line argument and specify the pivot key. Hence:
 ```
-skippy-xd --switch --pivot --next
-skippy-xd --switch --pivot --prev
+skippy-xd --switch --pivot Alt_L --next
+skippy-xd --switch --pivot Alt_L --prev
 ```
 
-The pivot key is specified in the skippy-xd config file (https://github.com/felixfung/skippy-xd/wiki/Config), specifically these:
-
+When pivot or toggle modes are not specified,switch defaults to pivot with Alt_L pivot key, while expose and paging defaults to toggle mode. Hence these shortened commands are identical:
 ```
-keysPivotSwitch = Alt_L
-keysPivotExpose = 
-keysPivotPaging = 
+skippy-xd --switch --next
+skippy-xd --switch --prev
+skippy-xd --expose
+skippy-xd --paging
 ```
 
 ## Pivot mode for expose and paging
 
-Expose and paging can be invoked in pivot mode, and thus behave similar to Alt-Tab.
+Expose and paging can be invoked in pivot mode, and thus behave similar to Alt-Tab. For example:
 
-For example, in the config file, do:
 ```
-keysPivotSwitch = Alt_L
-keysPivotExpose = Super_L
-keysPivotPaging = Control_L
-```
-
-and in `.xbindkeysrc`:
-```
-"skippy-xd --expose --pivot --next"
+"skippy-xd --expose --pivot Super_L --next"
   Mod4 + Tab
 
-"skippy-xd --paging --pivot --next"
+"skippy-xd --paging --pivot Control_L --next"
   Control + Tab
 ```
 
@@ -158,9 +146,9 @@ Alternatively, use this hack to use vanilla `xbindkeys`:
   Super_R
 ```
 
-This set up has quickly become my personal favourite. Try it out!
-
 If your pivot key is not a modifier, then it will fire continuously leading to 100% CPU usage. Use `xset -r keycode` to disable key repetition, the keycode can be found from `xev`.
+
+This set up has quickly become my personal favourite. Try it out!
 
 ## Mouse pivoting
 
