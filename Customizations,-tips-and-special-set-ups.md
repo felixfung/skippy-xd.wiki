@@ -152,9 +152,19 @@ By default, the filtering is reversed after each invocation. To keep the filter 
 
 # Panels setup
 
-Starting version 0.8.0, skippy-xd can show panels, or docked windows! All windows of type _NET_WM_WINDOW_TYPE_DOCK can be shown.
+Starting version 0.8.0, skippy-xd can show panels, or docked windows! All windows of type _NET_WM_WINDOW_TYPE_DOCK can be shown. Similarly, starting version 0.9.0, desktop windows of type _NET_WM_WINDOW_TYPE_DESKTOP can be shown as background within skippy-xd.
 
-To show `conky` in the desktop background while skippy-xd is activated, set in `.conkyrc`
+To set up your window to be displayed as panel in skippy-xd, make sure that in the config file `panel/show = true` and do:
+```
+xprop -id $(xdotool search --class window_class) -f _NET_WM_WINDOW_TYPE 32a -set _NET_WM_WINDOW_TYPE _NET_WM_WINDOW_TYPE_DOCK
+```
+
+To set up your window to be displayed as desktop background in skippy-xd, make sure that in the config file `display/showDesktop = true` and do:
+```
+xprop -id $(xdotool search --class window_class) -f _NET_WM_WINDOW_TYPE 32a -set _NET_WM_WINDOW_TYPE _NET_WM_WINDOW_TYPE_DESKTOP
+```
+
+As another example, to show `conky` in the desktop background while skippy-xd is activated, set in `.conkyrc`
 ```
 own_window = true,
 own_window_type = 'desktop'
