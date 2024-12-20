@@ -1,16 +1,16 @@
-# Full configurations
-
 Skippy-xd set up consists of setting up skippy-xd invocation with your favourite environments and apps, and setting up the skippy-xd config file. The former triggers skippy-xd activation, the latter specifies the behaviour during activation.
 
-## Config file
+# Config file
 
 Most default values in the config file works well. For full details of the skippy-xd config file, see https://github.com/felixfung/skippy-xd/wiki/Config.
 
-## Environment set up
+# skippy-xd invocation ideas
 
-Skippy-xd operations always allow both keyboard and mouse. Here are some ideas how to activate skippy-xd with either:
+Invoking skippy-xd activation consists simply of launching skippy-xd with different parameters. With all the great tools in the Linux world, this allows myriad possibilities to use skippy-xd.
 
-### Keyboard
+Skippy-xd operations always allow both keyboard and mouse. Here are some ideas how to activate skippy-xd with either keyboard or mouse:
+
+### Keyboard invocation
 
 For simplest set up, simply use your favourite hot key app for these bindings:
 
@@ -40,7 +40,7 @@ For further examples, see https://wiki.archlinux.org/title/keyboard_shortcuts#Cu
 
 Of these, `xbindkeys` allows lisp/guile programming, and hence unlimited flexibility in skippy-xd invocation.
 
-### Mouse
+### Mouse invocation
 
 If you are heavy on mouse operation, you may find efficiency in activating skippy-xd expose and paging modes with mouse:
 
@@ -68,7 +68,7 @@ own_window_type = 'dock'
 
 # Window class filtering
 
-Starting version 0.9, skippy-xd allows showing only certain window classes!
+Starting version 0.9.0, skippy-xd allows showing only certain window classes!
 
 Trigger skippy-xd with the `--wm-class` command line option. For example, this would show only XTerm windows, filtering away all other windows:
 
@@ -92,7 +92,7 @@ By default, the filtering is reversed after each invocation. To keep the filter 
 
 # Pivot mode
 
-Skippy-xd is activated in one of two modes: toggle or pivot, defaulting to toggle mode.
+Skippy-xd is activated in one of two modes: toggle mode or pivot mode.
 
 In toggle mode, skippy-xd is simply activated. A subsequent invocation of skippy-xd leads de-activation without window selection. Hence, invocations toggle skippy-xd on/off.
 
@@ -110,7 +110,7 @@ skippy-xd --switch --pivot Alt_L --next
 skippy-xd --switch --pivot Alt_L --prev
 ```
 
-When pivot or toggle modes are not specified,switch defaults to pivot with Alt_L pivot key, while expose and paging defaults to toggle mode. Hence these shortened commands are identical:
+When pivot or toggle modes are not specified, switch defaults to pivot with Alt_L pivot key, while expose and paging defaults to toggle mode. Hence these shortened commands are identical:
 ```
 skippy-xd --switch --next
 skippy-xd --switch --prev
@@ -154,7 +154,7 @@ Alternatively, use this hack to use vanilla `xbindkeys`:
   Super_R
 ```
 
-If your pivot key is not a modifier, then it will fire continuously leading to 100% CPU usage. Use `xset -r keycode` to disable key repetition; the keycode can be found from `xev`.
+If your pivot key is not a modifier (Shift, Control, etc), then it will fire continuously leading to 100% CPU usage. Use `xset -r keycode` to disable key repetition; the keycode can be found from `xev`.
 
 This set up has quickly become my personal favourite. Try it out!
 
