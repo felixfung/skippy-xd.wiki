@@ -68,13 +68,13 @@ Trigger skippy-xd with the `--wm-class` command line option. For example, this w
 skippy-xd --expose --window-class XTerm
 ```
 
-The C regex rules allow shortcuts like this one:
+The filtering follows POSIX regex rules, which allow many possibilities, including shortcuts like this one:
 
 ```
 skippy-xd --expose --window-class XT
 ```
 
-Use `xdotool` to filter for currently highlighted window class:
+One simple use is to use `xdotool` to filter for currently highlighted window class:
 
 ```
 skippy-xd --expose --wm-class $(xdotool getwindowclassname $(xdotool getactivewindow))
