@@ -56,11 +56,13 @@ Starting version 0.8.0, skippy-xd can show panels, or docked windows! All window
 
 To show `conky` in the desktop background while skippy-xd is activated, set in `.conkyrc`
 ```
+own_window = true,
 own_window_type = 'desktop'
 ```
 
 To show `conky` as a panel while skippy-xd is activated, set `panel/reserveSpace = true` in the skippy-xd config file and set in `.conkyrc`
 ```
+own_window = true,
 own_window_type = 'dock'
 ```
 
