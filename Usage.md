@@ -33,7 +33,7 @@ It is probably some issue with your window manager, xlib or X compositing... whe
 Skippy is kind of a 3 in 1, in that it allows 3 different "metaphors": switch, expose, paging.
 
 ```
-skippy-xd --switch --pivot --next
+skippy-xd --switch --next
 skippy-xd --expose
 skippy-xd --paging
 ```
@@ -52,7 +52,7 @@ Paging shows all virtual desktops and their windows in an overview mode, and the
 
 In addition, the 3 metaphors has these hard-coded behaviour:
 
-behaviour | alt-tab | expose | paging
+behaviour | switch | expose | paging
 -- | -- | -- | --
 layout | always XD | user config | always grid
 prev/next ordering | always row-row | always column-column | always row-row
@@ -64,12 +64,13 @@ virtual desktop filtering | user config | user config | all desktops
 Now that you have tried the awesome features of skippy-xd, time to set up for real for daily usage!
 
 For simplest set up, simply use your favourite hot key app for these bindings:
-```
-Alt Tab => skippy-xd --switch --pivot --next
-Shift Alt Tab => skippy-xd --switch --pivot --prev
-F11 => skippy-xd --expose
-F12 => skippy-xd --paging
-```
+
+hot key | metaphor | command
+-- | -- | --
+Alt Tab | switch | skippy-xd --switch --next
+Shift Alt Tab | switch | skippy-xd --switch --prev
+F11 | expose | skippy-xd --expose
+F12 | paging | skippy-xd --paging
 
 For full set up and customization tips and tricks, see https://github.com/felixfung/skippy-xd/wiki/Customizations,-tips-and-special-set-ups.
 
@@ -83,9 +84,9 @@ The available commands are:
   [no command]        - activate expose once without daemon.
 
   --help              - show this message.
-  --debuglog          - enable debugging logs.
+  --debug-log         - enable debugging logs.
 
-  --config            - load/reload configuration file from specifed path.
+  --config            - load/reload configuration file from specified path.
   --config-reload     - reload configuration file without changing path.
 
   --start-daemon      - runs as daemon mode.
@@ -97,7 +98,8 @@ The available commands are:
 
   --wm-class          - displays only windows of specific class.
 
-  --pivot             - activates via pivot mode, as opposed to toggling mode.
+  --toggle            - activates via toggle mode.
+  --pivot             - activates via pivot mode with specified pivot key.
 
   --prev              - focus on the previous window.
   --next              - focus on the next window.
