@@ -38,6 +38,8 @@ Of these, `xbindkeys` (https://wiki.archlinux.org/title/Xbindkeys) allows lisp/g
   F12
 ```
 
+Further ideas include key combinations and key double tapping to invoke skippy-xd.
+
 ## Mouse invocation
 
 If you are heavy on mouse operation, you may find efficiency in activating skippy-xd expose and paging modes with mouse:
@@ -68,7 +70,7 @@ skippy-xd --switch --pivot Alt_L --next
 skippy-xd --switch --pivot Alt_L --prev
 ```
 
-When pivot or toggle modes are not specified, switch defaults to pivot with Alt_L pivot key, while expose and paging defaults to toggle mode. Hence these shortened commands are identical:
+When pivot or toggle modes are not specified, switch defaults to pivot with Alt_L pivot key, while expose and paging defaults to toggle mode. Hence these shortened commands are identical to those above:
 ```
 skippy-xd --switch --next
 skippy-xd --switch --prev
