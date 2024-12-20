@@ -230,12 +230,7 @@ Display options for different windows. Highlighted window is the one to he selec
 
 Starting version 0.8.0, skippy-xd can show panels, or docked windows! All windows of type `_NET_WM_WINDOW_TYPE_DOCK` can be shown.
 
-You may tint the panels with `backgroundTinting`, to be use in conjunction with the `background` tinting colour.
-
-To show `conky` as a panel (non-desktop) window, set in conky config `own_window_type = 'desktop'`, and execute
-```
-xprop -id $(xdotool search --class conky) -f _NET_WM_WINDOW_TYPE 32a -set _NET_WM_WINDOW_TYPE _NET_WM_WINDOW_TYPE_DOCK &
-```
+You may tint the panels with `backgroundTinting`, to be use in conjunction with the `background`, so that the panel tints together with the background.
 
 ## Tooltip
 
