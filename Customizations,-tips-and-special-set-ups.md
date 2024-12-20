@@ -38,7 +38,7 @@ Of these, `xbindkeys` (https://wiki.archlinux.org/title/Xbindkeys) allows lisp/g
   F12
 ```
 
-### Mouse invocation
+## Mouse invocation
 
 If you are heavy on mouse operation, you may find efficiency in activating skippy-xd expose and paging modes with mouse:
 
@@ -47,46 +47,6 @@ If you are heavy on mouse operation, you may find efficiency in activating skipp
 - Panel applets is one way to trigger skippy-xd from your favourite panel.
 
 - Touchpad swipe and pinch gestures to invoke skippy-xd, for example https://wiki.archlinux.org/title/Touchegg.
-
-# Panels setup
-
-Starting version 0.8.0, skippy-xd can show panels, or docked windows! All windows of type _NET_WM_WINDOW_TYPE_DOCK can be shown.
-
-To show `conky` in the desktop background while skippy-xd is activated, set in `.conkyrc`
-```
-own_window = true,
-own_window_type = 'desktop'
-```
-
-To show `conky` as a panel while skippy-xd is activated, set `panel/reserveSpace = true` in the skippy-xd config file and set in `.conkyrc`
-```
-own_window = true,
-own_window_type = 'dock'
-```
-
-# Window class filtering
-
-Starting version 0.9.0, skippy-xd allows showing only certain window classes!
-
-Trigger skippy-xd with the `--wm-class` command line option. For example, this would show only XTerm windows, filtering away all other windows:
-
-```
-skippy-xd --expose --window-class XTerm
-```
-
-The filtering follows POSIX regex rules, which allow many possibilities, including shortcuts like this one:
-
-```
-skippy-xd --expose --window-class XT
-```
-
-One simple use is to use `xdotool` to filter for currently highlighted window class:
-
-```
-skippy-xd --expose --wm-class $(xdotool getwindowclassname $(xdotool getactivewindow))
-```
-
-By default, the filtering is reversed after each invocation. To keep the filter persistent, enable the `filter/persistentFiltering` config option.
 
 # Pivot mode
 
@@ -163,3 +123,43 @@ Hot corner (e.g. with `xdotool`) is a good way to use skippy-xd with the mouse. 
 Map your mouse button to the pivot key and set up as above.
 
 Now, you can get a quick expose and paging overview of your desktop with the hold of your mouse button, hover your mouse on the window you want to select, and release the mouse button to select. Click at the desktop to cancel. In the whole operation, your hand needs minimal movement!
+
+# Window class filtering
+
+Starting version 0.9.0, skippy-xd allows showing only certain window classes!
+
+Trigger skippy-xd with the `--wm-class` command line option. For example, this would show only XTerm windows, filtering away all other windows:
+
+```
+skippy-xd --expose --window-class XTerm
+```
+
+The filtering follows POSIX regex rules, which allow many possibilities, including shortcuts like this one:
+
+```
+skippy-xd --expose --window-class XT
+```
+
+One simple use is to use `xdotool` to filter for currently highlighted window class:
+
+```
+skippy-xd --expose --wm-class $(xdotool getwindowclassname $(xdotool getactivewindow))
+```
+
+By default, the filtering is reversed after each invocation. To keep the filter persistent, enable the `filter/persistentFiltering` config option.
+
+# Panels setup
+
+Starting version 0.8.0, skippy-xd can show panels, or docked windows! All windows of type _NET_WM_WINDOW_TYPE_DOCK can be shown.
+
+To show `conky` in the desktop background while skippy-xd is activated, set in `.conkyrc`
+```
+own_window = true,
+own_window_type = 'desktop'
+```
+
+To show `conky` as a panel while skippy-xd is activated, set `panel/reserveSpace = true` in the skippy-xd config file and set in `.conkyrc`
+```
+own_window = true,
+own_window_type = 'dock'
+```
