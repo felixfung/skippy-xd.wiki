@@ -180,4 +180,4 @@ own_window = true,
 own_window_type = 'desktop'
 ```
 
-Unfortunately, it is technically impossible to click or send events to the panels. See #124, #127, #128 for details.
+Unfortunately, it is technically impossible to click or send events to the panels.
