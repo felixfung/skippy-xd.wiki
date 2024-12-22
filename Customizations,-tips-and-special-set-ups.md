@@ -99,10 +99,18 @@ You can also invoke expose and paging with a single key, so that pressing and ho
 For this, you will need this patched version of `xbindkeys` at https://github.com/felixfung/xbindkeys, which has `xbind-skippy` in place of `xbindkey`, and `skippy-runner` in place of `run-command`. Then in `.xbindkeys.scm`, do:
 
 ```
-(xbindkey '(Alt Tab) "skippy-xd --switch --next")
-(xbindkey '(Shift Alt Tab) "skippy-xd --switch --prev")
-(xbind-skippy '(Super_L) "skippy-xd --expose --pivot Super_L")
-(xbind-skippy '(Super_R) "skippy-xd --paging --pivot Super_R")
+(xbindkey
+    '(Alt Tab)
+    "skippy-xd --switch --next")
+(xbindkey
+    '(Shift Alt Tab)
+    "skippy-xd --switch --prev")
+(xbind-skippy
+    '(Super_L)
+    "skippy-xd --expose --pivot Super_L")
+(xbind-skippy
+    '(Super_R)
+    "skippy-xd --paging --pivot Super_R")
 ```
 
 Alternatively, use this hack to use vanilla `xbindkeys`:
