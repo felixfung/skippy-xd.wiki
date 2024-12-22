@@ -150,28 +150,34 @@ skippy-xd --expose --wm-class $(xdotool getwindowclassname $(xdotool getactivewi
 
 By default, the filtering is reversed after each invocation. To keep the filter persistent, enable the `filter/persistentFiltering` config option.
 
-# Panels setup
+# Dashboard setup
 
-Starting version 0.8.0, skippy-xd can show panels, or docked windows! All windows of type _NET_WM_WINDOW_TYPE_DOCK can be shown. Similarly, starting version 0.9.0, desktop windows of type _NET_WM_WINDOW_TYPE_DESKTOP can be shown as background within skippy-xd.
+You can set up skippy-xd with your choice of panels and windows to create your own dashboard!
 
-To set up your window to be displayed as panel in skippy-xd, make sure that in the config file `panel/show = true` and do:
+You can achieve that by setting up panel and desktop windows to be displayed during skippy-xd activation, by setting `panel/show = true` and `display/showDesktop = true` in the skippy-xd config file. This would show `_NET_WM_WINDOW_TYPE_DOCK` and `_NET_WM_WINDOW_TYPE_DESKTOP` type windows, respectively.
+
+Set `panel/reserveSpace = true`. Then, window selection will reserve space for panel windows. Desktop windows are always covered.
+
+To set a class of windows as panel window, do:
 ```
 xprop -id $(xdotool search --class window_class) -f _NET_WM_WINDOW_TYPE 32a -set _NET_WM_WINDOW_TYPE _NET_WM_WINDOW_TYPE_DOCK
 ```
 
-To set up your window to be displayed as desktop background in skippy-xd, make sure that in the config file `display/showDesktop = true` and do:
+To set a class of windows as desktop window, do:
 ```
 xprop -id $(xdotool search --class window_class) -f _NET_WM_WINDOW_TYPE 32a -set _NET_WM_WINDOW_TYPE _NET_WM_WINDOW_TYPE_DESKTOP
 ```
 
-As another example, to show `conky` in the desktop background while skippy-xd is activated, set in `.conkyrc`
+To show `conky` as a panel window, set in `.conkyrc`
+```
+own_window = true,
+own_window_type = 'dock'
+```
+
+To show `conky` in the desktop window, set in `.conkyrc`
 ```
 own_window = true,
 own_window_type = 'desktop'
 ```
 
-To show `conky` as a panel while skippy-xd is activated, set `panel/reserveSpace = true` in the skippy-xd config file and set in `.conkyrc`
-```
-own_window = true,
-own_window_type = 'dock'
-```
+Unfortunately, it is technically impossible to click or send events to the panels. See #124, #127, #128 for details.
