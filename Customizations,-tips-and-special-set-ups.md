@@ -152,11 +152,13 @@ By default, the filtering is reversed after each invocation. To keep the filter 
 
 # Dashboard setup
 
-You can set up skippy-xd with your choice of panels and windows to create your own dashboard!
+You can set up skippy-xd with your choice of panels and windows to create your own dashboard! Then, during skippy-xd activation, your choice of informational windows will be displayed as well.
 
-You can achieve that by setting up panel and desktop windows to be displayed during skippy-xd activation, by setting `panel/show = true` and `display/showDesktop = true` in the skippy-xd config file. This would show `_NET_WM_WINDOW_TYPE_DOCK` and `_NET_WM_WINDOW_TYPE_DESKTOP` type windows, respectively.
+There are panel windows, and desktop windows, of type `_NET_WM_WINDOW_TYPE_DOCK` and `_NET_WM_WINDOW_TYPE_DESKTOP`, respectively. Display them by setting in the skippy-xd config file, `panel/show = true` and `display/showDesktop = true`, respectively.
 
 Set `panel/reserveSpace = true`. Then, window selection will reserve space for panel windows. Desktop windows are always covered.
+
+You can customize scripts to display or hide panel and desktop windows alongside skippy-xd activations. Your creativity is the limit!
 
 To set a class of windows as panel window, do:
 ```
