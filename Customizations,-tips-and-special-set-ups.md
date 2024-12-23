@@ -156,6 +156,11 @@ One simple use is to use `xdotool` to filter for currently highlighted window cl
 skippy-xd --expose --wm-class $(xdotool getwindowclassname $(xdotool getactivewindow))
 ```
 
+Another use is to couple with `yad` or similar to achieve a window filter and selector:
+```
+skippy-xd --expose --wm-class $(yad --entry)
+```
+
 By default, the filtering is reversed after each invocation. To keep the filter persistent, enable the `filter/persistentFiltering` config option.
 
 # Dashboard setup
