@@ -188,7 +188,7 @@ There are panel windows, and desktop windows, of type `_NET_WM_WINDOW_TYPE_DOCK`
 
 Set `panel/reserveSpace = true`. Then, window selection will reserve space for panel windows. Desktop windows are always covered.
 
-You can customize scripts to display or hide panel and desktop windows alongside skippy-xd activations. Your creativity is the limit!
+Wrap customized scripts around your skippy-xd invocations to display or hide panel. Your creativity is the limit!
 
 To set a class of windows as panel window, do:
 ```
