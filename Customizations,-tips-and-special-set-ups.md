@@ -50,6 +50,14 @@ If you are heavy on mouse operation, you may find efficiency in activating skipp
 
 - Touchpad swipe and pinch gestures to invoke skippy-xd, for example https://wiki.archlinux.org/title/Touchegg.
 
+## Custom script wrapping
+
+As skippy-xd invocation involves no more than command line invocation, you can wrap skippy-xd invocations around your own customized scripts!
+
+Ideas include loading different skippy-xd config files under different situations with `skippy-xd --config` or `skippy-xd --config-reload` options. For example, you may want different filtering options under different hot keys.
+
+Another possibility is to show different panel or desktop windows within your wrapper script. See https://github.com/felixfung/skippy-xd/wiki/Customizations,-tips-and-special-set-ups#dashboard-setup.
+
 # Pivot mode
 
 Skippy-xd is activated in one of two modes: toggle mode or pivot mode.
