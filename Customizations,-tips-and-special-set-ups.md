@@ -107,18 +107,24 @@ For this, you will need this patched version of `xbindkeys` at https://github.co
     "skippy-xd --switch --prev")
 (xbind-skippy
     '(Super_L)
-    "skippy-xd --expose --pivot Super_L")
+    "skippy-xd --expose \
+         --pivot Super_L")
 (xbind-skippy
     '(Super_R)
-    "skippy-xd --paging --pivot Super_R")
+    "skippy-xd --paging \
+         --pivot Super_R")
 ```
 
 Alternatively, use this hack to use vanilla `xbindkeys`:
 ```
-"skippy-xd --expose --pivot Super_L && killall xbindkeys && xbindkeys"
+"skippy-xd --expose \
+     --pivot Super_L \
+     && killall xbindkeys && xbindkeys"
   Super_L
 
-"skippy-xd --paging --pivot Super_R && killall xbindkeys && xbindkeys"
+"skippy-xd --paging \
+     --pivot Super_R \
+     && killall xbindkeys && xbindkeys"
   Super_R
 ```
 
