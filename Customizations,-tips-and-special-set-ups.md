@@ -167,7 +167,7 @@ Another use is to couple with `yad` or similar to achieve a window filter and se
 skippy-xd --expose --wm-class $(yad --entry)
 ```
 
-You may to search over all virtual desktops by first reloading the config file with `filter/exposeShowAllDesktops = true`
+You may want to search over all virtual desktops by first reloading the config file with `filter/exposeShowAllDesktops = true`
 
 
 By default, the filtering is reversed after each invocation. To keep the filter persistent, enable the `filter/persistentFiltering` config option.
