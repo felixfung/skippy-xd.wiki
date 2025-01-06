@@ -29,3 +29,7 @@ Skippy-xd advanced uses and config options: https://youtu.be/lS33Z2s8xrs
 ### Expose uses on XD layout, with additional visual effects from picom
 
 ![undefined - Imgur](https://github.com/felixfung/skippy-xd/assets/11221765/5d7c90bd-30ba-4bbd-93ac-e4bd24e8d534)
+
+### Setting up skippy-xd in conjunction with another desktop pager app
+
+![image](https://github.com/user-attachments/assets/9ead2a99-c427-4d36-a399-8fc40304e048)
