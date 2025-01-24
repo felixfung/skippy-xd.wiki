@@ -110,13 +110,16 @@ For this, you will need this patched version of `xbindkeys` at https://github.co
 (xbindkey
     '(Alt Tab)
     "skippy-xd --switch --next")
+
 (xbindkey
     '(Shift Alt Tab)
     "skippy-xd --switch --prev")
+
 (xbind-skippy
     '(Super_L)
     "skippy-xd --expose \
          --pivot Super_L")
+
 (xbind-skippy
     '(Super_R)
     "skippy-xd --paging \
