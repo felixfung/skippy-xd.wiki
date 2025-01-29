@@ -216,3 +216,26 @@ own_window_type = 'desktop'
 ```
 
 Unfortunately, it is technically impossible to click or send events to the panels.
+
+# XScreen
+
+Starting version 0.10.0, skippy-xd supports XScreen!
+
+For each screen, launch a separate skippy-xd daemon.
+
+For the client skipp-xd app, it needs to read the DISPLAY variable to connect to the right daemon. This script by nPHYN1T3 automate this:
+```
+#!/bin/bash
+
+xdotool keyup 0xffeb
+xdotool keyup 0xffe3
+xdotool keyup 0xffe9
+xdotool click --clearmodifiers 1
+
+SCREEN=`xdotool getmouselocation | awk '{print $3}'`
+SCREEN=${SCREEN#screen:}
+
+DISPLAY=:0.${SCREEN} skippy-xd --expose
+```
+
+Config option `filter/showOnlyCurrentScreen` controls whether to filter to the current XScreen.
