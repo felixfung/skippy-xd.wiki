@@ -238,7 +238,7 @@ Config option `filter/showOnlyCurrentScreen` controls whether to filter to the c
 
 Skippy-xd is script-able!
 
-As skippy-xd invocation involves no more than command line invocation, simply wrap invocations around your customized shell scripts. Then, in your invocation routine, invoke the script rather than skippy-xd directly.
+As skippy-xd invocation involves no more than command line invocation, simply wrap invocations around your customized shell scripts. Then, in your invocation routine, invoke the script rather than invoke skippy-xd directly.
 
 Ideas include loading different skippy-xd config files under different situations with `skippy-xd --config` or `skippy-xd --config-reload` options. For example, you may want different filtering options under different hot keys.
 
