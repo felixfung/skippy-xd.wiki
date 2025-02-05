@@ -50,14 +50,6 @@ If you are heavy on mouse operation, you may find efficiency in activating skipp
 
 - Touchpad swipe and pinch gestures to invoke skippy-xd, for example https://wiki.archlinux.org/title/Touchegg.
 
-## Custom script wrapping
-
-As skippy-xd invocation involves no more than command line invocation, you can wrap skippy-xd invocations around your own customized scripts!
-
-Ideas include loading different skippy-xd config files under different situations with `skippy-xd --config` or `skippy-xd --config-reload` options. For example, you may want different filtering options under different hot keys.
-
-Another possibility is to show different panel or desktop windows within your wrapper script. See https://github.com/felixfung/skippy-xd/wiki/Customizations,-tips-and-special-set-ups#dashboard-setup.
-
 # Pivot mode
 
 Skippy-xd is activated in one of two modes: toggle mode or pivot mode.
@@ -239,3 +231,15 @@ DISPLAY=:0.${SCREEN} skippy-xd --expose
 ```
 
 Config option `filter/showOnlyCurrentScreen` controls whether to filter to the current XScreen.
+
+# Scripting
+
+Skippy-xd is script-able!
+
+As skippy-xd invocation involves no more than command line invocation, simply wrap invocations around your customized shell scripts. Then, in your invocation routine, invoke the script rather than skippy-xd directly.
+
+Ideas include loading different skippy-xd config files under different situations with `skippy-xd --config` or `skippy-xd --config-reload` options. For example, you may want different filtering options under different hot keys.
+
+Another possibility is to show or hide different panel or desktop windows for skippy-xd dashboarding.
+
+Starting version 0.10.0, skippy-xd returns the window ID or virtual desktop ID. `xdotool` is a friend to further process these outputs ;)
