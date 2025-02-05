@@ -244,4 +244,4 @@ Ideas include loading different skippy-xd config files under different situation
 
 Another possibility is to show or hide different panel or desktop windows for skippy-xd dashboarding.
 
-Starting version 0.10.0, skippy-xd returns the window ID or virtual desktop ID. `xdotool` is a friend to further process these outputs ;)
+Starting version 0.10.0, skippy-xd returns the selected window ID or virtual desktop ID. Now, skippy-xd is not just a window selector to focus selected window. With the selected window ID or virtual desktop ID, you can use `xdotool` or similar tools to achieve your windowing maneuvers. You can even store/restore the originally focused window, then the invocation of skippy-xd really is not about window focusing anymore!
