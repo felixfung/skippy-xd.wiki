@@ -50,6 +50,8 @@ If you are heavy on mouse operation, you may find efficiency in activating skipp
 
 - Touchpad swipe and pinch gestures to invoke skippy-xd, for example https://wiki.archlinux.org/title/Touchegg.
 
+- Mouse pivoting: https://github.com/felixfung/skippy-xd/wiki/Customizations,-tips-and-special-set-ups#mouse-pivoting
+
 # Pivot mode
 
 Skippy-xd is activated in one of two modes: toggle mode or pivot mode.
