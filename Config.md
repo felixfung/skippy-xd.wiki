@@ -7,8 +7,8 @@ Starting version 0.9.0, skippy-xd allows reloading the config file with a new pa
 Use the `--config` and `--config-reload` command line options to specify the config file path, as follows:
 
 - When used with `--start-daemon` option, the daemon reads the config file from the specified path
-- When `skippy-xd --config config_path` is invoked, it tells the daemon to reload the config file at the new path. All other options are ignored
-- When `skippy-xd --config-reload` is invoked, it tells the daemon to reload the config file at the existing path. All other options are ignored
+- When `skippy-xd --config config_path` is invoked, it tells the daemon to reload the config file at the new path
+- When `skippy-xd --config-reload` is invoked, it tells the daemon to reload the config file at the existing path
 
 # Sample config file
 
