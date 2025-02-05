@@ -35,8 +35,11 @@ Use the `--config` and `--config-reload` command line options to specify the con
 
 [system]
 
-# File path of skippy-xd pipe daemon communication
-pipePath = /tmp/skippy-xd-fifo
+# File path for client-to-daemon communication
+daemonPath = /tmp/skippy-xd-fifo
+
+# File path for daemon-to-client communication
+clientPath = /tmp/skippy-xd-fofi
 
 # Frequency to update pixmaps
 updateFreq = 60.0
@@ -54,6 +57,11 @@ pseudoTrans = true
 
 [layout]
 
+# After this time, pivot "locks" into toggle mode
+# And the pivot key no longer needs to be held
+# Set to 0 to disable pivot locking
+pivotLockingTime = 0
+
 # Wait time before displaying switch previews
 switchWaitDuration = 100
 
@@ -64,8 +72,9 @@ animationDuration = 200
 # Relative minimal distance between windows
 distance = 50
 
-# exposeLayout=xd uses the same layout as switcher, maximizing screen estate
-# exposeLayout=boxy tends to preserve window positions, thus guiding the eye more
+# xd layout is the switch layout
+# boxy layout uses box heuristics
+# cosmos layout uses physics based modeling [EXPERIMENTAL]
 exposeLayout = boxy
 
 # Whether to show the window bigger than its original size
@@ -73,8 +82,11 @@ allowUpscale = false
 
 [filter]
 
-# in multi-monitor setting, whether to filter windows by monitor
+# in Xinerama multi-monitor setting, whether to filter windows by Xinerama monitor
 showOnlyCurrentMonitor = false
+
+# display only windows on the current XScreen
+showOnlyCurrentScreen = true
 
 # Choose whether to show shadow windows:
 # windows that are minimized, shaded, or on other virtual desktops
@@ -160,10 +172,10 @@ show = true
 offsetX = 0
 offsetY = -5
 width = 0.8
-border = #ffffff
-background = #404040
+border = #0e0e0e
+background = #202020
 opacity = 128
-text = #ffffff
+text = white
 textShadow = black
 font = fixed-11:weight=bold
 
