@@ -141,7 +141,7 @@ This set up has quickly become my personal favourite. Try it out!
 
 Hot corner (e.g. with `xdotool`) is a good way to use skippy-xd with the mouse. There is another way if your mouse has additional buttons (e.g. thumb buttons). 
 
-Map your mouse button to the pivot key and set up as above.
+Map your mouse button to a keyboard key, and set the keyboard key as pivot key as above. There are many tools to achieve this mouse-to-keyboard mapping: https://wiki.archlinux.org/title/Input_remap_utilities
 
 Now, you can get a quick expose and paging overview of your desktop with the hold of your mouse button, hover your mouse on the window you want to select, and release the mouse button to select. Click at the desktop to cancel. In the whole operation, your hand needs minimal movement!
 
