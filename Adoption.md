@@ -52,6 +52,14 @@ Use clientList = XQueryTree.
 
 With multiple monitors, there is bug.
 
+## Window Maker
+
+`expose` works, `switch` and `paging` not so well.
+
+## CTWM
+
+`expose` works, `switch` and `paging` not so well.
+
 # Distro adoption
 
 Please see
