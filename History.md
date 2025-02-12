@@ -29,9 +29,12 @@ Brief history of app milestones and notable improvements
 - Daemon mode keeps track of window mapping state
 - Thumbnails of unmapped windows
 - Animation
-- Paging
-- Proper z-order
+- Switch/Expose/Paging modes
+- Toggle/pivot modes
 - Multi-monitor bug fixes and feature enhancements
-- Alt-Tab and similar key bindings for different usages
-- True transparency support, bug fixes
-- Command line interface revamped
+- Display sticky windows, desktop windows, panel windows
+- Config file reloading
+- Pipe protocol enhancement
+- Windows filtering
+- Window selection returns window ID
+- New expose layout
