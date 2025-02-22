@@ -82,7 +82,7 @@ No package
 
 ## Fedora
 
-No package
+https://copr.fedorainfracloud.org/coprs/ledif/skippy-xd/
 
 ## Manjaro
 
