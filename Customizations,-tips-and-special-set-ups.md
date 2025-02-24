@@ -120,19 +120,6 @@ For this, you will need this patched version of `xbindkeys` at https://github.co
          --pivot Super_R")
 ```
 
-Alternatively, use this hack to use vanilla `xbindkeys`:
-```
-"skippy-xd --expose \
-     --pivot Super_L \
-     && killall xbindkeys && xbindkeys"
-  Super_L
-
-"skippy-xd --paging \
-     --pivot Super_R \
-     && killall xbindkeys && xbindkeys"
-  Super_R
-```
-
 If your pivot key is not a modifier (Shift, Control, etc), then it will fire continuously leading to 100% CPU usage. Use `xset -r keycode` to disable key repetition; the keycode can be found from `xev`.
 
 This set up has quickly become my personal favourite. Try it out!
