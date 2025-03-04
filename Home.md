@@ -1,10 +1,10 @@
 Welcome to the skippy-xd wiki!
 
-Skippy-xd is a lightweight, customizable, feature rich, window-manager-agnostic composite window selector for windows in the X server. With skippy, you get live-preview on your alt-tab motions; you get the much coveted expose feature from Mac; you get a handy overview of all your virtual desktops in one glance with paging mode.
+Skippy-xd is a lightweight, customizable, feature rich, window-manager-agnostic composite window selector for windows in the X server. With skippy-xd, you get live-preview on your alt-tab motions; you get the much coveted expose feature from Mac; you get a handy overview of all your virtual desktops in one glance with paging mode.
 
 For those who have used the app before, skippy-xd is back in development and has added new feaures including animation, live preview of minimized windows, paging mode, and more!
 
-If you want a lightweight, kick ass window selector, if you concur with skippy-xd philosophy https://github.com/felixfung/skippy-xd/wiki/Skippy%E2%80%90xd-philosophy, skippy-xd is for you.
+If you want a lightweight, kick ass window selector, if you concur with skippy-xd philosophy https://github.com/felixfung/skippy-xd/wiki/Skippy-xd-philosophy, skippy-xd is for you.
 
 Skippy may be old, but it is never forgotten and always has loyal followers. Let it come back! Check out the gallery. Try out the app. Package it for your distro. Tell your friends and communities the good news!
 
