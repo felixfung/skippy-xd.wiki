@@ -4,7 +4,7 @@ Skippy-xd is a lightweight, customizable, feature rich, window-manager-agnostic 
 
 For those who have used the app before, skippy-xd is back in development and has added new feaures including animation, live preview of minimized windows, paging mode, and more!
 
-If you want a lightweight, kick ass window selector, if you concur with skippy-xd philosophy https://github.com/felixfung/skippy-xd/wiki/Skippy-xd-philosophy, skippy-xd is for you.
+If you want a lightweight, kick ass window selector, if you concur with https://github.com/felixfung/skippy-xd/wiki/Skippy-xd-philosophy, then skippy-xd is for you.
 
 Skippy may be old, but it is never forgotten and always has loyal followers. Let it come back! Check out the gallery. Try out the app. Package it for your distro. Tell your friends and communities the good news!
 
