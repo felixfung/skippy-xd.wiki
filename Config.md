@@ -31,9 +31,14 @@ Use the `--config` and `--config-reload` command line options to specify the con
 # For system config options, stop and then start new skippy daemon
 # To reload config options
 # All other config options can be reloaded on the fly
-# With skippy-xd --config-reload
+# With skippy-xd --config or skippy-xd --config-reload
 
 [system]
+
+# When focus is stolen off skippy-xd
+# E.g. a window is newly created during skippy-xd activation
+# Focus back on skippy-xd
+enforceFocus = true
 
 # File path for client-to-daemon communication
 daemonPath = /tmp/skippy-xd-fifo
@@ -48,6 +53,7 @@ updateFreq = 60.0
 # Depending on your window manager, you may want to choose between
 # XQueryTree, _NET_CLIENT_LIST, _WIN_CLIENT_LIST
 # If you see missing windows, or windows that you did not expect,
+# Or even crashes,
 # Try a different option
 clientList = _NET_CLIENT_LIST
 
@@ -57,11 +63,6 @@ pseudoTrans = true
 
 [layout]
 
-# After this time, pivot "locks" into toggle mode
-# And the pivot key no longer needs to be held
-# Set to 0 to disable pivot locking
-pivotLockingTime = 0
-
 # Wait time before displaying switch previews
 switchWaitDuration = 100
 
@@ -69,43 +70,19 @@ switchWaitDuration = 100
 # For switch, there is never animation
 animationDuration = 200
 
+# Refresh rate during animation
+animationRefresh = 60
+
 # Relative minimal distance between windows
 distance = 50
 
 # xd layout is the switch layout
-# boxy layout uses box heuristics
-# cosmos layout uses physics based modeling [EXPERIMENTAL]
-exposeLayout = boxy
+# boxy layout uses box heuristics (legacy)
+# cosmos layout uses physics based modeling
+exposeLayout = cosmos
 
 # Whether to show the window bigger than its original size
 allowUpscale = false
-
-[filter]
-
-# in Xinerama multi-monitor setting, whether to filter windows by Xinerama monitor
-showOnlyCurrentMonitor = false
-
-# display only windows on the current XScreen
-showOnlyCurrentScreen = true
-
-# Choose whether to show shadow windows:
-# windows that are minimized, shaded, or on other virtual desktops
-showShadow = true
-
-# Choose whether to always display sticky windows
-# Switch shows sticky windows regardless of configuration
-showSticky = true
-
-# For switch and expose,
-# Whether to limit window select on current virtual desktop
-# Or allow window selection on all virtual desktops
-# Paging always show all desktops
-switchShowAllDesktops = false
-exposeShowAllDesktops = false
-
-# Whether the filtering of window class
-# Will be persistent across activations
-persistentFiltering = false
 
 [display]
 
@@ -136,16 +113,15 @@ includeFrame = true
 # with corner radius in pixels
 cornerRadius = 0
 
-# Icon parameters
-showIconsOnThumbnails = true
-preferredIconSize = 48
+# Whether to show icons on live preview thumbnails
+icon = true
+iconPlace = left left
+iconSize = 48
 
-# Box display when live preview is not available
-# Format: [left|mid|right] [left|mid|right] [COLOR|#FFFFFFFF]
-iconFillSpec = mid mid #333333
-# Box display when live preview is not available, and icon is not available
-# Format: [COLOR|#FFFFFFFF]
-fillSpec = #333333
+[filler]
+tint = #333333
+iconPlace = mid mid
+iconSize = 48
 
 [normal]
 tint = black
@@ -179,7 +155,39 @@ text = white
 textShadow = black
 font = fixed-11:weight=bold
 
+[filter]
+
+# in Xinerama multi-monitor setting, whether to filter windows by Xinerama monitor
+showOnlyCurrentMonitor = false
+
+# display only windows on the current XScreen
+showOnlyCurrentScreen = true
+
+# Choose whether to show shadow windows:
+# windows that are minimized, shaded, or on other virtual desktops
+showShadow = true
+
+# Choose whether to always display sticky windows
+# Switch shows sticky windows regardless of configuration
+showSticky = true
+
+# For switch and expose,
+# Whether to limit window select on current virtual desktop
+# Or allow window selection on all virtual desktops
+# Paging always show all desktops
+switchShowAllDesktops = false
+exposeShowAllDesktops = false
+
+# Whether the filtering of window class
+# Will be persistent across activations
+persistentFiltering = false
+
 [bindings]
+
+# After this time, pivot "locks" into toggle mode
+# And the pivot key no longer needs to be held
+# Set to 0 to disable pivot locking
+pivotLockingTime = 0
 
 # key* = is a list of valid XWindows KeySym identifiers, case
 # sensitive and <space> seperated list. Run the program 'xev' to find them.
