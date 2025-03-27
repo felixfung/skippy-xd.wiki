@@ -1,4 +1,4 @@
-Youtube video provides a walkthrough of the config file: https://youtu.be/lS33Z2s8xrs
+Youtube video provides a walkthrough of the config file: https://youtu.be/Ct2pEx551TQ
 
 # Config file reloading
 
