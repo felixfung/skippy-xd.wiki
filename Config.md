@@ -228,21 +228,19 @@ miwMouse5 = keysPrev
 
 This option specifies how/what skippy-xd queries xlib or the window manager, regarding the list of windows, in order of z-order.
 
-If you see that skippy-xd is displaying windows that you do not expect to see, or that skippy-xd is missing windows, or the z-order is wrong, please try XQueryTree, _NET_CLIENT_LIST, or _WIN_CLIENT_LIST.
+If you see that skippy-xd is displaying windows that you do not expect to see, or that skippy-xd is missing windows, or the z-order is wrong, or even crashes, please try `XQueryTree`, `_NET_CLIENT_LIST`, or `_WIN_CLIENT_LIST`.
 
 Please see https://github.com/felixfung/skippy-xd/wiki/Adoption#compatible-desktop-environmentswindow-managers for known solutions in your environment.
 
 ## Pseudo transparency
 
-If you use standalone X compositors such as picom, skippy-xd can use these compositors to handle transparency. Otherwise, turn on pseudoTrans option for pseudo transparency. Some compositors, e.g. KDE compositor, are not compatible with skippy-xd transparency and requires using pseudo transparency.
+If you use standalone X compositors such as picom, skippy-xd can use these compositors to handle transparency. Otherwise, turn on pseudoTrans option for pseudo transparency.
 
-## Filtering
+In general, pseudo transparency consumes less resources and gives smoother skippy-xd animation, whereas real transparency offered by picom or similar may offer more visual cues during animation.
 
-Starting version 0.9, skippy-xd allows showing only certain window classes!
+Some compositors, e.g. KDE compositor, are not compatible with skippy-xd transparency and requires using pseudo transparency.
 
-By default, the filtering is reversed after each invocation. To keep the filter persistent, enable the `filter/persistentFiltering` config option.
-
-## Normal/Highlight/Shadow
+## Filler/Normal/Highlight/Shadow
 
 Display options for different windows. Highlighted window is the one to he selected. Shadow window are those that are "unmapped": those that are minimized, shaded, or on different virtual desktops, as managed by your window manager.
 
@@ -252,9 +250,17 @@ Starting version 0.8.0, skippy-xd can show panels, or docked windows! All window
 
 You may tint the panels with `backgroundTinting`, to be use in conjunction with the `background`, so that the panel tints together with the background.
 
+When `reserveSpace` is set, the active desktop geometry would be constrained within the panels. This is in contrast to windows of type `_NET_WM_WINDOW_TYPE_DESKTOP`, which do not have this option and are always subject to being covered.
+
 ## Tooltip
 
 Starting version 0.8.0, skippy-xd supports tooltip to show the window name of all displayed window.
+
+## Filtering
+
+Starting version 0.9, skippy-xd allows showing only certain window classes!
+
+By default, the filtering is reversed after each invocation. To keep the filter persistent, enable the `filter/persistentFiltering` config option.
 
 ## Bindings
 
