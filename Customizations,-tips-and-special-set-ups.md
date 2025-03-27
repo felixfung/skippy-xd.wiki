@@ -301,10 +301,10 @@ As a bonus, when skippy-xd is activated *via pivot mode*, this script has no eff
 
 ```
 #!/bin/bash
-wid=`xdotool getactivewindow`
-skippy=`skippy-xd --expose`
-xdotool windowfocus $wid
-echo $skippy
+wid0=`xdotool getactivewindow`
+wid1=`skippy-xd --expose`
+xdotool windowfocus $wid0
+echo $wid1
 ```
 
 ## Maximize/minimize/close/mute/move window via skippy-xd without focusing
