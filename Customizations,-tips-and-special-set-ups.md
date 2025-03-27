@@ -310,3 +310,5 @@ echo $wid1
 ## Maximize/minimize/close/mute/move window via skippy-xd without focusing
 
 Use above script, and perform window action rather than echoing.
+
+For really advanced use, send key events or clicks to the selected window.
