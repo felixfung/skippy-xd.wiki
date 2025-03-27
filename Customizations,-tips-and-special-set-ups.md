@@ -244,6 +244,7 @@ Here are some ideas and scripts for your skippy-xd use:
 A simple example of dashboard setup consisting of wallpaper and conky:
 
 ```
+#!/bin/bash
 conky &
 load-wallpaper dashboard.jpg
 sleep 0.05 # add small time delay for conky to load
@@ -274,7 +275,6 @@ This one liner decrement the virtual desktop with xdotool:
 xdotool set_desktop $(( $((`xdotool get_desktop` + `xdotool get_num_desktops` - 1)) % `xdotool get_num_desktops`))
 ```
 Combine these with the skippy-xd activation test to achieve switching virtual desktop while skippy-xd is already activated:
-```
 ```
 #!/bin/bash
 skippycount=`ps aux | grep skippy-xd | grep -v defunct | wc -l`
