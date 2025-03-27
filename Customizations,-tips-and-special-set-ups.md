@@ -294,3 +294,19 @@ if [ $activating -eq 1 ]; then
     skippy-xd --expose
 fi
 ```
+
+As a bonus, when skippy-xd is activated *via pivot mode*, this script has no effect ;)
+
+## Get window ID via skippy-xd without focusing
+
+```
+#!/bin/bash
+wid=`xdotool getactivewindow`
+skippy=`skippy-xd --expose`
+xdotool windowfocus $wid
+echo $skippy
+```
+
+## Maximize/minimize/close/mute/move window via skippy-xd without focusing
+
+Use above script, and perform window action rather than echoing.
