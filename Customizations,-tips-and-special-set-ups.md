@@ -225,10 +225,72 @@ Config option `filter/showOnlyCurrentScreen` controls whether to filter to the c
 
 Skippy-xd is script-able!
 
-As skippy-xd invocation involves no more than command line invocation, simply wrap invocations around your customized shell scripts. Then, in your invocation routine, invoke the script rather than invoke skippy-xd directly.
+1.  Invoking skippy-xd is always through the simple skippy-xd command.
+2a. If the skippy-xd command activated skippy-xd, it is guaranteed to return after the completion of skippy-xd selection, with the window ID (in case of switch and expose) or virtual desktop ID (in case of paging).
+2b. If the skippy-xd command did not activate skippy-xd, e.g. with toggling off of expose, or `--next` invocations of switch, then the command will return immediately with `-1`.
+
+Hence, you can simply wrap invocations around your customized shell scripts. Then, in your invocation routine, invoke the script rather than invoke skippy-xd directly. Any side effects you want to clean up after skippy-xd activation, can simply be performed after the skippy-xd command.
 
 Ideas include loading different skippy-xd config files under different situations with `skippy-xd --config` or `skippy-xd --config-reload` options. For example, you may want different filtering options under different hot keys.
 
 Another possibility is to show or hide different panel or desktop windows for skippy-xd dashboarding.
 
-Starting version 0.10.0, skippy-xd returns the selected window ID or virtual desktop ID. Now, skippy-xd is not just a window selector to focus selected window. With the selected window ID or virtual desktop ID, you can use `xdotool` or similar tools to achieve your windowing maneuvers. You can even store/restore the originally focused window, then the invocation of skippy-xd really is not about window focusing anymore!
+You can even use `xdotool getactivewindow` before skippy-xd invocation, and then after skippy-xd completion, do `xdotool windowfocus $wid` to restore focus to the previous window. Then, the invocation of skippy-xd really is not about window focusing anymore!
+
+Here are some ideas and scripts for your skippy-xd use:
+
+## Dashboard
+
+A simple example of dashboard setup consisting of wallpaper and conky:
+
+```
+conky &
+load-wallpaper dashboard.jpg
+sleep 0.05 # add small time delay for conky to load
+skippy-xd --expose
+killall conky
+load-wallpaper wallpaper.jpg
+```
+
+## Test for skippy-xd activation state
+
+```
+#!/bin/bash
+skippycount=`ps aux | grep skippy-xd | grep -v defunct | wc -l`
+if [ $skippycount -eq 2 ]; then
+    echo skippy not active
+else
+    echo skippy activating
+fi
+```
+## Increment/decrement virtual desktop while skippy-xd is already activated
+
+This one liner increment the virtual desktop with xdotool:
+```
+xdotool set_desktop $(( $((`xdotool get_desktop` + `xdotool get_num_desktops` + 1)) % `xdotool get_num_desktops`))
+```
+This one liner decrement the virtual desktop with xdotool:
+```
+xdotool set_desktop $(( $((`xdotool get_desktop` + `xdotool get_num_desktops` - 1)) % `xdotool get_num_desktops`))
+```
+Combine these with the skippy-xd activation test to achieve switching virtual desktop while skippy-xd is already activated:
+```
+```
+#!/bin/bash
+skippycount=`ps aux | grep skippy-xd | grep -v defunct | wc -l`
+if [ $skippycount -eq 2 ]; then
+    activating=0
+else
+    activating=1
+fi
+
+if [ $activating -eq 1 ]; then
+    skippy-xd --expose
+fi
+
+xdotool set_desktop $(( $((`xdotool get_desktop` + `xdotool get_num_desktops` + 1)) % `xdotool get_num_desktops`))
+
+if [ $activating -eq 1 ]; then
+    skippy-xd --expose
+fi
+```
