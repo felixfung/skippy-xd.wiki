@@ -225,7 +225,9 @@ Config option `filter/showOnlyCurrentScreen` controls whether to filter to the c
 
 Skippy-xd is script-able!
 
-1.  Invoking skippy-xd is always through the simple skippy-xd command.
+Skippy-xd is script-able by design, with these important characteristics:
+
+1. Invoking skippy-xd is always through the simple skippy-xd command.
 2. If the skippy-xd command activated skippy-xd, it is guaranteed to return after the completion of skippy-xd selection, with the window ID (in case of switch and expose) or virtual desktop ID (in case of paging).
 3. If the skippy-xd command did not activate skippy-xd, e.g. with toggling off of expose, or `--next` invocations of switch, then the command will return immediately with `-1`.
 
