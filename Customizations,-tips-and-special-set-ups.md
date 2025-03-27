@@ -229,15 +229,7 @@ Skippy-xd is script-able!
 2. If the skippy-xd command activated skippy-xd, it is guaranteed to return after the completion of skippy-xd selection, with the window ID (in case of switch and expose) or virtual desktop ID (in case of paging).
 3. If the skippy-xd command did not activate skippy-xd, e.g. with toggling off of expose, or `--next` invocations of switch, then the command will return immediately with `-1`.
 
-Hence, you can simply wrap invocations around your customized shell scripts. Then, in your invocation routine, invoke the script rather than invoke skippy-xd directly. Any side effects you want to clean up after skippy-xd activation, can simply be performed after the skippy-xd command.
-
-Ideas include loading different skippy-xd config files under different situations with `skippy-xd --config` or `skippy-xd --config-reload` options. For example, you may want different filtering options under different hot keys.
-
-Another possibility is to show or hide different panel or desktop windows for skippy-xd dashboarding.
-
-You can even use `xdotool getactivewindow` before skippy-xd invocation, and then after skippy-xd completion, do `xdotool windowfocus $wid` to restore focus to the previous window. Then, the invocation of skippy-xd really is not about window focusing anymore!
-
-Here are some ideas and scripts for your skippy-xd use:
+Below are some ideas and scripts for your skippy-xd use. These are by no means the limitations of what scripts of skippy-xd can do, rather these are ideas and building blocks of what skippy-xd can do for YOU.
 
 ## Dashboard
 
@@ -252,6 +244,8 @@ skippy-xd --expose # you can even add --config path for invoke with special conf
 killall conky
 load-wallpaper wallpaper.jpg
 ```
+
+This deceptively simple looking script works because `skippy-xd --expose` returns only after skippy-xd selection is complete, so that cleaning up (in this case killing conky and reloading wallpaper) is not performed prematurely.
 
 ## Test for skippy-xd activation state
 
