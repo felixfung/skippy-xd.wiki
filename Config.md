@@ -9,6 +9,7 @@ Use the `--config` and `--config-reload` command line options to specify the con
 - When used with `--start-daemon` option, the daemon reads the config file from the specified path
 - When `skippy-xd --config config_path` is invoked, it tells the daemon to reload the config file at the new path
 - When `skippy-xd --config-reload` is invoked, it tells the daemon to reload the config file at the existing path
+- `skippy-xd --config` and `skippy-xd --config-reload` may be used in conjunction with skippy-xd invocation to achieve immediate effect, e.g. `skippy-xd --config config_path --expose`.
 
 # Sample config file
 
@@ -242,7 +243,15 @@ Some compositors, e.g. KDE compositor, are not compatible with skippy-xd transpa
 
 ## Filler/Normal/Highlight/Shadow
 
-Display options for different windows. Highlighted window is the one to he selected. Shadow window are those that are "unmapped": those that are minimized, shaded, or on different virtual desktops, as managed by your window manager.
+Display options for different windows.
+
+Highlighted windows are the one to he selected.
+
+Shadow windows are those that are "unmapped": those that are minimized, shaded, or on different virtual desktops, as managed by your window manager.
+
+Filler windows are those never seen since the start of skippy-xd daemon, and are displayed as boxes with icons.
+
+All other windows are normal.
 
 ## Panel
 
@@ -259,6 +268,8 @@ Starting version 0.8.0, skippy-xd supports tooltip to show the window name of al
 ## Filtering
 
 Starting version 0.9, skippy-xd allows showing only certain window classes!
+
+When you apply filters, enabling `exposeShowAllDesktops` may become valuable for your use case. This is particularly true if you are invoking skippy-xd through your custom script.
 
 By default, the filtering is reversed after each invocation. To keep the filter persistent, enable the `filter/persistentFiltering` config option.
 
