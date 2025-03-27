@@ -248,7 +248,7 @@ A simple example of dashboard setup consisting of wallpaper and conky:
 conky &
 load-wallpaper dashboard.jpg
 sleep 0.05 # add small time delay for conky to load
-skippy-xd --expose
+skippy-xd --expose # you can even add --config path for invoke with special config option
 killall conky
 load-wallpaper wallpaper.jpg
 ```
