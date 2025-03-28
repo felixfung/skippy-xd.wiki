@@ -305,10 +305,7 @@ echo $wid1
 
 ## Maximize/minimize/close/mute/move window via skippy-xd without focusing
 
-Use above script, and perform window action rather than echoing.
-
-For advanced use, send key events or clicks to the selected window.
-
+Use above script, and perform window action rather than echoing. For example, the following toggles the selected window fullscreen:
 ```
 #!/bin/bash
 wid0=`xdotool getactivewindow`
@@ -317,7 +314,15 @@ xdotool windowfocus $wid0
 xdotool windowstate -toggle FULLSCREEN $wid1
 ```
 
-Below is a wicked one liner to do TWO expose actions, the first expose selects the window class for window class filtering in the second expose:
+For advanced use, send key events or clicks to the selected window.
+
+Below is a wicked script to do TWO expose actions, the first expose selects the window class for window class filtering in the second expose:
 ```
-skippy-xd --expose --wm-class $(xdotool getwindowclassname $(skippy-xd --expose))
+#!/bin/bash
+#skippy-xd --paging --wm-class $(xdotool getwindowclassname $(skippy-xd --expose))
+
+wid0=`xdotool getactivewindow`
+wid1=`skippy-xd --expose`
+xdotool windowfocus $wid0
+skippy-xd --expose --wm-class $(xdotool getwindowclassname $wid1)
 ```
