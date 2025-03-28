@@ -309,6 +309,14 @@ Use above script, and perform window action rather than echoing.
 
 For advanced use, send key events or clicks to the selected window.
 
+```
+#!/bin/bash
+wid0=`xdotool getactivewindow`
+wid1=`skippy-xd --expose`
+xdotool windowfocus $wid0
+xdotool windowstate -toggle FULLSCREEN $wid1
+```
+
 Below is a wicked one liner to do TWO expose actions, the first expose selects the window class for window class filtering in the second expose:
 ```
 skippy-xd --expose --wm-class $(xdotool getwindowclassname $(skippy-xd --expose))
