@@ -139,13 +139,13 @@ Starting version 0.9.0, skippy-xd allows showing only certain window classes!
 Trigger skippy-xd with the `--wm-class` command line option. For example, this would show only XTerm windows, filtering away all other windows:
 
 ```
-skippy-xd --expose --window-class XTerm
+skippy-xd --expose --wm-class XTerm
 ```
 
 The filtering follows POSIX regex rules, which allow many possibilities, including shortcuts like this one:
 
 ```
-skippy-xd --expose --window-class XT
+skippy-xd --expose --wm-class XT
 ```
 
 One simple use is to use `xdotool` to filter for currently highlighted window class:
