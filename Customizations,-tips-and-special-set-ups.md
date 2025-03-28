@@ -307,4 +307,9 @@ echo $wid1
 
 Use above script, and perform window action rather than echoing.
 
-For really advanced use, send key events or clicks to the selected window.
+For advanced use, send key events or clicks to the selected window.
+
+Below is a wicked one liner to do TWO expose actions, the first expose selects the window class for window class filtering in the second expose:
+```
+skippy-xd --expose --wm-class $(xdotool getwindowclassname $(skippy-xd --expose))
+```
