@@ -314,6 +314,15 @@ xdotool windowfocus $wid0
 xdotool windowstate -toggle FULLSCREEN $wid1
 ```
 
+This is my personal favourite: use paging to transfer current window to a new virtual desktop:
+```
+#!/bin/bash
+wid0=`xdotool getactivewindow`
+did=`skippy-xd --paging`
+xdotool set_desktop_for_window $wid0 $did
+xdotool windowfocus $wid0
+```
+
 For advanced use, send key events or clicks to the selected window.
 
 Below is a wicked script to do TWO expose actions, the first expose selects the window class for window class filtering in the second expose:
