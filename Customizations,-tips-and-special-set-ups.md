@@ -325,13 +325,23 @@ xdotool windowfocus $wid0
 
 For advanced use, send key events or clicks to the selected window.
 
-Below is a wicked script to do TWO expose actions, the first expose selects the window class for window class filtering in the second expose:
+## Multi-select mode
+
+Starting version 0.10.2, there is multi-select mode!
+
+Invoke skippy-xd with `--multi-select` parameter. Then, you see that the highlight tint is different (default smart blue, controlled by `multiselect` section in the config file).
+
+From here, toggle window selection status with the usual mouse click or enter/space. Terminate skippy-xd activation by pressing escape or clicking on a non-window area.
+
+Then, skippy-xd returns all the selected window or virtual desktop IDs, which can be parsed for scripting.
+
+This is a script to use multi-select to take a bunch of windows to a selected virtual desktop:
 ```
 #!/bin/bash
-#skippy-xd --paging --wm-class $(xdotool getwindowclassname $(skippy-xd --expose))
-
-wid0=`xdotool getactivewindow`
-wid1=`skippy-xd --expose`
-xdotool windowfocus $wid0
-skippy-xd --expose --wm-class $(xdotool getwindowclassname $wid1)
+wids=`skippy-xd --expose --multi-select` #xdotool getactivewindow`
+did=`skippy-xd --paging`
+for wid in $wids; do
+    xdotool set_desktop_for_window $wid $did
+    xdotool windowfocus $wid
+done
 ```
