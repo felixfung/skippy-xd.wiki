@@ -338,7 +338,7 @@ Then, skippy-xd returns all the selected window or virtual desktop IDs, which ca
 This is a script to use multi-select to take a bunch of windows to a selected virtual desktop:
 ```
 #!/bin/bash
-wids=`skippy-xd --expose --multi-select` #xdotool getactivewindow`
+wids=`skippy-xd --expose --multi-select`
 did=`skippy-xd --paging`
 for wid in $wids; do
     xdotool set_desktop_for_window $wid $did
