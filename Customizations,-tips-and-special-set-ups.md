@@ -230,6 +230,7 @@ Skippy-xd is script-able by design, with these important characteristics:
 1. Invoking skippy-xd is always through the simple skippy-xd command.
 2. If the skippy-xd command activated skippy-xd, it is guaranteed to return after the completion of skippy-xd selection, with the window ID (in case of switch and expose) or virtual desktop ID (in case of paging).
 3. If the skippy-xd command did not activate skippy-xd, e.g. with toggling off of expose, or `--next` invocations of switch, then the command will return immediately with `-1`.
+- In addition, there is multi select mode. See below section for more detail.
 
 Below are some ideas and scripts for your skippy-xd use. These are by no means the limitations of what scripts of skippy-xd can do, rather these are ideas and building blocks of what skippy-xd can do for YOU.
 
