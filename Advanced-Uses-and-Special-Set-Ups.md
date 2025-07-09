@@ -300,9 +300,9 @@ xdotool windowfocus $wid0
 echo $wid1
 ```
 
-## Maximize/minimize/close/mute/move window via skippy-xd without focusing
+## Window action with skippy-xd
 
-Use above script, and perform window action rather than echoing. For example, the following toggles the selected window fullscreen:
+By modifying the above script, we can perform window action on the window selected by skippy-xd.For example, the following toggles the selected window fullscreen:
 ```
 #!/bin/bash
 wid0=`xdotool getactivewindow`
@@ -310,6 +310,8 @@ wid1=`skippy-xd --expose`
 xdotool windowfocus $wid0
 xdotool windowstate -toggle FULLSCREEN $wid1
 ```
+
+Other possibilities include silencing the selected window, or resizing/maximizing it.
 
 This is my personal favourite: use paging to transfer current window to a new virtual desktop:
 ```
