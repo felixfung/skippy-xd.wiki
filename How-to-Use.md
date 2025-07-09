@@ -64,7 +64,7 @@ Shift Alt Tab | switch | skippy-xd --switch --prev
 F11 | expose | skippy-xd --expose
 F12 | paging | skippy-xd --paging
 
-For full set up and customization tips and tricks, see https://github.com/felixfung/skippy-xd/wiki/Customizations,-tips-and-special-set-ups.
+For full set up and customization tips and tricks, see https://github.com/felixfung/skippy-xd/wiki/Advanced-Uses-and-Special-Set-Ups
 
 # skippy-xd --help
 
