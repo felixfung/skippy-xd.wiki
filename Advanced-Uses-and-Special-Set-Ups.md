@@ -162,40 +162,6 @@ You may want to search over all virtual desktops by first reloading the config f
 
 By default, the filtering is reversed after each invocation. To keep the filter persistent, enable the `filter/persistentFiltering` config option.
 
-# Dashboard setup
-
-You can set up skippy-xd with your choice of panels and windows to create your own dashboard! Then, during skippy-xd activation, your choice of informational windows will be displayed as well.
-
-There are panel windows, and desktop windows, of type `_NET_WM_WINDOW_TYPE_DOCK` and `_NET_WM_WINDOW_TYPE_DESKTOP`, respectively. Display them by setting in the skippy-xd config file, `panel/show = true` and `display/showDesktop = true`, respectively.
-
-Set `panel/reserveSpace = true`. Then, window selection will reserve space for panel windows. Desktop windows are always covered.
-
-Wrap customized scripts around your skippy-xd invocations to display or hide panel. Your creativity is the limit!
-
-To set a class of windows as panel window, do:
-```
-xprop -id $(xdotool search --class window_class) -f _NET_WM_WINDOW_TYPE 32a -set _NET_WM_WINDOW_TYPE _NET_WM_WINDOW_TYPE_DOCK
-```
-
-To set a class of windows as desktop window, do:
-```
-xprop -id $(xdotool search --class window_class) -f _NET_WM_WINDOW_TYPE 32a -set _NET_WM_WINDOW_TYPE _NET_WM_WINDOW_TYPE_DESKTOP
-```
-
-To show `conky` as a panel window, set in `.conkyrc`
-```
-own_window = true,
-own_window_type = 'dock'
-```
-
-To show `conky` in the desktop window, set in `.conkyrc`
-```
-own_window = true,
-own_window_type = 'desktop'
-```
-
-Unfortunately, it is technically impossible to click or send events to the panels.
-
 # XScreen
 
 Starting version 0.10.0, skippy-xd supports XScreen!
@@ -234,6 +200,8 @@ Below are some ideas and scripts for your skippy-xd use. These are by no means t
 
 ## Dashboard
 
+You can set up skippy-xd with your choice of panels and windows to create your own dashboard! Then, during skippy-xd activation, your choice of informational windows will be displayed as well.
+
 A simple example of dashboard setup consisting of wallpaper and conky:
 
 ```
@@ -247,6 +215,36 @@ load-wallpaper wallpaper.jpg
 ```
 
 This deceptively simple looking script works because `skippy-xd --expose` returns only after skippy-xd selection is complete, so that cleaning up (in this case killing conky and reloading wallpaper) is not performed prematurely.
+
+You can show/hide windows as part of your dashboard before/after skippy-xd invocation in your script.
+
+There are panel windows, and desktop windows, of type `_NET_WM_WINDOW_TYPE_DOCK` and `_NET_WM_WINDOW_TYPE_DESKTOP`, respectively. Display them by setting in the skippy-xd config file, `panel/show = true` and `display/showDesktop = true`, respectively.
+
+Set `panel/reserveSpace = true`. Then, the panel windows will reduce the active screen space during skippy-xd invocation. Desktop windows do not have this option.
+
+To set a class of windows as panel window, do:
+```
+xprop -id $(xdotool search --class window_class) -f _NET_WM_WINDOW_TYPE 32a -set _NET_WM_WINDOW_TYPE _NET_WM_WINDOW_TYPE_DOCK
+```
+
+To set a class of windows as desktop window, do:
+```
+xprop -id $(xdotool search --class window_class) -f _NET_WM_WINDOW_TYPE 32a -set _NET_WM_WINDOW_TYPE _NET_WM_WINDOW_TYPE_DESKTOP
+```
+
+To show `conky` as a panel window, set in `.conkyrc`
+```
+own_window = true,
+own_window_type = 'dock'
+```
+
+To show `conky` in the desktop window, set in `.conkyrc`
+```
+own_window = true,
+own_window_type = 'desktop'
+```
+
+Unfortunately, it is technically impossible to click or send events to the panels.
 
 ## Test for skippy-xd activation state
 
