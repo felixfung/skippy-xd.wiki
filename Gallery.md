@@ -1,10 +1,11 @@
 ### Youtube video demos!
 
-Skippy-xd window selector!: https://youtu.be/R__zua04xe0
-
-Skippy-xd and tiling managers: https://youtu.be/reUDapFGnmQ
-
-Skippy-xd advanced uses and config options: https://youtu.be/lS33Z2s8xrs
+[![Skippy-xd window selector!](https://img.youtube.com/vi/6zEvYXWIQyg/hqdefault.jpg)](https://youtu.be/6zEvYXWIQyg)
+[![Skippy-xd invocation methods!!](https://img.youtube.com/vi/sFvG9rcGanA/hqdefault.jpg)](https://youtu.be/sFvG9rcGanA)
+[![Skippy-xd and tiling managers](https://img.youtube.com/vi/Ct2pEx551TQ/hqdefault.jpg)](https://youtu.be/Ct2pEx551TQ)
+[![Skippy-xd window selector pivoting!](https://img.youtube.com/vi/q9MjCVgDo2o/hqdefault.jpg)](https://youtu.be/q9MjCVgDo2o)
+[![Skippy-xd exposé layout algorithm cosmos!](https://img.youtube.com/vi/c6EP6uyj3EA/hqdefault.jpg)](https://youtu.be/c6EP6uyj3EA)
+[![Skippy-xd and tiling managers](https://img.youtube.com/vi/ENnxntTvWY4/hqdefault.jpg)](https://youtu.be/ENnxntTvWY4)
 
 ### Gif demos:
 
