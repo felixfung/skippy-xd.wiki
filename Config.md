@@ -1,4 +1,6 @@
-Youtube video provides a walkthrough of the config file: https://youtu.be/Ct2pEx551TQ
+Youtube video provides a walkthrough of the config file:
+
+[![Skippy-xd config file!](https://img.youtube.com/vi/Ct2pEx551TQ/mqdefault.jpg)](https://youtu.be/Ct2pEx551TQ)
 
 # Config file reloading
 
