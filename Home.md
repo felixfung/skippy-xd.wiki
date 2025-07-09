@@ -8,4 +8,4 @@ If you want a lightweight, kick ass window selector, if you concur with https://
 
 Skippy may be old, but it is never forgotten and always has loyal followers. Let it come back! Check out the gallery. Try out the app. Package it for your distro. Tell your friends and communities the good news!
 
-Start with how to use here: https://github.com/felixfung/skippy-xd/wiki/Usage and advanced use here: https://github.com/felixfung/skippy-xd/wiki/Customizations,-tips-and-special-set-ups.
+Start with how to use here: https://github.com/felixfung/skippy-xd/wiki/How-to-Use and advanced use here: https://github.com/felixfung/skippy-xd/wiki/Advanced-Uses-and-Special-Set-Ups.
