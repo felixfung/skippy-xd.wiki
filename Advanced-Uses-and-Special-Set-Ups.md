@@ -1,4 +1,4 @@
-Skippy-xd set up consists of setting up skippy-xd invocation with your favourite environments and apps, and setting up the skippy-xd config file. The former triggers skippy-xd activation, the latter specifies the behaviour during activation.
+Skippy-xd is easy to use, but there is depth in plenty of advanced uses and customizations, including invocation method, scripting, dashboard set up, multimonitor set up, config file options.
 
 # Config file
 
@@ -9,8 +9,6 @@ Most default values in the config file works well. For full details of the skipp
 Invoking skippy-xd activation consists simply of launching skippy-xd with different parameters. With all the great tools in the Linux world, this allows myriad possibilities to use skippy-xd.
 
 Skippy-xd operations always allow both keyboard and mouse. Here are some ideas how to activate skippy-xd with either keyboard or mouse:
-
-## Keyboard invocation
 
 For simplest set up, simply use your favourite hot key app for these bindings:
 
