@@ -250,6 +250,12 @@ In general, pseudo transparency consumes less resources and gives smoother skipp
 
 Some compositors, e.g. KDE compositor, are not compatible with skippy-xd transparency and requires using pseudo transparency.
 
+## Layout
+
+With `animationRefresh`, you can control the animation FPS.
+
+Config option `layout/switchLayout` controls the window configuration for switch. By default it uses `xd`, but with the `cosmos` option, long holding switch would trigger animation and window displays, similar to expose.
+
 ## Filler/Normal/Highlight/Shadow
 
 Display options for different windows.
