@@ -259,6 +259,7 @@ Unfortunately, it is technically impossible to click or send events to the panel
 
 ## Test for skippy-xd activation state
 
+This script uses `xwininfo` to look for mapping state of skippy-xd windows:
 ```
 #!/bin/bash
 wids=`xdotool search --class skippy-xd`
