@@ -286,7 +286,7 @@ Starting version 0.8.0, skippy-xd supports tooltip to show the window name of al
 
 ## Filtering
 
-skipy-xd hasthe ability to filter which windows to display for windows selection.
+skipy-xd has the ability to filter which windows to display for windows selection.
 
 Possibilities include filtering through monitors, virtual desktops, window status, window class.
 
