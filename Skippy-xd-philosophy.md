@@ -11,7 +11,7 @@ Priority | Metaphor
 Z-order | switch
 Window position | expose 
 Virtual desktop | paging
-Window class/attributes | filtering
+Window attributes/status | filtering
 
 Another way to look at it, is that expose and paging offers overviews of windows and virtual desktops, respectively. Switch allows efficient switching between current and last used window. On top of that there is window filtering mechanism.
 
