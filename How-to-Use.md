@@ -46,9 +46,9 @@ In addition, the 3 metaphors has these hard-coded behaviour:
 
 behaviour | switch | expose | paging
 -- | -- | -- | --
-layout | always XD | user config | always grid
+layout | user config | user config | always grid
 prev/next ordering | always row-row | always column-column | always row-row
-animation | never animation | user config | user config
+animation | user config | user config | user config
 virtual desktop filtering | user config | user config | all desktops
 
 # Set up
