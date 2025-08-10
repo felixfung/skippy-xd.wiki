@@ -286,12 +286,14 @@ xdotool set_desktop $(( $((`xdotool get_desktop` + `xdotool get_num_desktops` - 
 Combine these with the skippy-xd activation test to achieve switching virtual desktop while skippy-xd is already activated:
 ```
 #!/bin/bash
-skippycount=`ps aux | grep skippy-xd | grep -v defunct | wc -l`
-if [ $skippycount -eq 2 ]; then
-    activating=0
-else
-    activating=1
-fi
+activating=0
+wids=`xdotool search --class skippy-xd`
+for wid in $wids; do
+    mapstate=`xwininfo -id $wid | grep Map`
+    if [[ "$mapstate" =~ IsViewable ]]; then
+        activating=1
+    fi
+done
 
 if [ $activating -eq 1 ]; then
     skippy-xd --expose
