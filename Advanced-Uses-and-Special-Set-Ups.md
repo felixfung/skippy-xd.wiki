@@ -275,15 +275,8 @@ echo "inactive"
 
 ## Increment/decrement virtual desktop while skippy-xd is already activated
 
-This one liner increment the virtual desktop with xdotool:
-```
-xdotool set_desktop $(( $((`xdotool get_desktop` + `xdotool get_num_desktops` + 1)) % `xdotool get_num_desktops`))
-```
-This one liner decrement the virtual desktop with xdotool:
-```
-xdotool set_desktop $(( $((`xdotool get_desktop` + `xdotool get_num_desktops` - 1)) % `xdotool get_num_desktops`))
-```
-Combine these with the skippy-xd activation test to achieve switching virtual desktop while skippy-xd is already activated:
+With the ability to detect whether skippy-xd is currently in active state, this non-trivial script switch to the next virtual desktop when skippy-xd is not active. But when skippy-xd is already active, this script would switch to the next virtual desktop, and then activate expose:
+
 ```
 #!/bin/bash
 activating=0
