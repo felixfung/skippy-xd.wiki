@@ -227,11 +227,7 @@ load-wallpaper wallpaper.jpg
 
 This deceptively simple looking script works because `skippy-xd --expose` returns only after skippy-xd selection is complete, so that cleaning up (in this case killing conky and reloading wallpaper) is not performed prematurely.
 
-You can show/hide windows as part of your dashboard before/after skippy-xd invocation in your script.
-
-There are panel windows, and desktop windows, of type `_NET_WM_WINDOW_TYPE_DOCK` and `_NET_WM_WINDOW_TYPE_DESKTOP`, respectively. Display them by setting in the skippy-xd config file, `panel/show = true` and `display/showDesktop = true`, respectively.
-
-Set `panel/reserveSpace = true`. Then, the panel windows will reduce the active screen space during skippy-xd invocation. Desktop windows do not have this option.
+Show/hide panel and desktop windows as part of your dashboard. Show/hide them before/after skippy-xd invocation in your script. Panel windows have window type `_NET_WM_WINDOW_TYPE_DOCK`; desktop windows have window type `_NET_WM_WINDOW_TYPE_DESKTOP`.
 
 To set a class of windows as panel window, do:
 ```
