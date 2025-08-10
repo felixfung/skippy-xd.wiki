@@ -259,7 +259,7 @@ All other windows are normal.
 
 Starting version 0.8.0, skippy-xd can show panels, of type `_NET_WM_WINDOW_TYPE_DOCK`, controlled in the `panel` section.
 
-And starting version 0.9.0, desktop windows of type '_NET_WM_WINDOW_TYPE_DESKTOP' can be shown, controlled in the `desktop` section.
+And starting version 0.9.0, desktop windows of type `_NET_WM_WINDOW_TYPE_DESKTOP` can be shown, controlled in the `desktop` section.
 
 You may tint these windows with the `backgroundTinting` option, to be use in conjunction with the `background`, so that they are tinted together with the background.
 
