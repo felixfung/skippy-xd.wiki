@@ -259,7 +259,7 @@ Unfortunately, it is technically impossible to click or send events to the panel
 
 ## Test for skippy-xd activation state
 
-This script uses `xwininfo` to look for mapping state of skippy-xd windows:
+This script detect skippy-xd activation state, by using `xwininfo` to look for mapping state of skippy-xd windows:
 ```
 #!/bin/bash
 wids=`xdotool search --class skippy-xd`
@@ -273,9 +273,13 @@ done
 echo "inactive"
 ```
 
+With the ability to detect whether skippy-xd is currently active, more sophisticated uses can be built.
+
 ## Increment/decrement virtual desktop while skippy-xd is already activated
 
-With the ability to detect whether skippy-xd is currently in active state, this non-trivial script switch to the next virtual desktop when skippy-xd is not active. But when skippy-xd is already active, this script would switch to the next virtual desktop, and then activate expose:
+When skippy-xd is not active, this script simply switches to the next virtual desktop.
+
+When skippy-xd expose is already active, this script terminates skippy-xd, switches to the next virtual desktop, and activates skippy-xd expose again. In effect, this script "preserves" expose while switches virtual desktop.
 
 ```
 #!/bin/bash
