@@ -67,6 +67,7 @@ pseudoTrans = true
 [layout]
 
 # Wait time before displaying switch previews
+# Set = 0 to veto live previews completely
 switchWaitDuration = 100
 
 # Set = 0 to switch off animations
@@ -80,18 +81,14 @@ animationRefresh = 60
 distance = 50
 
 # xd layout is the switch layout
-# boxy layout uses box heuristics (legacy)
 # cosmos layout uses physics based modeling
+switchLayout = xd
 exposeLayout = cosmos
 
 # Whether to show the window bigger than its original size
 allowUpscale = false
 
 [display]
-
-# Shows _NET_WM_WINDOW_TYPE_DESKTOP windows
-# which are usually wallpaper/background related
-showDesktop = true
 
 # Background when skippy-xd is activated
 # To display background wallpaper:
@@ -141,10 +138,19 @@ tint = #040404
 tintOpacity = 0
 opacity = 160
 
+[multiselect]
+tint = #3376BB
+tintOpacity = 50
+opacity = 255
+
 [panel]
 show = true
 backgroundTinting = true
 reserveSpace = true
+
+[desktop]
+show = true
+backgroundTinting = true
 
 [tooltip]
 show = true
@@ -153,6 +159,7 @@ offsetY = -5
 width = 0.8
 border = #0e0e0e
 background = #202020
+backgroundHighlight = #666666
 opacity = 128
 text = white
 textShadow = black
