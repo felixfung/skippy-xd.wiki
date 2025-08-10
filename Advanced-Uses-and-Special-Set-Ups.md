@@ -159,6 +159,17 @@ skippy-xd --expose --wm-class $(yad --entry)
 
 You may want to search over all virtual desktops by first reloading the config file with `filter/exposeShowAllDesktops = true`
 
+By default, the filtering is reversed after each invocation. To keep the filter persistent, enable the `filter/persistentFiltering` config option.
+
+# Window status filtering
+
+Starting version 0.10.3, skippy-xd allows showing only certain window status!
+
+Trigger skippy-xd with the `--wm-status` command line option.
+
+Available options are `sticky`, `shaded`, `minimized`, `maximized_vert`, `maximized_horz`, `maximized`.
+
+You can select multiple options separated by comma `,`.
 
 By default, the filtering is reversed after each invocation. To keep the filter persistent, enable the `filter/persistentFiltering` config option.
 
