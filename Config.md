@@ -255,13 +255,15 @@ Filler windows are those never seen since the start of skippy-xd daemon, and are
 
 All other windows are normal.
 
-## Panel
+## Panel and desktop windows
 
-Starting version 0.8.0, skippy-xd can show panels, or docked windows! All windows of type `_NET_WM_WINDOW_TYPE_DOCK` can be shown.
+Starting version 0.8.0, skippy-xd can show panels, of type `_NET_WM_WINDOW_TYPE_DOCK`, controlled in the `panel` section.
 
-You may tint the panels with `backgroundTinting`, to be use in conjunction with the `background`, so that the panel tints together with the background.
+And starting version 0.9.0, desktop windows of type '_NET_WM_WINDOW_TYPE_DESKTOP' can be shown, controlled in the `desktop` section.
 
-When `reserveSpace` is set, the active desktop geometry would be constrained within the panels. This is in contrast to windows of type `_NET_WM_WINDOW_TYPE_DESKTOP`, which do not have this option and are always subject to being covered.
+You may tint these windows with the `backgroundTinting` option, to be use in conjunction with the `background`, so that they are tinted together with the background.
+
+For panels, setting `reserveSpace = true` would constrain the active desktop geometry within the panels. Desktop windows do not offer this option.
 
 ## Tooltip
 
