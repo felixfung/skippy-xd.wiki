@@ -78,25 +78,25 @@ The available commands are:
   --help              - show this message.
   --debug-log         - enable debugging logs.
 
-  --config            - load/reload configuration file from specified path.
+  --config            - load/reload configuration file from specifed path.
   --config-reload     - reload configuration file without changing path.
 
-  --start-daemon      - runs as daemon mode.
-  --stop-daemon       - terminates skippy-xd daemon.
+  --start-daemon      - run as daemon mode.
+  --stop-daemon       - terminate skippy-xd daemon.
 
-  --switch            - connects to daemon and activate switch.
-  --expose            - connects to daemon and activate expose.
-  --paging            - connects to daemon and activate paging.
+  --switch            - connect to daemon and activate switch.
+  --expose            - connect to daemon and activate expose.
+  --paging            - connect to daemon and activate paging.
 
   --multi-select      - select multiple windows and return all IDs.
 
-  --wm-class          - displays only windows of specific class.
+  --wm-class          - display only windows of specific class.
   --wm-status         - display only windows with specified status:
                           sticky, shaded, minimized, float,
                           maximized_vert, maximized_horz, maximized
 
-  --toggle            - activates via toggle mode.
-  --pivot             - activates via pivot mode with specified pivot key.
+  --toggle            - activate via toggle mode.
+  --pivot             - activate via pivot mode with specified pivot key.
 
   --prev              - focus on the previous window.
   --next              - focus on the next window.
