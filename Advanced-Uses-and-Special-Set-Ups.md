@@ -246,7 +246,7 @@ xprop -id $(xdotool search --class window_class) -f _NET_WM_WINDOW_TYPE 32a -set
 To show `conky` as a panel window, set in `.conkyrc`
 ```
 own_window = true,
-own_window_type = 'dock'
+own_window_type = 'panel'
 ```
 
 To show `conky` in the desktop window, set in `.conkyrc`
