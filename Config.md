@@ -268,7 +268,7 @@ Filler windows are those never seen since the start of skippy-xd daemon, and are
 
 All other windows are normal.
 
-Starting version 0.10.2, multi-select command parameter option allows selecting multiple windows, allowing extensive scripting possibilities. The `multiselect` config section controls the appearance of the multi-selected windows.
+Starting version 0.10.2, the multi-select command parameter option allows selecting multiple windows, allowing extensive scripting possibilities. The `multiselect` config section controls the appearance of the multi-selected windows.
 
 ## Panel and desktop windows
 
