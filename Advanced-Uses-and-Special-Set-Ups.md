@@ -275,7 +275,7 @@ echo "inactive"
 
 With the ability to detect whether skippy-xd is currently active, more sophisticated uses can be built.
 
-## Increment/decrement virtual desktop while skippy-xd is already activated
+## Switch virtual desktop while preserving skippy-xd expose
 
 When skippy-xd is not active, this script simply switches to the next virtual desktop.
 
