@@ -256,7 +256,7 @@ With `animationRefresh`, you can control the animation FPS.
 
 Config option `layout/switchLayout` controls the window configuration for switch. By default it uses `xd`, but with the `cosmos` option, long holding switch would trigger animation and window displays, similar to expose.
 
-## Filler/Normal/Highlight/Shadow
+## Filler/Normal/Highlight/Shadow/Multiselect
 
 Display options for different windows.
 
@@ -267,6 +267,8 @@ Shadow windows are those that are "unmapped": those that are minimized, shaded, 
 Filler windows are those never seen since the start of skippy-xd daemon, and are displayed as boxes with icons.
 
 All other windows are normal.
+
+Starting version 0.10.2, multi-select command parameter option allows selecting multiple windows, allowing extensive scripting possibilities. The `multiselect` config section controls the appearance of the multi-selected windows.
 
 ## Panel and desktop windows
 
