@@ -88,7 +88,12 @@ The available commands are:
   --expose            - connects to daemon and activate expose.
   --paging            - connects to daemon and activate paging.
 
+  --multi-select      - select multiple windows and return all IDs.
+
   --wm-class          - displays only windows of specific class.
+  --wm-status         - display only windows with specified status:
+                          sticky, shaded, minimized, float,
+                          maximized_vert, maximized_horz, maximized
 
   --toggle            - activates via toggle mode.
   --pivot             - activates via pivot mode with specified pivot key.
