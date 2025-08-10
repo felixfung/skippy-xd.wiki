@@ -261,13 +261,17 @@ Unfortunately, it is technically impossible to click or send events to the panel
 
 ```
 #!/bin/bash
-skippycount=`ps aux | grep skippy-xd | grep -v defunct | wc -l`
-if [ $skippycount -eq 2 ]; then
-    echo skippy not active
-else
-    echo skippy activating
-fi
+wids=`xdotool search --class skippy-xd`
+for wid in $wids; do
+    mapstate=`xwininfo -id $wid | grep Map`
+    if [[ "$mapstate" =~ IsViewable ]]; then
+        echo "active"
+        exit
+    fi
+done
+echo "inactive"
 ```
+
 ## Increment/decrement virtual desktop while skippy-xd is already activated
 
 This one liner increment the virtual desktop with xdotool:
