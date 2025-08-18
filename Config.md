@@ -303,7 +303,11 @@ For panels, setting `reserveSpace = true` would constrain the active desktop geo
 
 ## Label
 
+Previously called "tooltip", it is renamed as "label".
+
 Starting version 0.8.0, skippy-xd supports label to show the window name of all displayed window.
+
+Starting version 0.10.3, label has option to display window class or window title.
 
 ## Filtering
 
