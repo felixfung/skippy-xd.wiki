@@ -257,9 +257,23 @@ Some compositors, e.g. KDE compositor, are not compatible with skippy-xd transpa
 
 ## Layout
 
+Control the windowing layout for switch and expose with `switchLayout` and `exposeLayout`.
+
+For switch, when switch layout is `xd` (default), there is no animation; when switch layout is `cosmos`, there is animation.
+
+For expose, there is always animation.
+
+For paging, there is no option for layout.
+
+When `switchCycleDesktops` or `exposeCycleDesktops` are true, switch or expose would cycle through virtual desktops.
+
+## Display
+
 With `animationRefresh`, you can control the animation FPS.
 
-Config option `layout/switchLayout` controls the window configuration for switch. By default it uses `xd`, but with the `cosmos` option, long holding switch would trigger animation and window displays, similar to expose.
+With `animationDuration`, you can control the animation speed, in milliseconds.
+
+`Background` option allows you to control the background when skippy-xd is activated. You have option to choose a wallpaper, tint (default), or leaving the background unchanged.
 
 ## Filler/Normal/Highlight/Shadow/Multiselect
 
@@ -285,9 +299,9 @@ You may tint these windows with the `backgroundTinting` option, to be use in con
 
 For panels, setting `reserveSpace = true` would constrain the active desktop geometry within the panels. Desktop windows do not offer this option.
 
-## Tooltip
+## Label
 
-Starting version 0.8.0, skippy-xd supports tooltip to show the window name of all displayed window.
+Starting version 0.8.0, skippy-xd supports label to show the window name of all displayed window.
 
 ## Filtering
 
