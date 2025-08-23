@@ -167,7 +167,7 @@ Starting version 0.10.3, skippy-xd allows showing only certain window status!
 
 Trigger skippy-xd with the `--wm-status` command line option.
 
-Available options are `sticky`, `shaded`, `minimized`, `maximized_vert`, `maximized_horz`, `maximized`.
+Available options are `sticky`, `shaded`, `minimized`, `float`, `maximized_vert`, `maximized_horz`, `maximized`.
 
 You can select multiple options separated by comma `,`.
 
