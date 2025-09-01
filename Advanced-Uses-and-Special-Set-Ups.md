@@ -355,3 +355,44 @@ for wid in $wids; do
     xdotool windowfocus $wid
 done
 ```
+
+# Picom
+
+Integrate picom with skippy-xd. Thank you musqz for the contribution!
+
+Video demonstrations with various picom effects: https://www.youtube.com/@musboule
+
+In `$HOME/.config/picom/config/picom.conf`, include `skippy-xd.conf`:
+
+```conf
+@include "skippy-xd.conf"
+```
+
+And in `$HOME/.config/picom/include/skippy-xd.conf`,
+
+```conf
+match = "class_i = 'skippy-xd'";
+blur-background = false;
+corner-radius = 8;
+opacity = 1.0;
+dim = 0.3;
+shadow = false;
+animations = (
+    {
+        triggers = ["close", "hide"];
+        opacity = 1.0;
+        preset = "fly-out";
+        direction = "left";
+        delay = 0.12;
+        duration = 0.8;
+    },
+    {
+        triggers = ["open", "show"];
+        opacity = 1.0;
+        preset = "fly-in";
+        delay = 3;
+        direction = "left";
+        duration = 0.2;
+    },
+);
+```
