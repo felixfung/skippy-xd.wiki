@@ -396,3 +396,7 @@ animations = (
     },
 );
 ```
+
+# Dicussions
+
+For more tips, questions, idea exchanges, go to https://github.com/felixfung/skippy-xd/discussions
