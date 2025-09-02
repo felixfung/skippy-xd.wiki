@@ -6,6 +6,8 @@ Youtube video provides a walkthrough of the config file:
 
 [![Skippy-xd config file!](https://img.youtube.com/vi/Ct2pEx551TQ/mqdefault.jpg)](https://youtu.be/Ct2pEx551TQ)
 
+HOWEVER, THIS WIKI IS MORE UP TO DATE THAN THE YOUTUBE VIDEO!
+
 # Config file reloading
 
 Starting version 0.6.0, skippy-xd allows reloading the config file, and starting version 0.9.0, skippy-xd allows reloading the config file with a new path!
