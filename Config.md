@@ -267,6 +267,8 @@ Control the windowing layout for switch and expose with `switchLayout` and `expo
 
 For switch, when switch layout is `xd` (default), there is no animation; when switch layout is `cosmos`, there is animation.
 
+In addition, there are plenty more interesting options for you to explore.
+
 ## Display
 
 With `animationRefresh`, you can control the animation FPS.
