@@ -267,14 +267,6 @@ Control the windowing layout for switch and expose with `switchLayout` and `expo
 
 For switch, when switch layout is `xd` (default), there is no animation; when switch layout is `cosmos`, there is animation.
 
-For expose, there is always animation.
-
-For paging, there is no option for layout.
-
-For switch, the time for live preview to show is controlled by `switchWaitDuration`. Turn off live preview entirely by setting it to 0.
-
-When `switchCycleDesktops` or `exposeCycleDesktops` are true, switch or expose would cycle through virtual desktops.
-
 ## Display
 
 With `animationRefresh`, you can control the animation FPS.
