@@ -37,4 +37,4 @@
 
 ### Uses picom to blur window previews
 
-<img width="2560" height="1440" alt="image" src="https://github.com/user-attachments/assets/d93be62e-a146-4811-a09b-20e6516f9049" />
+<img width="2560" alt="image" src="https://github.com/user-attachments/assets/d93be62e-a146-4811-a09b-20e6516f9049" />
