@@ -33,7 +33,7 @@
 
 ### Setting up skippy-xd in conjunction with another desktop pager app
 
-<img width="2560" alt="image" src="https://github.com/user-attachments/assets/9ead2a99-c427-4d36-a399-8fc40304e048" />
+<img alt="image" src="https://github.com/user-attachments/assets/96bf61b4-3db3-4fc3-9208-2245212b7698" />
 
 ### Uses picom to blur window previews
 
