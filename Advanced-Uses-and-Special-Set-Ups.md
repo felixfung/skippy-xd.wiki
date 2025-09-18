@@ -360,7 +360,7 @@ for wid in $wids; do
 done
 ```
 
-# Interoperability with other X11 tools
+# Other X11 tools
 
 Skippy-xd is designed to work with other tools. In the scripts section showed how interoperability with `xdotool` and `xwininfo`. In addition, skippy-xd works with keyd and picom, among other X11 tools.
 
