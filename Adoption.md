@@ -71,6 +71,7 @@ https://pkgs.org/search/?q=skippy
 ## ArchLinux
 
 [AUR] https://aur.archlinux.org/packages/skippy-xd-git
+[Chaotic AUR] https://archlinux.pkgs.org/rolling/chaotic-aur-x86_64/skippy-xd-git-2025.09.07.r14.gc8123d6-1-x86_64.pkg.tar.zst.html
 
 ## Ubuntu
 
