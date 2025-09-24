@@ -68,6 +68,14 @@ https://repology.org/project/skippy-xd/versions
 
 https://pkgs.org/search/?q=skippy
 
+## Mabox Linux
+
+Adopted by default!
+
+https://maboxlinux.org/march-2025-iso-refresh-6-12-lts-kernel-areaclick-skippy-xd/
+
+https://forum.maboxlinux.org/t/skippy-xd-tiling/2317
+
 ## ArchLinux
 
 [AUR] https://aur.archlinux.org/packages/skippy-xd-git
