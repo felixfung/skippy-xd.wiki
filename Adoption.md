@@ -96,7 +96,7 @@ https://copr.fedorainfracloud.org/coprs/ledif/skippy-xd/
 
 ## Manjaro
 
-https://software.manjaro.org/package/skippy-xd
+https://manjaristas.org/branch_compare?q=skippy
 
 ## Slackware
 
