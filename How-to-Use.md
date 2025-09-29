@@ -91,6 +91,7 @@ The available commands are:
   --multi-select      - select multiple windows and return all IDs.
 
   --wm-class          - display only windows of specific class.
+  --wm-title          - display only windows of specific title.
   --wm-status         - display only windows with specified status:
                           sticky, shaded, minimized, float,
                           maximized_vert, maximized_horz, maximized
