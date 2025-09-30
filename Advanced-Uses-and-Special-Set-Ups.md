@@ -205,6 +205,8 @@ Trigger skippy-xd with the `--desktop` command line option. For example, this co
 skippy-xd --expose --desktop 2,3
 ```
 
+On the contrary, when the `--desktop` command line option is not used, then only windows on the current virtual desktop is displayed.
+
 Sticky windows will always be shown.
 
 You can select multiple options separated by comma `,`.
