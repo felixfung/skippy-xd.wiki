@@ -42,15 +42,6 @@ Paging shows all virtual desktops and their windows in an overview mode, and the
 
 ![](https://github.com/felixfung/skippy-xd-gifs/blob/main/paging.gif)
 
-In addition, the 3 metaphors has these hard-coded behaviour:
-
-behaviour | switch | expose | paging
--- | -- | -- | --
-layout | user config | user config | always grid
-prev/next ordering | always row-row | always column-column | always row-row
-animation | user config | user config | user config
-virtual desktop filtering | user config | user config | all desktops
-
 # Set up
 
 Now that you have tried the awesome features of skippy-xd, time to set up for real for daily usage!
