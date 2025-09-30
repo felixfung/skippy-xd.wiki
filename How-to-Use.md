@@ -95,6 +95,7 @@ The available commands are:
   --wm-status         - display only windows with specified status:
                           sticky, shaded, minimized, float,
                           maximized_vert, maximized_horz, maximized
+  --desktop           - display only windows on specific virtual desktops.
 
   --toggle            - activate via toggle mode.
   --pivot             - activate via pivot mode with specified pivot key.
