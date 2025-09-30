@@ -195,6 +195,16 @@ Available options are `sticky`, `shaded`, `minimized`, `float`, `maximized_vert`
 
 You can select multiple options separated by comma `,`.
 
+For example, this command would display only minimized or floating (those that are not sticky, shaded, minimized, maximized) windows:
+```
+skippy-xd --wm-status minimized,float
+```
+
+This command would display maximized or horizontally maximized windows, but not vertically maximized windows:
+```
+skippy-xd --wm-status maximized --wm-status maximized_vert
+```
+
 ## Virtual desktop filtering
 
 Starting version 0.10.4, skippy-xd allows filtering via virtual desktop!
