@@ -134,7 +134,15 @@ Map your mouse button to a keyboard key, and set the keyboard key as pivot key a
 
 Now, you can get a quick expose and paging overview of your desktop with the hold of your mouse button, hover your mouse on the window you want to select, and release the mouse button to select. Click at the desktop to cancel. In the whole operation, your hand needs minimal movement!
 
-# Window class filtering
+# Window filtering
+
+Skippy-xd offers many possibilities to filter windows, so that you choose what want to display and/or select!
+
+The filtering is specified via command-line interface, offering the largest flexibility and maneuverability.
+
+You can also combine different filtering options for pin point window selection.
+
+## Window class filtering
 
 Starting version 0.9.0, skippy-xd allows showing only certain window classes!
 
@@ -161,11 +169,23 @@ Another use is to couple with `yad` or similar to achieve a window filter and se
 skippy-xd --expose --wm-class $(yad --entry)
 ```
 
-You may want to search over all virtual desktops by first reloading the config file with `filter/exposeShowAllDesktops = true`
+## Window title filtering
 
-By default, the filtering is reversed after each invocation. To keep the filter persistent, enable the `filter/persistentFiltering` config option.
+Starting version 0.10.4, skippy-xd allows showing only certain window titles!
 
-# Window status filtering
+Trigger skippy-xd with the `--wm-title` command line option. For example, this would show only firefox windows, filtering away all other windows:
+
+```
+skippy-xd --expose --wm-title Firefox
+```
+
+The filtering follows POSIX regex rules, which allow many possibilities, including shortcuts like this one:
+
+```
+skippy-xd --expose --wm-class fox
+```
+
+## Window status filtering
 
 Starting version 0.10.3, skippy-xd allows showing only certain window status!
 
@@ -175,7 +195,19 @@ Available options are `sticky`, `shaded`, `minimized`, `float`, `maximized_vert`
 
 You can select multiple options separated by comma `,`.
 
-By default, the filtering is reversed after each invocation. To keep the filter persistent, enable the `filter/persistentFiltering` config option.
+## Virtual desktop filtering
+
+Starting version 0.10.4, skippy-xd allows filtering via virtual desktop!
+
+Trigger skippy-xd with the `--desktop` command line option. For example, this command would show windows on desktop 2 and 3:
+
+```
+skippy-xd --expose --desktop 2,3
+```
+
+Sticky windows will always be shown.
+
+You can select multiple options separated by comma `,`.
 
 # XScreen
 
