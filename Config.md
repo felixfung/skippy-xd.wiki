@@ -87,16 +87,6 @@ Starting version 0.8.0, skippy-xd supports label to show the window name of all 
 
 Starting version 0.10.3, label has option to display window class or window title.
 
-## Filtering
-
-skipy-xd has the ability to filter which windows to display for windows selection.
-
-Possibilities include filtering through monitors, virtual desktops, window status, window class.
-
-When you apply filters, enabling `exposeShowAllDesktops` may become valuable for your use case. This is particularly true if you are invoking skippy-xd through your custom script.
-
-By default, the filtering is reversed after each invocation. To keep the filter persistent, enable the `filter/persistentFiltering` config option.
-
 ## Bindings
 
 Configure keyboard keys to change highlighted windows (e.g. highlight the window left of current one), as well as mouse click actions (e.g. select that window).
