@@ -17,7 +17,7 @@ Another way to look at it, is that expose and paging offers overviews of windows
 
 Skippy-xd invocation involves only the command line interface, thus works well with 3rd party apps such as xbindkeys and xdotool, and allows for unlimited invocation methods and scripting possibilities.
 
-Skippy-xd is designed to be scriptable and modular, by returning the selected window/desktop ID(s). It is no exaggeration that skippy-xd is part of the graphical shell that fits the UNIX philosophy.
+Skippy-xd is designed to be scriptable and modular, by returning the selected window/desktop ID(s). It is also designed to work in combination with 3rd party tools such as picom, keyd, xdotool. It is no exaggeration that skippy-xd is part of the graphical shell that fits the UNIX philosophy.
 
 Skippy-xd works with both keyboard and mouse.
 
