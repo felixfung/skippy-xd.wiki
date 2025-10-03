@@ -467,6 +467,18 @@ animations = (
 );
 ```
 
+# Keyd
+
+Use `keyd` to remap keys in app-specific manner. This is particularly useful if the keys within skippy-xd clash with those in the rest of the environment.
+
+In `~/.config/keyd/app.conf`, do
+```
+[skippy-xd]
+
+<new key> = <old key>
+```
+and similar to get `new key` to behave like `old key` only within skippy-xd.
+
 # Dicussions
 
 For more tips, questions, idea exchanges, go to https://github.com/felixfung/skippy-xd/discussions
