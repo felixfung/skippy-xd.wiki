@@ -408,11 +408,29 @@ done
 
 Skippy-xd is designed to work with other tools. In the scripts section showed how interoperability with `xdotool` and `xwininfo`. In addition, skippy-xd works with keyd and picom, among other X11 tools.
 
+Simply match skippy-xd windows based on these properties:
+
+Skippy-xd window | Window title
+-- | --
+Fullscreen window | "skippy-xd fullscreen window"
+Preview windows | "skippy-xd preview window 0xXXXX"
+Paging windows | "skippy-xd page [virtual desktop name]"
+Label windows | "skippy-xd label"
+
+Skippy-xd window | Window class
+-- | --
+Fullscreen window | "skippy-xd"
+Preview windows | "skippy-xd"
+Paging windows | "skippy-xd"
+Label windows | "skippy-xd"
+
 ## Picom
 
-Integrate picom with skippy-xd. Thank you musqz for the contribution!
+Integrate picom with skippy-xd for exotic visual effects. Thank you musqz for the contributions!
 
-Video demonstrations with various picom effects: https://www.youtube.com/@musboule
+Youtube videos with various picom effects: https://www.youtube.com/@musboule
+
+See also #335.
 
 In `$HOME/.config/picom/config/picom.conf`, include `skippy-xd.conf`:
 
