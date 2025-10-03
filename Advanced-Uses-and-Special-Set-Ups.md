@@ -426,9 +426,9 @@ Label windows | "skippy-xd"
 
 ## Picom
 
-Integrate picom with skippy-xd for exotic visual effects. Thank you musqz for the contributions!
+Integrate `picom` with skippy-xd for exotic visual effects. Thank you musqz for the contributions!
 
-Youtube videos with various picom effects: https://www.youtube.com/@musboule
+Youtube videos with various `picom` effects: https://www.youtube.com/@musboule
 
 See also https://github.com/felixfung/skippy-xd/discussions/335.
 
@@ -467,7 +467,7 @@ animations = (
 );
 ```
 
-# Keyd
+## Keyd
 
 Use `keyd` to remap keys in app-specific manner. This is particularly useful if the keys within skippy-xd clash with those in the rest of the environment.
 
