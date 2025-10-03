@@ -361,7 +361,9 @@ echo $wid1
 
 ## Window action with skippy-xd
 
-By modifying the above script, we can perform window action on the window selected by skippy-xd.For example, the following toggles the selected window fullscreen:
+By modifying the above script, we can perform window action on the window selected by skippy-xd.
+
+For example, the following toggles the selected window fullscreen:
 ```
 #!/bin/bash
 wid0=`xdotool getactivewindow`
@@ -370,7 +372,7 @@ xdotool windowfocus $wid0
 xdotool windowstate -toggle FULLSCREEN $wid1
 ```
 
-Other possibilities include silencing the selected window, or resizing/maximizing it.
+One interesting possibility is to perform expose on windows that are currently playing music/sound, and mute the window selected by skippy-xd.
 
 This is my personal favourite: use paging to transfer current window to a new virtual desktop:
 ```
@@ -381,7 +383,7 @@ xdotool set_desktop_for_window $wid0 $did
 xdotool windowfocus $wid0
 ```
 
-For advanced use, send key events or clicks to the selected window.
+Some other advanced use idea is to send key events or clicks to the selected window.
 
 ## Multi-select mode
 
