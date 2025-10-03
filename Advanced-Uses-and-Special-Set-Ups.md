@@ -408,7 +408,7 @@ done
 
 # Other X11 tools
 
-Skippy-xd is designed to work with other tools. In the scripts section showed how interoperability with `xdotool` and `xwininfo`. In addition, skippy-xd works with keyd and picom, among other X11 tools.
+Skippy-xd is designed to work with other tools. The scripts section showed how interoperability with `xdotool` and `xwininfo`. In addition, skippy-xd works with `keyd` and `picom`, among other X11 tools.
 
 Simply match skippy-xd windows based on these properties:
 
