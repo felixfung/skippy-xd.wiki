@@ -408,7 +408,7 @@ done
 
 # Other X11 tools
 
-Skippy-xd is designed to work with other tools.
+Skippy-xd is designed to work with other X11 windowing tools.
 
 Simply match skippy-xd windows based on these properties:
 
