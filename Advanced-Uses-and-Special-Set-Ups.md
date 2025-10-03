@@ -479,6 +479,12 @@ In `~/.config/keyd/app.conf`, do
 ```
 and similar to get `new key` to behave like `old key` only within skippy-xd.
 
+## Conky
+
+Use conky to display informational dashboard.
+
+See https://github.com/felixfung/skippy-xd/wiki/Advanced-Uses-and-Special-Set-Ups#dashboard.
+
 # Dicussions
 
 For more tips, questions, idea exchanges, go to https://github.com/felixfung/skippy-xd/discussions
