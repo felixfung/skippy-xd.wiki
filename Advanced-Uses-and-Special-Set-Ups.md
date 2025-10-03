@@ -430,7 +430,7 @@ Integrate picom with skippy-xd for exotic visual effects. Thank you musqz for th
 
 Youtube videos with various picom effects: https://www.youtube.com/@musboule
 
-See also #335.
+See also https://github.com/felixfung/skippy-xd/discussions/335.
 
 In `$HOME/.config/picom/config/picom.conf`, include `skippy-xd.conf`:
 
