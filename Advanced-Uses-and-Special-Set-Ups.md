@@ -485,6 +485,18 @@ Use conky to display informational dashboard.
 
 See https://github.com/felixfung/skippy-xd/wiki/Advanced-Uses-and-Special-Set-Ups#dashboard.
 
+## xdotool
+
+See https://github.com/felixfung/skippy-xd/wiki/Advanced-Uses-and-Special-Set-Ups#scripting.
+
+## wmctrl
+
+Very similar to `xdotool`.
+
+## xwininfo
+
+See https://github.com/felixfung/skippy-xd/wiki/Advanced-Uses-and-Special-Set-Ups#test-for-skippy-xd-activation-state.
+
 # Dicussions
 
 For more tips, questions, idea exchanges, go to https://github.com/felixfung/skippy-xd/discussions
