@@ -112,7 +112,7 @@ https://slackbuilds.org/repository/15.0/desktop/skippy-xd/?search=skippy
 
 ## NixOS
 
-https://github.com/NixOS/nixpkgs/blob/nixos-unstable/pkgs/tools/X11/skippy-xd/default.nix#L41
+https://github.com/NixOS/nixpkgs/blob/release-25.05/pkgs/by-name/sk/skippy-xd/package.nix
 
 ## MX Linux
 
