@@ -52,6 +52,10 @@ Use clientList = XQueryTree.
 
 With multiple monitors, there is bug.
 
+## Mate
+
+Use clientList = XQueryTree.
+
 ## Window Maker
 
 `expose` works, `switch` and `paging` not so well.
