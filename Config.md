@@ -119,11 +119,6 @@ See the sample config file on valid key options and modifiers. Alternatively use
 
 [system]
 
-# When focus is stolen off skippy-xd
-# E.g. a window is newly created during skippy-xd activation
-# Focus back on skippy-xd
-enforceFocus = true
-
 # File path for client-to-daemon communication
 daemonPath = /tmp/skippy-xd-fifo
 
@@ -140,6 +135,14 @@ clientList = _NET_CLIENT_LIST
 # When compositors such as picom are not used
 # Turn on pseudo-transparency
 pseudoTrans = true
+
+[multimonitor]
+
+# Filter windows by Xinerama monitor
+showOnlyCurrentMonitor = false
+
+# Display only windows on the current XScreen
+showOnlyCurrentScreen = true
 
 [layout]
 
@@ -242,6 +245,8 @@ show = true
 backgroundTinting = true
 
 # Label per display window
+# option = windowClass to display window class
+# option = windowTitle to display window title
 [label]
 show = true
 option = windowClass
@@ -256,30 +261,12 @@ text = white
 textShadow = black
 font = fixed-11:weight=bold
 
-[filter]
-
-# Filter windows by Xinerama monitor
-showOnlyCurrentMonitor = false
-
-# Display only windows on the current XScreen
-showOnlyCurrentScreen = true
-
-# Choose whether to show shadow windows:
-# Windows that are minimized, shaded, or on other virtual desktops
-showShadow = true
-
-# Choose whether to always display sticky windows
-# Switch shows sticky windows regardless of configuration
-showSticky = true
-
-# Whether to limit window select on current virtual desktop
-switchShowAllDesktops = false
-exposeShowAllDesktops = false
-
-# When false, filter logic will be reset per invocation
-persistentFiltering = false
-
 [bindings]
+
+# When focus is stolen off skippy-xd
+# E.g. a window is newly created during skippy-xd activation
+# Focus back on skippy-xd
+enforceFocus = true
 
 # After this time, pivot "locks" into toggle mode
 # And the pivot key no longer needs to be held
