@@ -98,10 +98,6 @@ No package
 
 https://copr.fedorainfracloud.org/coprs/ledif/skippy-xd/
 
-## Manjaro
-
-https://manjaristas.org/branch_compare?q=skippy
-
 ## Slackware
 
 https://slackbuilds.org/repository/15.0/desktop/skippy-xd/?search=skippy
