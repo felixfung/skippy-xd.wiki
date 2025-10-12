@@ -110,6 +110,8 @@ https://slackbuilds.org/repository/15.0/desktop/skippy-xd/?search=skippy
 
 https://github.com/NixOS/nixpkgs/blob/nixos-unstable/pkgs/by-name/sk/skippy-xd/package.nix
 
+https://github.com/NixOS/nixpkgs/blob/release-25.05/pkgs/by-name/sk/skippy-xd/package.nix
+
 ## MX Linux
 
 https://mxrepo.com/mx/repo/pool/main/s/skippy-xd/
