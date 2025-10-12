@@ -16,6 +16,10 @@ Disable KDE Compositor and use picom to use skippy-xd transparency. Alternativel
 
 Use clientList = _NET_CLIENT_LIST.
 
+## LXQt
+
+Use clientList = XQueryTree.
+
 ## 2bwm
 
 Use clientList = _NET_CLIENT_LIST.
