@@ -39,6 +39,10 @@ In general, pseudo transparency consumes less resources and gives smoother skipp
 
 Some compositors, e.g. KDE compositor, are not compatible with skippy-xd transparency and requires using pseudo transparency.
 
+## Multimonitor
+
+Skippy-xd supports multi-monitor setups. This includes both physical monitors, and XScreens. See https://github.com/felixfung/skippy-xd/wiki/Advanced-Uses-and-Special-Set-Ups#multi-monitor for detailed information.
+
 ## Layout
 
 Control the windowing layout for switch and expose with `switchLayout` and `exposeLayout`.
