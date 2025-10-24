@@ -512,13 +512,13 @@ and similar to get `new key` to behave like `old key` only within skippy-xd.
 
 ## Conky
 
-Use conky to display informational dashboard.
+Use `conky` to display informational dashboard.
 
 See https://github.com/felixfung/skippy-xd/wiki/Advanced-Uses-and-Special-Set-Ups#dashboard.
 
 ## xdotool
 
-See https://github.com/felixfung/skippy-xd/wiki/Advanced-Uses-and-Special-Set-Ups#scripting.
+`xdotool` is the swiss army knife of window management. See https://github.com/felixfung/skippy-xd/wiki/Advanced-Uses-and-Special-Set-Ups#scripting for example on combining `xdotool` and skippy-xd.
 
 ## wmctrl
 
