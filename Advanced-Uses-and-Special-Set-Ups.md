@@ -221,7 +221,11 @@ Sticky windows will always be shown.
 
 You can select multiple options separated by comma `,`.
 
-# XScreen
+# Multi-monitor
+
+Skippy-xd works well with multiple monitors, with more features planned ahead.
+
+## XScreen
 
 Starting version 0.10.0, skippy-xd supports XScreen!
 
@@ -243,6 +247,31 @@ DISPLAY=:0.${SCREEN} skippy-xd --expose
 ```
 
 Config option `filter/showOnlyCurrentScreen` controls whether to filter to the current XScreen.
+
+## Windows expose within their original monitors
+
+Display all windows, or only those on the current monitor, with config option `multimonitor/showOnlyCurrentMonitor`. Regardless, all windows will display on the current monitor, the current monitor being where the mouse is located.
+
+How great will it be, if each window stay within their monitor of origin?
+
+This is a planned feature. Meanwhile, this hack achieves similar result:
+
+```
+#!/usr/bin/perl
+my $mouse = `xdotool getmouselocation`;
+my ($mousex0, $mousey0) = $mouse =~ /x:(\d+) y:(\d+)/;
+my @monitors = `xrandr | grep ' connected'`;
+foreach my $monitor (@monitors) {
+    my ($w, $h, $x, $y) = $monitor =~ /(\d+)x(\d+)\+(\d+)\+(\d+)/;
+    $mousex = $x + $w / 2;
+    $mousey = $y + $h / 2;
+    system("xdotool mousemove $mousex $mousey && skippy-xd && killall skippy-xd &");
+    `sleep 0.3`;
+}
+`xdotool mousemove $mousex0 $mousey0`;
+```
+
+For this script to work, set config options `bindings/enforceFocus = false` and `display/movePointer = false`.
 
 # Scripting
 
