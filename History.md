@@ -35,6 +35,6 @@ Brief history of app milestones and notable improvements
 - Display sticky windows, desktop windows, panel windows
 - Config file reloading
 - Pipe protocol enhancement
-- Windows filtering
+- Windows filtering by class, title, status, virtual desktop
 - Window selection returns window ID
 - New expose layout
