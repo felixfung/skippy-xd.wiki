@@ -1,12 +1,20 @@
 The skippy-xd config file offers many customization options for your use.
 
-The default location for the config file is `~/.config/skippy-xd/skippy-xd.rc`. This can be changed, see next section.
-
 Youtube video provides a walkthrough of the config file:
 
 [![Skippy-xd config file!](https://img.youtube.com/vi/Ct2pEx551TQ/mqdefault.jpg)](https://youtu.be/Ct2pEx551TQ)
 
 HOWEVER, THIS WIKI IS MORE UP TO DATE THAN THE YOUTUBE VIDEO!
+
+# Config file location
+
+When not specified, skippy-xd searches for the config file in these locations, in this order:
+1. $XDG_CONFIG_HOME/skippy-xd/skippy-xd.rc
+2. $HOME/.config/skippy-xd/skippy-xd.rc
+3. $XDG_CONFIG_DIRS/skippy-xd.rc
+4. /etc/xdg/skippy-xd.rc
+
+In most case, you would want to copy from /etc/xdg/skippy-xd.sample.rc to ~/.config/skippy-xd/skippy-xd.rc, and edit to your liking.
 
 # Config file reloading
 
