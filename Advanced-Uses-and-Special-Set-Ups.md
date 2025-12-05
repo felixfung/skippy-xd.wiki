@@ -202,7 +202,7 @@ skippy-xd --wm-status minimized,float
 
 This command would display maximized or horizontally maximized windows, but not vertically maximized windows:
 ```
-skippy-xd --wm-status maximized --wm-status maximized_vert
+skippy-xd --wm-status maximized --wm-status maximized_horz
 ```
 
 ## Virtual desktop filtering
