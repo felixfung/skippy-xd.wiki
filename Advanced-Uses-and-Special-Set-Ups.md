@@ -219,7 +219,7 @@ On the contrary, when the `--desktop` command line option is not used, then only
 
 Sticky windows will always be shown.
 
-You can select multiple options separated by comma `,`.
+You can select multiple options separated by comma `,`. You can also use `-1` to display windows from all virtual desktops.
 
 # Multi-monitor
 
