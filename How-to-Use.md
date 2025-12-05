@@ -69,7 +69,7 @@ The available commands are:
   --help              - show this message.
   --debug-log         - enable debugging logs.
 
-  --config            - load/reload configuration file from specifed path.
+  --config            - load/reload configuration file from specified path.
   --config-reload     - reload configuration file without changing path.
 
   --start-daemon      - run as daemon mode.
@@ -87,6 +87,7 @@ The available commands are:
                           sticky, shaded, minimized, float,
                           maximized_vert, maximized_horz, maximized
   --desktop           - display only windows on specific virtual desktops.
+                          use '-1' to show windows from all desktops.
 
   --toggle            - activate via toggle mode.
   --pivot             - activate via pivot mode with specified pivot key.
