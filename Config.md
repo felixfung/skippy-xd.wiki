@@ -2,7 +2,7 @@ The skippy-xd config file offers many customization options for your use.
 
 Youtube video provides a walkthrough of the config file:
 
-[![Skippy-xd config file!](https://img.youtube.com/vi/Ct2pEx551TQ/mqdefault.jpg)](https://youtu.be/Ct2pEx551TQ)
+[![Skippy-xd config file!](https://img.youtube.com/vi/Ct2pEx551TQ/maxresdefault.jpg)](https://youtu.be/Ct2pEx551TQ)
 
 HOWEVER, THIS WIKI IS MORE UP TO DATE THAN THE YOUTUBE VIDEO!
 
