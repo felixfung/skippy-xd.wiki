@@ -59,7 +59,7 @@ For switch, when switch layout is `xd` (default), there is no animation; when sw
 
 In addition, there are plenty more interesting options for you to explore.
 
-## Display
+## Appearance
 
 With `animationRefresh`, you can control the animation FPS.
 
@@ -67,19 +67,17 @@ With `animationDuration`, you can control the animation speed, in milliseconds.
 
 `Background` option allows you to control the background when skippy-xd is activated. You have option to choose a wallpaper, tint (default), or leaving the background unchanged.
 
-## Filler/Normal/Highlight/Shadow/Multiselect
-
-Display options for different windows.
-
-Highlighted windows are the one to he selected.
-
-Shadow windows are those that are "unmapped": those that are minimized, shaded, or on different virtual desktops, as managed by your window manager.
+## Filler/Livepreview
 
 Filler windows are those never seen since the start of skippy-xd daemon, and are displayed as boxes with icons.
 
-All other windows are normal.
+Livepreview are windows that have been shown at least once.
 
-Starting version 0.10.2, the multi-select command parameter option allows selecting multiple windows, allowing extensive scripting possibilities. The `multiselect` config section controls the appearance of the multi-selected windows.
+When livepreview windows are unmapped, or what skippy-xd calls "shadow": those that are minimized, shaded, or on different virtual desktops, it uses the opacity on `filler/opacity`.
+
+## Highlight/Multiselect
+
+Starting version 0.10.2, the multi-select command parameter option allows selecting multiple windows, allowing extensive scripting possibilities. Multi-select mode is indicated by the `multiselect` tint.
 
 ## Panel and desktop windows
 
