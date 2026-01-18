@@ -1,4 +1,4 @@
-The skippy-xd config file offers many customization options for your use.
+Skippy-xd offers many configuration options, specified via a configuration file.
 
 Youtube video provides a walkthrough of the config file:
 
@@ -15,6 +15,8 @@ When not specified, skippy-xd searches for the config file in these locations, i
 4. /etc/xdg/skippy-xd.rc
 
 In most case, you would want to copy from /etc/xdg/skippy-xd.sample.rc to ~/.config/skippy-xd/skippy-xd.rc, and edit to your liking.
+
+Optionally, if no config file is found, default values are applied.
 
 # Config file reloading
 
