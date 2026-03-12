@@ -90,14 +90,6 @@ https://forum.maboxlinux.org/t/skippy-xd-tiling/2317
 
 [Chaotic AUR] https://archlinux.pkgs.org/rolling/chaotic-aur-x86_64/skippy-xd-git-2025.09.07.r14.gc8123d6-1-x86_64.pkg.tar.zst.html
 
-## Ubuntu
-
-No package
-
-## Debian
-
-No package
-
 ## Fedora
 
 https://copr.fedorainfracloud.org/coprs/ledif/skippy-xd/
@@ -105,10 +97,6 @@ https://copr.fedorainfracloud.org/coprs/ledif/skippy-xd/
 ## Slackware
 
 https://slackbuilds.org/repository/15.0/desktop/skippy-xd/?search=skippy
-
-## Mandriva
-
-## openSUSE
 
 ## NixOS
 
