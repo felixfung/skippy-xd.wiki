@@ -123,3 +123,7 @@ https://mxrepo.com/mx/repo/pool/main/s/skippy-xd/
 ## Hyperbola
 
 https://www.hyperbola.info/packages/extra/x86_64/skippy-xd/
+
+## Flox
+
+https://hub.flox.dev/packages/base/skippy-xd
