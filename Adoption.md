@@ -127,3 +127,7 @@ https://www.hyperbola.info/packages/extra/x86_64/skippy-xd/
 ## Flox
 
 https://hub.flox.dev/packages/base/skippy-xd
+
+## X11 good tools
+
+https://github.com/X11-good-tools/xdskippy
