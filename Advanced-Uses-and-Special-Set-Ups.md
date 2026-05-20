@@ -192,10 +192,10 @@ Trigger skippy-xd with the `--wm-title` command line option. For example, this w
 skippy-xd --expose --wm-title Firefox
 ```
 
-The filtering follows POSIX regex rules, which allow many possibilities, including shortcuts like this one:
+Similar to window class filtering, title filtering allows partial matching, wildcard expressions, and negative filtering. For example:
 
 ```
-skippy-xd --expose --wm-class fox
+skippy-xd --expose --wm-class '!F*fox'
 ```
 
 ## Window status filtering
