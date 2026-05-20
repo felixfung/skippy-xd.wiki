@@ -152,12 +152,6 @@ Trigger skippy-xd with the `--wm-class` command line option. For example, this w
 skippy-xd --expose --wm-class XTerm
 ```
 
-The filtering follows POSIX regex rules, which allow many possibilities, including shortcuts like this one:
-
-```
-skippy-xd --expose --wm-class XT
-```
-
 One simple use is to use `xdotool` to filter for currently highlighted window class:
 
 ```
@@ -168,6 +162,25 @@ Another use is to couple with `yad` or similar to achieve a window filter and se
 ```
 skippy-xd --expose --wm-class $(yad --entry)
 ```
+
+The filtering allows expressions such as `*` for wildcard characters, and `!` for negation. Some example:
+
+Partial match `XT` to match class `XTerm`,
+```
+skippy-xd --expose --wm-class XT
+```
+
+Use `*` for wildcard characters,
+```
+skippy-xd --expose --wm-class 'X*rm'
+```
+
+Match anything but XTerm.
+```
+skippy-xd --expose --wm-class '!XTerm'
+```
+
+Of course you can combine above expressions for sophisticated filtering.
 
 ## Window title filtering
 
