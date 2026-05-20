@@ -197,12 +197,17 @@ You can select multiple options separated by comma `,`.
 
 For example, this command would display only minimized or floating (those that are not sticky, shaded, minimized, maximized) windows:
 ```
-skippy-xd --wm-status minimized,float
+skippy-xd --expose --wm-status minimized,float
 ```
 
 This command would display maximized or horizontally maximized windows, but not vertically maximized windows:
 ```
-skippy-xd --wm-status maximized --wm-status maximized_horz
+skippy-xd --expose --wm-status maximized --wm-status maximized_horz
+```
+
+You can also use `!` to specify not displaying specific window status:
+```
+skippy-xd --expose --wm-status '!minimized'
 ```
 
 ## Virtual desktop filtering
@@ -220,6 +225,11 @@ On the contrary, when the `--desktop` command line option is not used, then only
 Sticky windows will always be shown.
 
 You can select multiple options separated by comma `,`. You can also use `-1` to display windows from all virtual desktops.
+
+You can also use `!` to specify not displaying windows from certain virtual desktops:
+```
+skippy-xd --expose --desktop '!1,!2'
+```
 
 # Multi-monitor
 
