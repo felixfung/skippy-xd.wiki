@@ -180,7 +180,10 @@ Match anything but XTerm.
 skippy-xd --expose --wm-class '!XTerm'
 ```
 
-Of course you can combine above expressions for sophisticated filtering.
+Of course you can combine above expressions for sophisticated filtering, for example
+```
+skippy-xd --expose --wm-class 'f*fox' --wm-class '!XT'
+```
 
 ## Window title filtering
 
