@@ -1,6 +1,6 @@
 Skippy-xd offers many configuration options, specified via a configuration file.
 
-Youtube video provides a walkthrough of the config file:
+There are many options for you to customize. This is a Youtube video that provides a walkthrough of the config file:
 
 [![Skippy-xd config file!](https://img.youtube.com/vi/Ct2pEx551TQ/maxresdefault.jpg)](https://youtu.be/Ct2pEx551TQ)
 
