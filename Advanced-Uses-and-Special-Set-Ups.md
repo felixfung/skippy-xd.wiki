@@ -2,11 +2,9 @@ Skippy-xd is easy to use, but there is depth in plenty of advanced uses and cust
 
 # Config file
 
-There are many options for you to customize, through a skippy-xd configuration file.
+Skippy-xd offers many options, configured through a config file.
 
-Most default values in the config file works well.
-
-For full details of the skippy-xd config file, see https://github.com/felixfung/skippy-xd/wiki/Config.
+Most default values in the config file works well. For full details of the skippy-xd config file, see https://github.com/felixfung/skippy-xd/wiki/Config.
 
 # skippy-xd invocation ideas
 
