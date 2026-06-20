@@ -647,6 +647,130 @@ done
 log "done"
 ```
 
+## Advanced script: skippy-cpu-close
+
+Usage: skippy-cpu {cpu_threshold}
+
+Display windows which is taking more CPU cycles % than the cpu_threshold; select to close the window
+
+```
+#!/usr/bin/env bash
+set -u
+
+threshold="${1:-20}"
+
+log() {
+  printf '[skippy-cpu-close] %s\n' "$*" >&2
+}
+
+die() {
+  log "ERROR: $*"
+  exit 1
+}
+
+for cmd in ps wmctrl xdotool awk sort base64 skippy-xd; do
+  command -v "$cmd" >/dev/null || die "missing dependency: $cmd"
+done
+
+marker="SKIPPY_CPU_CANDIDATE_$$"
+restore_file="$(mktemp)"
+
+restore_titles() {
+  while IFS=$'\t' read -r wid title_b64; do
+    [ -z "${wid:-}" ] && continue
+    title="$(printf '%s' "$title_b64" | base64 -d 2>/dev/null || true)"
+    xdotool set_window --name "$title" "$wid" 2>/dev/null || true
+  done < "$restore_file"
+  rm -f "$restore_file"
+}
+
+trap restore_titles EXIT INT TERM
+
+declare -A pid_windows
+declare -A window_cpu
+declare -A window_desc
+declare -A window_hex
+
+while read -r wid_hex desktop pid host title; do
+  [ -z "${wid_hex:-}" ] && continue
+  [ "${pid:-0}" = "0" ] && continue
+  wid_dec="$((wid_hex))"
+  pid_windows["$pid"]+="$wid_dec "
+  window_hex["$wid_dec"]="$wid_hex"
+done < <(wmctrl -lp)
+
+nearest_window_pids_for_process() {
+  local p="$1"
+  local wins=""
+
+  while [[ "$p" =~ ^[0-9]+$ ]] && [ "$p" -gt 1 ]; do
+    wins="${pid_windows[$p]:-}"
+    if [ -n "$wins" ]; then
+      printf '%s\n' "$wins"
+      return 0
+    fi
+
+    p="$(ps -o ppid= -p "$p" 2>/dev/null | tr -d ' ' || true)"
+    [ -z "$p" ] && break
+  done
+
+  return 1
+}
+
+while read -r cpu pid comm; do
+  over="$(awk -v cpu="$cpu" -v threshold="$threshold" 'BEGIN { print cpu >= threshold ? 1 : 0 }')"
+  [ "$over" = "1" ] || continue
+
+  wins="$(nearest_window_pids_for_process "$pid" || true)"
+  [ -z "$wins" ] && continue
+
+  for wid in $wins; do
+    old="${window_cpu[$wid]:-0}"
+    sum="$(awk -v a="$old" -v b="$cpu" 'BEGIN { printf "%.1f", a + b }')"
+    window_cpu["$wid"]="$sum"
+    window_desc["$wid"]+="$comm:$cpu% "
+  done
+done < <(ps -u "$USER" -o pcpu=,pid=,comm= | sort -nr)
+
+if [ "${#window_cpu[@]}" -eq 0 ]; then
+  log "no X11 windows associated with processes above ${threshold}% CPU"
+  exit 0
+fi
+
+for wid in "${!window_cpu[@]}"; do
+  title="$(xdotool getwindowname "$wid" 2>/dev/null || true)"
+  title_b64="$(printf '%s' "$title" | base64 -w0)"
+  printf '%s\t%s\n' "$wid" "$title_b64" >> "$restore_file"
+
+  cpu="${window_cpu[$wid]}"
+  desc="${window_desc[$wid]}"
+  xdotool set_window --name "🔥 ${cpu}% CPU — $title $marker" "$wid" 2>/dev/null || true
+done
+
+selected="$(skippy-xd --expose --desktop -1 --wm-title "$marker" || true)"
+
+if [ -z "${selected:-}" ] || [ "$selected" = "-1" ]; then
+  exit 0
+fi
+
+selected_dec="$((selected))"
+selected_hex="${window_hex[$selected_dec]:-}"
+
+if [ -z "$selected_hex" ]; then
+  log "selected window was not in candidate set"
+  exit 1
+fi
+
+cpu="${window_cpu[$selected_dec]:-?}"
+desc="${window_desc[$selected_dec]:-}"
+
+restore_titles
+trap - EXIT INT TERM
+
+log "closing selected high-CPU window: ${cpu}% CPU; processes: $desc"
+
+xdotool windowclose "$selected_dec" 2>/dev/null || wmctrl -ic "$selected_hex"
+```
 # Other X11 tools
 
 Skippy-xd is designed to work with other X11 windowing tools.
