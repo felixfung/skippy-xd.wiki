@@ -425,7 +425,7 @@ xdotool windowfocus $wid0
 xdotool windowstate -toggle FULLSCREEN $wid1
 ```
 
-One interesting possibility is to perform expose on windows that are currently playing music/sound, and mute the window selected by skippy-xd. This, of course, depends on your particular audio set up. See https://github.com/felixfung/skippy-xd/wiki/Advanced-Uses-and-Special-Set-Ups/_edit#advanced-script-skippy-audio for an example script for `pulseaudio` and `pactl` based script.
+One interesting possibility is to perform expose on windows that are currently playing music/sound, and mute the window selected by skippy-xd. This, of course, depends on your particular audio set up. See https://github.com/felixfung/skippy-xd/wiki/Advanced-Uses-and-Special-Set-Ups#advanced-script-skippy-audio for an example script using `pulseaudio` and `pactl`.
 
 This is my personal favourite: use paging to transfer current window to a new virtual desktop:
 ```
