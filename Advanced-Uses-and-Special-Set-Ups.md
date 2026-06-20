@@ -459,6 +459,194 @@ for wid in $wids; do
 done
 ```
 
+## Advanced script: skippy-audio
+
+Display all windows playing audio/music; select to toggle mute of the window:
+
+```
+#!/usr/bin/env bash
+set -u
+
+log() {
+  printf '[skippy-audio] %s\n' "$*" >&2
+}
+
+die() {
+  log "ERROR: $*"
+  exit 1
+}
+
+for cmd in pactl wmctrl xdotool awk ps sort base64 skippy-xd; do
+  command -v "$cmd" >/dev/null || die "missing dependency: $cmd"
+done
+
+marker="SKIPPY_AUDIO_CANDIDATE_$$"
+restore_file="$(mktemp)"
+
+restore_titles() {
+  while IFS=$'\t' read -r wid title_b64; do
+    [ -z "${wid:-}" ] && continue
+    title="$(printf '%s' "$title_b64" | base64 -d 2>/dev/null || true)"
+    xdotool set_window --name "$title" "$wid" 2>/dev/null || true
+  done < "$restore_file"
+  rm -f "$restore_file"
+}
+
+trap restore_titles EXIT INT TERM
+
+streams="$(
+  pactl list sink-inputs | awk '
+    function flush() {
+      if (id != "" && pid != "" && corked != "yes")
+        print id "\t" pid "\t" mute "\t" app "\t" media
+    }
+
+    /^Sink Input #/ {
+      flush()
+      id = $3
+      sub("#", "", id)
+      pid = ""
+      mute = ""
+      corked = ""
+      app = ""
+      media = ""
+      next
+    }
+
+    /^[[:space:]]*Mute:/ {
+      mute = $2
+      next
+    }
+
+    /^[[:space:]]*Corked:/ {
+      corked = $2
+      next
+    }
+
+    /application\.process\.id =/ {
+      line = $0
+      sub(/.*application\.process\.id = "/, "", line)
+      sub(/".*/, "", line)
+      pid = line
+      next
+    }
+
+    /application\.name =/ {
+      line = $0
+      sub(/.*application\.name = "/, "", line)
+      sub(/".*/, "", line)
+      app = line
+      next
+    }
+
+    /media\.name =/ {
+      line = $0
+      sub(/.*media\.name = "/, "", line)
+      sub(/".*/, "", line)
+      media = line
+      next
+    }
+
+    END {
+      flush()
+    }
+  '
+)"
+
+if [ -z "$streams" ]; then
+  log "no active sink-inputs found"
+  log "play audio or check pavucontrol Playback tab"
+  exit 0
+fi
+
+nearest_windows_for_pid() {
+  local pid="$1"
+  local p="$pid"
+  local matches=""
+
+  while [[ "$p" =~ ^[0-9]+$ ]] && [ "$p" -gt 1 ]; do
+    matches="$(wmctrl -lp | awk -v p="$p" '$3 == p { print $1 }' | sort -u)"
+
+    if [ -n "$matches" ]; then
+      printf '%s\n' "$matches"
+      return 0
+    fi
+
+    p="$(ps -o ppid= -p "$p" 2>/dev/null | tr -d ' ' || true)"
+    [ -z "$p" ] && break
+  done
+
+  return 1
+}
+
+declare -A window_inputs
+declare -A window_desc
+
+while IFS=$'\t' read -r input pid mute app media; do
+  [ -z "${input:-}" ] && continue
+  [ -z "${pid:-}" ] && continue
+
+  wins="$(nearest_windows_for_pid "$pid" || true)"
+
+  if [ -z "$wins" ]; then
+    log "sink-input #$input pid=$pid mute=$mute app=[$app] media=[$media] has no matching X11 window"
+    continue
+  fi
+
+  while read -r wid_hex; do
+    [ -z "$wid_hex" ] && continue
+
+    wid_dec="$((wid_hex))"
+    title="$(xdotool getwindowname "$wid_dec" 2>/dev/null || true)"
+
+    log "candidate: sink-input #$input mute=$mute pid=$pid window=$wid_hex title=[$title] app=[$app] media=[$media]"
+
+    window_inputs["$wid_dec"]+="$input "
+    window_desc["$wid_dec"]+="sink-input #$input mute=$mute app=[$app] media=[$media]; "
+  done <<< "$wins"
+done <<< "$streams"
+
+if [ "${#window_inputs[@]}" -eq 0 ]; then
+  log "audio streams exist, but none mapped to X11 top-level windows"
+  exit 0
+fi
+
+for wid in "${!window_inputs[@]}"; do
+  title="$(xdotool getwindowname "$wid" 2>/dev/null || true)"
+  title_b64="$(printf '%s' "$title" | base64 -w0)"
+  printf '%s\t%s\n' "$wid" "$title_b64" >> "$restore_file"
+
+  xdotool set_window --name "🔊 $title $marker" "$wid" 2>/dev/null || true
+done
+
+log "showing audio candidate windows in skippy-xd..."
+selected="$(skippy-xd --expose --desktop -1 --wm-title "$marker" || true)"
+
+if [ -z "${selected:-}" ] || [ "$selected" = "-1" ]; then
+  log "no window selected"
+  exit 0
+fi
+
+selected_dec="$((selected))"
+inputs="${window_inputs[$selected_dec]:-}"
+desc="${window_desc[$selected_dec]:-}"
+
+if [ -z "$inputs" ]; then
+  log "selected window has no mapped sink-input"
+  exit 1
+fi
+
+log "selected window: $selected_dec"
+log "mapped stream(s): $desc"
+log "toggling ONLY sink-input(s): $inputs"
+
+for input in $inputs; do
+  pactl set-sink-input-mute "$input" toggle
+done
+
+log "done"
+```
+
 # Other X11 tools
 
 Skippy-xd is designed to work with other X11 windowing tools.
