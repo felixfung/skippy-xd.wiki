@@ -23,6 +23,10 @@
 
 ![223859778-da7aea1f-5d31-49d5-89ac-3ead0de394f1](https://github.com/felixfung/skippy-xd/assets/11221765/b8fe6a0d-acf5-472b-b787-e4bbd8007416)
 
+### Archcraft setup
+
+![](https://raw.githubusercontent.com/archcraft-os/misc-files/refs/heads/main/releases/august_2026/hot-corners.gif)
+
 ### Paging of 4 virtual desktops
 
 ![2bwm-skippy-xd-animations-v0-4pcxyjr1obsa1](https://github.com/felixfung/skippy-xd/assets/11221765/0c17c8fc-5286-43e0-bd16-e8d191470c83)
