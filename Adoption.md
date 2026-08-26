@@ -72,7 +72,7 @@ AddToFunc overview
 + I Schedule 4500 Module FvwmPager SamplePager 0 2
 ```
 
-Example key binding (alt +w):
+Example key binding (alt + w):
 ```
 Silent Key w A M overview
 ```
