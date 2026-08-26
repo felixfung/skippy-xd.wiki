@@ -105,15 +105,17 @@ https://maboxlinux.org/march-2025-iso-refresh-6-12-lts-kernel-areaclick-skippy-x
 
 https://forum.maboxlinux.org/t/skippy-xd-tiling/2317
 
+## Archcraft
+
+Adopted by default!
+
+https://wiki.archcraft.io/news/63-news-release/
+
 ## ArchLinux
 
 [AUR] https://aur.archlinux.org/packages/skippy-xd-git
 
 [Chaotic AUR] https://archlinux.pkgs.org/rolling/chaotic-aur-x86_64/skippy-xd-git-2025.09.07.r14.gc8123d6-1-x86_64.pkg.tar.zst.html
-
-## Archcraft
-
-https://wiki.archcraft.io/news/63-news-release/
 
 ## Fedora
 
