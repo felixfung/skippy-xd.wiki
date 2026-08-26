@@ -56,6 +56,27 @@ Use clientList = XQueryTree.
 
 With multiple monitors, there is bug.
 
+## FVWM
+
+Use clientList = _NET_CLIENT_LIST.
+
+Add this function in ~/.fvwm/config to exclude FvwmButtons and FvwmPager modules from the window overview.
+To restore them, add or modify the Module lines.
+```
+DestroyFunc overview
+AddToFunc overview
++ I KillModule FvwmButtons
++ I KillModule FvwmPager
++ I Schedule 500 Exec skippy-xd
++ I Schedule 4500 Module FvwmButtons SamplePanel
++ I Schedule 4500 Module FvwmPager SamplePager 0 2
+```
+
+Example key binding (alt +w):
+```
+Silent Key w A M overview
+```
+
 ## Mate
 
 Use clientList = XQueryTree.
