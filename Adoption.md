@@ -121,6 +121,11 @@ https://wiki.archcraft.io/news/63-news-release/
 
 https://copr.fedorainfracloud.org/coprs/ledif/skippy-xd/
 
+##  ALT Linux Sisyphus
+
+https://altlinux.pkgs.org/sisyphus/classic-aarch64/skippy-xd-0.10.7.1-alt1.aarch64.rpm.html
+https://altlinux.pkgs.org/sisyphus/classic-x86_64/skippy-xd-0.10.7.1-alt1.x86_64.rpm.html
+
 ## Slackware
 
 https://slackbuilds.org/repository/15.0/desktop/skippy-xd/?search=skippy
