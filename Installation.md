@@ -6,20 +6,24 @@ git clone https://github.com/felixfung/skippy-xd.git
 cd skippy-xd
 ```
 
-## Library dependencies
+## Build dependencies
+
+Build tools:
+```
+pkg-config
+make
+meson+ninja
+```
 
 Prior to compilation, these static libraries are required at compile time:
 ```
 libX11
-pkg-config
-x11proto
 libxft
 libxrender
 libxcomposite
 libxdamage
 libxfixes
 libxext
-libfreetype6
 ```
 
 In addition, these static libraries are optional at compile time:
