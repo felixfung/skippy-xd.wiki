@@ -64,6 +64,11 @@ meson setup build
 meson compile -C build
 ```
 
+Optionall run this command to install relevant files
+```
+meson install -C build
+```
+
 ## Check
 
 Run this for 
