@@ -76,7 +76,7 @@ meson install -C build
 
 ## Check
 
-Run this for 
+Run this to verify compiled dependency
 ```
 skippy-xd --help
 ```
