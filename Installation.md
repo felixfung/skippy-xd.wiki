@@ -10,6 +10,7 @@ cd skippy-xd
 
 Prior to compilation, these static libraries are required at compile time:
 ```
+libX11
 pkg-config
 x11proto
 libxft
