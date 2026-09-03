@@ -60,8 +60,7 @@ make install
 
 For `meson` build, run these commands that automatically detect whether optional library dependencies are installed in the system, and compile accordingly:
 ```
-meson setup --reconfigure build
-meson setup build -Dskippy_chipmunk=auto
+meson setup build
 meson compile -C build
 ```
 
