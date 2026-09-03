@@ -78,6 +78,13 @@ skippy-xd --help
 
 Example relevant output:
 ```
+JPEG support: Yes
+  Compiled with libjpeg-turbo 3.1.4.1.
+  JPEG API compatibility level: 80.
+
+GIF support: Yes
+  Compiled with giflib 6.1.3.
+
 PNG support: Yes
   Compiled with libpng 1.6.58.
   Compiled with zlib 1.3.2.
