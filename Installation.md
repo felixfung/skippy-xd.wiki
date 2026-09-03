@@ -1,10 +1,88 @@
 # Compile from source
 
+First of course clone the repo:
 ```
 git clone https://github.com/felixfung/skippy-xd.git
 cd skippy-xd
+```
+
+## Library dependencies
+
+Prior to compilation, these static libraries are required at compile time:
+```
+pkg-config
+x11proto
+libxft
+libxrender
+libxcomposite
+libxdamage
+libxfixes
+libxext
+libfreetype6
+```
+
+In addition, these static libraries are optional at compile time:
+```
+libgif
+libpng
+libjpeg
+libxinerama
+chipmunk
+```
+
+## make
+
+Use `make` to build relevant files.
+```
 make
+```
+
+All optional library dependencies are assumed to be compiled by default. To disable compiling with optional dependency, enable these parameters:
+```
+CFG_NO_PNG
+CFG_NO_JPEG
+CFG_NO_GIF
+CFG_NO_XINERAMA
+CFG_NO_CHIPMUNK
+```
+
+For example,
+```
+make CFG_NO_PNG=1 CFG_NO_JPEG=1 CFG_NO_GIF=1 CFG_NO_XINERAMA=1 CFG_NO_CHIPMUNK=1
+```
+
+Optionall run make install to install relevant files
+```
 make install
+```
+
+## meson
+
+For `meson` build, run these commands that automatically detect whether optional library dependencies are installed in the system, and compile accordingly:
+```
+meson setup --reconfigure build
+meson setup build -Dskippy_chipmunk=auto
+meson compile -C build
+```
+
+## Check
+
+Run this for 
+```
+skippy-xd --help
+```
+
+Example relevant output:
+```
+PNG support: Yes
+  Compiled with libpng 1.6.58.
+  Compiled with zlib 1.3.2.
+
+Multi-monitor support: Yes
+  Compiled with xinerama.
+
+Cosmos support: Yes
+  Compiled with chipmunk2d 7.0.3.
 ```
 
 # Install from your distro/favourite package manager
