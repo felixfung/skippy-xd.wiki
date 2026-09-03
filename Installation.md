@@ -56,7 +56,7 @@ For example,
 make CFG_NO_PNG=1 CFG_NO_JPEG=1 CFG_NO_GIF=1 CFG_NO_XINERAMA=1 CFG_NO_CHIPMUNK=1
 ```
 
-Optionall run make install to install relevant files
+Optionally run make install to install relevant files
 ```
 make install
 ```
@@ -69,7 +69,7 @@ meson setup build
 meson compile -C build
 ```
 
-Optionall run this command to install relevant files
+Optionally run this command to install relevant files
 ```
 meson install -C build
 ```
