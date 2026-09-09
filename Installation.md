@@ -32,7 +32,7 @@ libgif
 libpng
 libjpeg
 libxinerama
-chipmunk
+libchipmunk
 ```
 
 ## make
