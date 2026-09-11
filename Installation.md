@@ -63,9 +63,23 @@ make install
 
 ## meson
 
-For `meson` build, run these commands that automatically detect whether optional library dependencies are installed in the system, and compile accordingly:
+Use `meson` to build relevant files.
 ```
 meson setup build
+```
+
+All optional library dependencies are assumed to be compiled by default. To disable compiling with optional dependencies, use these parameters:
+```
+meson setup build -Dskippy_gif=disabled -Dskippy_jpeg=disabled -Dskippy_png=disabled -Dskippy_xinerama=disabled -Dskippy_chipmunk=disabled
+```
+
+Alternatively run this to automatically detect whether optional library dependencies are installed in the system, and compile accordingly:
+```
+meson setup build -Dskippy_gif=auto -Dskippy_jpeg=auto -Dskippy_png=auto -Dskippy_xinerama=auto -Dskippy_chipmunk=auto
+```
+
+Compile with
+```
 meson compile -C build
 ```
 
@@ -83,12 +97,12 @@ skippy-xd --help
 
 Example relevant output:
 ```
+GIF support: Yes
+  Compiled with giflib 6.1.3.
+
 JPEG support: Yes
   Compiled with libjpeg-turbo 3.1.4.1.
   JPEG API compatibility level: 80.
-
-GIF support: Yes
-  Compiled with giflib 6.1.3.
 
 PNG support: Yes
   Compiled with libpng 1.6.58.
