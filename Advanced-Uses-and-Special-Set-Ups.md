@@ -864,6 +864,10 @@ Very similar to `xdotool`.
 
 See https://github.com/felixfung/skippy-xd/wiki/Advanced-Uses-and-Special-Set-Ups#test-for-skippy-xd-activation-state.
 
+# Cosmos
+
+Not really a use or setup, but explanation on the cosmos expose layout algorithm is documented in https://github.com/felixfung/skippy-xd/wiki/Cosmos.
+
 # Dicussions
 
 For more tips, questions, idea exchanges, go to https://github.com/felixfung/skippy-xd/discussions
