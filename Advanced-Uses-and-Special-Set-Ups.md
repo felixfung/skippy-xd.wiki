@@ -196,7 +196,7 @@ skippy-xd --expose --wm-title Firefox
 Similar to window class filtering, title filtering allows partial matching, wildcard expressions, and negative filtering. For example:
 
 ```
-skippy-xd --expose --wm-class '!F*fox'
+skippy-xd --expose --wm-title '!F*fox'
 ```
 
 ## Window status filtering
