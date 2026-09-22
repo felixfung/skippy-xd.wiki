@@ -15,7 +15,7 @@ make
 meson+ninja
 ```
 
-Prior to compilation, these static libraries are required at compile time:
+Required libraries:
 ```
 libX11
 libxft
@@ -26,7 +26,7 @@ libxfixes
 libxext
 ```
 
-In addition, these static libraries are optional at compile time:
+Optional libraries:
 ```
 libgif
 libpng
@@ -35,51 +35,24 @@ libxinerama
 libchipmunk
 ```
 
-## make
+Out of these, `libchipmunk` offer library vendoring, so that if the library is not found in the system, `libchipmunk` is cloned, built, and linked to `skippy-xd`.
 
-Use `make` to build relevant files.
+In `meson.options`, change `value` in this line to your desired configuration:
 ```
-make
+option('skippy_chipmunk', type: 'feature', value: 'enabled')
 ```
+with these possibilities:
+- disabled, do not link to libchipmunk.
+- auto, link if system library is found.
+- enabled, link if system library is found; otherwise clone, build, link with libchipmunk.
 
-All optional library dependencies are assumed to be compiled by default. To disable compiling with optional dependency, enable these parameters:
-```
-CFG_NO_PNG
-CFG_NO_JPEG
-CFG_NO_GIF
-CFG_NO_XINERAMA
-CFG_NO_CHIPMUNK
-```
-
-For example,
-```
-make CFG_NO_PNG=1 CFG_NO_JPEG=1 CFG_NO_GIF=1 CFG_NO_XINERAMA=1 CFG_NO_CHIPMUNK=1
-```
-
-Optionally run make install to install relevant files
-```
-make install
-```
+Other library dependencies can be linked by choosing between `enabled` or `disabled` in `meson.options`.
 
 ## meson
 
 Use `meson` to build relevant files.
 ```
-meson setup build
-```
-
-All optional library dependencies are assumed to be compiled by default. To disable compiling with optional dependencies, use these parameters:
-```
-meson setup build -Dskippy_gif=disabled -Dskippy_jpeg=disabled -Dskippy_png=disabled -Dskippy_xinerama=disabled -Dskippy_chipmunk=disabled
-```
-
-Alternatively run this to automatically detect whether optional library dependencies are installed in the system, and compile accordingly:
-```
-meson setup build -Dskippy_gif=auto -Dskippy_jpeg=auto -Dskippy_png=auto -Dskippy_xinerama=auto -Dskippy_chipmunk=auto
-```
-
-Compile with
-```
+meson setup build --prefix=/usr
 meson compile -C build
 ```
 
