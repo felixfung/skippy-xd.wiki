@@ -42,9 +42,9 @@ In `meson.options`, change `value` in this line to your desired configuration:
 option('skippy_chipmunk', type: 'feature', value: 'enabled')
 ```
 with these possibilities:
-- disabled, do not link to libchipmunk.
-- auto, link if system library is found.
-- enabled, link if system library is found; otherwise clone, build, link with libchipmunk.
+- `disabled`, do not link to libchipmunk.
+- `auto`, link if system library is found.
+- `enabled`, link if system library is found; otherwise clone, build, link with libchipmunk.
 
 Other library dependencies can be linked by choosing between `enabled` or `disabled` in `meson.options`.
 
