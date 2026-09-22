@@ -11,8 +11,8 @@ cd skippy-xd
 Build tools:
 ```
 pkg-config
-make
-meson+ninja
+meson
+ninja
 ```
 
 Required libraries:
