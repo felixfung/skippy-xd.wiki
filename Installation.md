@@ -1,3 +1,7 @@
+# Install from your distro/favourite package manager
+
+Go to your distro to check for package availability, or go to https://github.com/felixfung/skippy-xd/releases/latest to find a package applicable to you. Better yet, share the good news of skippy-xd, and become the packager!
+
 # Compile from source
 
 First of course clone the repo:
@@ -88,10 +92,6 @@ Cosmos support: Yes
   Compiled with chipmunk2d 7.0.3.
 ```
 
-# Install from your distro/favourite package manager
+# Post-Installation: environment specific setup
 
-See https://github.com/felixfung/skippy-xd/wiki/Adoption#distro-adoption or check your favoured distro to check for availability and installation procedure. Better yet, share the good news of skippy-xd, and become the packager!
-
-# Environment specific setup
-
-See https://github.com/felixfung/skippy-xd/wiki/Adoption#compatible-desktop-environmentswindow-managers for configurations specific to your environment.
+After installation, see https://github.com/felixfung/skippy-xd/wiki/Adoption#compatible-desktop-environmentswindow-managers for configurations specific to your environment.
