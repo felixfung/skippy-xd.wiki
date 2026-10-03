@@ -16,6 +16,11 @@ Disable KDE Compositor and use picom to use skippy-xd transparency. Alternativel
 
 Use clientList = _NET_CLIENT_LIST.
 
+If animation is slow, in the start of the session do
+```
+sh -c 'sleep 1; xfdesktop --quit; your wallpaper command'
+```
+
 ## LXQt
 
 Use clientList = XQueryTree.
