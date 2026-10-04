@@ -32,6 +32,7 @@ libxext
 
 Optional libraries:
 ```
+xinput
 libgif
 libpng
 libjpeg
@@ -39,18 +40,23 @@ libxinerama
 libchipmunk
 ```
 
-Out of these, `libchipmunk` offer library vendoring, so that if the library is not found in the system, `libchipmunk` is cloned, built, and linked to `skippy-xd`.
+### Optional dependencies
 
-In `meson.options`, change `value` in this line to your desired configuration:
-```
-option('skippy_chipmunk', type: 'feature', value: 'enabled')
-```
-with these possibilities:
+These optional dependencies can be enabled/disabled, by changing `meson.options` entries between `enabled` and `disabled`. While they can be disabled, there are no real, practical reasons (dependency, performance, footprint, aesthetic or other reasons not to enable any of these optional dependencies. All options are strongly encouraged to be enabled and for these functionalities:
+
+| Library | Use | Further reading |
+| --- | --- | --- |
+| xinput | for mouse pivoting | https://github.com/felixfung/skippy-xd/wiki/Advanced-Uses-and-Special-Set-Ups#mouse-pivoting |
+| libgif | for gif support | |
+| libpng | for png support | |
+| libjpeg | for jpeg support | |
+| libxinerama | for multimonitor support | |
+| libchipmunk | for perfect cosmos algorithm | https://github.com/felixfung/skippy-xd/wiki/Cosmos |
+
+Out of these, `libchipmunk` offer library vendoring, so that if the library is not found in the system, `libchipmunk` is cloned, built, and linked to `skippy-xd`. Overall, libchipmunk come with these possibilities:
 - `disabled`, do not link to libchipmunk.
 - `auto`, link if system library is found.
 - `enabled`, link if system library is found; otherwise clone, build, link with libchipmunk.
-
-Other library dependencies can be linked by choosing between `enabled` or `disabled` in `meson.options`.
 
 ## meson
 
@@ -74,6 +80,9 @@ skippy-xd --help
 
 Example relevant output:
 ```
+Mouse pivot: Yes
+  Compiled with xinputlib 2.4.
+
 GIF support: Yes
   Compiled with giflib 6.1.3.
 
