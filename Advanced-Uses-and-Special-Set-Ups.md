@@ -98,7 +98,7 @@ The feeling of this usage is very different from the toggling usage. Try it out!
 
 You can also invoke expose and paging with a single key, so that pressing and holding the key keeps skippy-xd activated.
 
-For this, you will need this patched version of `xbindkeys` at https://github.com/felixfung/xbindkeys, which has `xbind-skippy` in place of `xbindkey`, and `skippy-runner` in place of `run-command`. Then in `.xbindkeys.scm`, do:
+For this, you will need this patched version of `xbindkeys` at https://github.com/felixfung/xbindkeys3, which has `xbind-skippy` in place of `xbindkey`, and `skippy-runner` in place of `run-command`. Then in `.xbindkeys.scm`, do:
 
 ```
 (xbindkey
@@ -133,7 +133,7 @@ The syntax is the same as usual pivoting, where the pivot key is now `b:x`, with
 skippy-xd --expose --pivot b:6
 ```
 
-An example `.xbindkeysrc.scm`:
+An example `.xbindkeysrc.scm` using https://github.com/felixfung/xbindkeys3:
 ```
 (xbind-skippy
   '(b:9)
@@ -147,6 +147,8 @@ An example `.xbindkeysrc.scm`:
 ```
 
 Now, you can get a quick expose and paging overview of your desktop with the hold of your mouse button, hover your mouse on the window you want to select, and release the mouse button to select. Click at the desktop to cancel. In the whole operation, your hand needs minimal movement!
+
+This has been transformative for me. Try it out!
 
 # Window filtering
 
