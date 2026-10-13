@@ -42,7 +42,7 @@ libchipmunk
 
 ### Optional dependencies
 
-These optional dependencies can be enabled/disabled, by changing `meson.options` entries between `enabled` and `disabled`. While they can be disabled, there are no real, practical reasons (dependency, performance, footprint, aesthetic or other reasons) not to enable any of these optional dependencies. All options are strongly encouraged to be enabled and for these functionalities:
+These optional dependencies can be enabled/disabled, by changing `meson.options` entries between `enabled` and `disabled`. While they can be disabled, there are no real, practical reasons (dependency, performance, footprint, aesthetic or other reasons) not to enable any of these optional dependencies. All options are strongly encouraged to be enabled for these functionalities:
 
 | Library | Use | Further reading |
 | --- | --- | --- |
