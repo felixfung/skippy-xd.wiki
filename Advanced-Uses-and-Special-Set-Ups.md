@@ -265,7 +265,7 @@ skippy-xd --expose --desktop '!1,!2'
 
 # Multi-monitor
 
-Try development branch `digimon`!
+Try development branch [digimon](https://github.com/felixfung/skippy-xd/tree/digimon)!
 
 # Scripting
 
