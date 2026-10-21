@@ -267,6 +267,24 @@ skippy-xd --expose --desktop '!1,!2'
 
 Try development branch [digimon](https://github.com/felixfung/skippy-xd/tree/digimon)!
 
+## XScreen
+
+For each screen, launch a separate skippy-xd daemon.
+
+For the client skipp-xd app, it needs to read the DISPLAY variable to connect to the right daemon. This script by nPHYN1T3 automate this:
+
+#!/bin/bash
+
+xdotool keyup 0xffeb
+xdotool keyup 0xffe3
+xdotool keyup 0xffe9
+xdotool click --clearmodifiers 1
+
+SCREEN=`xdotool getmouselocation | awk '{print $3}'`
+SCREEN=${SCREEN#screen:}
+
+DISPLAY=:0.${SCREEN} skippy-xd --expose
+
 # Scripting
 
 Skippy-xd is script-able!
