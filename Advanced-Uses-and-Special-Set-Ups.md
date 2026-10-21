@@ -272,7 +272,7 @@ Try development branch [digimon](https://github.com/felixfung/skippy-xd/tree/dig
 For each screen, launch a separate skippy-xd daemon.
 
 For the client skipp-xd app, it needs to read the DISPLAY variable to connect to the right daemon. This script by nPHYN1T3 automate this:
-
+```
 #!/bin/bash
 
 xdotool keyup 0xffeb
@@ -284,6 +284,7 @@ SCREEN=`xdotool getmouselocation | awk '{print $3}'`
 SCREEN=${SCREEN#screen:}
 
 DISPLAY=:0.${SCREEN} skippy-xd --expose
+```
 
 # Scripting
 
