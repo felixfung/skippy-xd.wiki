@@ -44,3 +44,7 @@
 ### Uses picom to blur window previews
 
 <img alt="image" src="https://github.com/user-attachments/assets/d93be62e-a146-4811-a09b-20e6516f9049" />
+
+### Macbook look-alike!
+
+<img width="1440" height="900" alt="image" src="https://github.com/user-attachments/assets/68118715-faba-4822-98b4-6eb5824d6a55" />
