@@ -47,4 +47,4 @@
 
 ### Macbook look-alike!
 
-<img width="1440" height="900" alt="image" src="https://github.com/user-attachments/assets/68118715-faba-4822-98b4-6eb5824d6a55" />
+<img alt="image" src="https://github.com/user-attachments/assets/68118715-faba-4822-98b4-6eb5824d6a55" />
