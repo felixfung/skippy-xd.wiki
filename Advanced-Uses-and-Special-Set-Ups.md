@@ -265,7 +265,7 @@ skippy-xd --expose --desktop '!1,!2'
 
 # Multi-monitor
 
-Try development branch [digimon](https://github.com/felixfung/skippy-xd/tree/digimon)!
+In addition to multi-monitor config options, try config option `bindings/moveMouse` to minimize mouse travel over large distance.
 
 ## XScreen
 
