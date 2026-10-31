@@ -51,7 +51,7 @@ Some compositors, e.g. KDE compositor, are not compatible with skippy-xd transpa
 
 ## Multimonitor
 
-Skippy-xd supports multi-monitor setups. This includes both physical monitors, and XScreens. See https://github.com/felixfung/skippy-xd/wiki/Advanced-Uses-and-Special-Set-Ups#multi-monitor for detailed information.
+Skippy-xd supports multi-monitor setups, via xinerama, xrandr, and XScreens, with plenty of config options for customization.
 
 ## Layout
 
