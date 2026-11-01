@@ -36,6 +36,7 @@ xinput
 libgif
 libpng
 libjpeg
+libxrandr
 libxinerama
 libchipmunk
 ```
@@ -50,6 +51,7 @@ These optional dependencies can be enabled/disabled, by changing `meson.options`
 | libgif | for gif support | |
 | libpng | for png support | |
 | libjpeg | for jpeg support | |
+| libxrandr | for multimonitor support | |
 | libxinerama | for multimonitor support | |
 | libchipmunk | for perfect cosmos algorithm | https://github.com/felixfung/skippy-xd/wiki/Cosmos |
 
