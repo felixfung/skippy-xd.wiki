@@ -95,6 +95,7 @@ PNG support: Yes
   Compiled with zlib 1.3.2.
 
 Multi-monitor support: Yes
+  Compiled with libxrandr.
   Compiled with xinerama.
 
 Cosmos support: Yes
