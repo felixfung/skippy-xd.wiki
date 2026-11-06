@@ -148,6 +148,17 @@ An example `.xbindkeysrc.scm` using https://github.com/felixfung/xbindkeys3:
 
 Now, you can get a quick expose and paging overview of your desktop with the hold of your mouse button, hover your mouse on the window you want to select, and release the mouse button to select. Click at the desktop to cancel. In the whole operation, your hand needs minimal movement!
 
+And now, the tactical nuclear bomb for mouse only window selection:
+```
+(xbind-skippy
+  '(b:9)
+  "skippy-xd --switch --next \
+      --pivot b:9")
+```
+Update config options `switchLayout = cosmos`, `switchWaitDuration = 200`. Of course you can use separate config files for mouse vs keyboard invocations.
+
+Now, click your mouse thumb button to switch between two windows. Hold mouse thumb button to invoke expose.
+
 This has been transformative for me. Try it out!
 
 # Window filtering
