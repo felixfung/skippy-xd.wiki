@@ -53,6 +53,10 @@ Some compositors, e.g. KDE compositor, are not compatible with skippy-xd transpa
 
 Skippy-xd supports multi-monitor setups, via xinerama, xrandr, and XScreens, with plenty of config options for customization.
 
+Configure whether windows lump into current monitor, or stay within their original.
+
+If you are more mouse oriented, determine the current monitor with the mouse. If you are more keyboard oriented, determine by the current focused window 
+
 ## Layout
 
 Control the windowing layout for switch and expose with `switchLayout` and `exposeLayout`.
