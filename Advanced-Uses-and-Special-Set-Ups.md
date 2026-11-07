@@ -157,7 +157,7 @@ And now, the tactical nuclear bomb for mouse only window selection:
 ```
 Update config options `switchLayout = cosmos`.
 
-Now, click your mouse thumb button to switch between two windows. Hold mouse thumb button to invoke expose.
+Now, click your mouse thumb button to switch between two windows. Hold mouse thumb button to invoke expose. As a bonus, use scroll wheel to speed up selection.
 
 This has been transformative for me. Try it out!
 
