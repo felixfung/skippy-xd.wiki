@@ -155,7 +155,7 @@ And now, the tactical nuclear bomb for mouse only window selection:
   "skippy-xd --switch --next \
       --pivot b:9")
 ```
-Update config options `switchLayout = cosmos`.
+Update config options `layout/switchLayout = cosmos`.
 
 Now, click your mouse thumb button to switch between two windows. Hold mouse thumb button to invoke expose. As a bonus, use scroll wheel to speed up selection.
 
