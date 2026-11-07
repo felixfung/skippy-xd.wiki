@@ -57,7 +57,7 @@ Skippy-xd supports multi-monitor setups, via xinerama, xrandr, and XScreens, wit
 
 Control the windowing layout for switch and expose with `switchLayout` and `exposeLayout`.
 
-For switch, when switch layout is `xd` (default), there is no animation; when switch layout is `cosmos`, there is animation.
+For switch, when switch layout is `rect` (default) or `compactrect`, there is no animation; when switch layout is `cosmos`, there is animation.
 
 In addition, there are plenty more interesting options for you to explore.
 
