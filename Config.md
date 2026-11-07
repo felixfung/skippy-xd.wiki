@@ -51,7 +51,7 @@ Some compositors, e.g. KDE compositor, are not compatible with skippy-xd transpa
 
 ## Multimonitor
 
-Skippy-xd supports multi-monitor setups, via xinerama, xrandr, and XScreens, with plenty of config options for customization.
+Starting version 0.12.0, skippy-xd supports multi-monitor setups, via xinerama, xrandr, and XScreens, with plenty of config options for customization.
 
 Configure whether windows lump into current monitor, or stay within their original.
 
@@ -99,7 +99,7 @@ For panels, setting `reserveSpace = true` would constrain the active desktop geo
 
 Previously called "tooltip", it is renamed as "label".
 
-Starting version 0.8.0, skippy-xd supports label to show the window name of all displayed window.
+Starting version 0.8.0, skippy-xd supports label to show the window name of all displayed window. Starting version 0.12.1, skippy-xd allows showing label only on highlighted window.
 
 Starting version 0.10.3, label has option to display window class or window title.
 
