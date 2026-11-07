@@ -55,7 +55,7 @@ Starting version 0.12.0, skippy-xd supports multi-monitor setups, via xinerama, 
 
 Configure whether windows lump into current monitor, or stay within their original.
 
-If you are more mouse oriented, determine the current monitor with the mouse. If you are more keyboard oriented, determine by the current focused window 
+If you are more mouse oriented, determine the current monitor with the mouse. If you are more keyboard oriented, determine by the current focused window.
 
 ## Layout
 
