@@ -13,7 +13,7 @@ Window position | expose
 Virtual desktop | paging
 Window attributes/status | filtering
 
-Another way to look at it, is that expose and paging offers overviews of windows and virtual desktops, respectively. Switch allows efficient switching between current and last used window. On top of that there is window filtering mechanism.
+From another perspective, expose and paging offers overviews of windows and virtual desktops. Switch allows efficient switching between two windows. On top of that there is window filtering mechanism.
 
 Skippy-xd invocation involves only the command line interface, thus works well with 3rd party apps such as xbindkeys and xdotool, and allows for unlimited invocation methods and scripting possibilities.
 
